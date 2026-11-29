@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-11-28T08:06:13.957Z",
+  "generated_at": "2026-11-29T06:23:49.350Z",
   "releases": [
     {
       "tag_name": "codemap-v0.1.28",
@@ -86,6 +86,35 @@
           "name": "RepoSyncTool-0.29.22-osx-x64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.22/RepoSyncTool-0.29.22-osx-x64.zip.sha256",
           "size": 99
+        }
+      ]
+    },
+    {
+      "tag_name": "insightflow-v0.10.57",
+      "name": "InsightFlow 0.10.57",
+      "published_at": "2026-11-29T06:23:10Z",
+      "draft": false,
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "InsightFlow-0.10.57-win-arm64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.57/InsightFlow-0.10.57-win-arm64-portable.zip",
+          "size": 107514513
+        },
+        {
+          "name": "InsightFlow-0.10.57-win-arm64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.57/InsightFlow-0.10.57-win-arm64-portable.zip.sha256",
+          "size": 110
+        },
+        {
+          "name": "InsightFlow-0.10.57-win-x64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.57/InsightFlow-0.10.57-win-x64-portable.zip",
+          "size": 111167204
+        },
+        {
+          "name": "InsightFlow-0.10.57-win-x64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.57/InsightFlow-0.10.57-win-x64-portable.zip.sha256",
+          "size": 108
         }
       ]
     },
