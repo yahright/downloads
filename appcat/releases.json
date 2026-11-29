@@ -1,8 +1,47 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-11-29T06:25:07.048Z",
+  "generated_at": "2026-11-29T23:26:20.895Z",
   "releases": [
+    {
+      "tag_name": "oredit-v0.1.68",
+      "name": "oredit 0.1.68 Windows beta",
+      "published_at": "2026-11-29T23:25:51Z",
+      "draft": false,
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "manifest-arm64.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.68/manifest-arm64.json",
+          "size": 1495
+        },
+        {
+          "name": "manifest-x64.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.68/manifest-x64.json",
+          "size": 1451
+        },
+        {
+          "name": "oredit-0.1.68-windows-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.68/oredit-0.1.68-windows-arm64.zip",
+          "size": 4956214
+        },
+        {
+          "name": "oredit-0.1.68-windows-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.68/oredit-0.1.68-windows-arm64.zip.sha256",
+          "size": 99
+        },
+        {
+          "name": "oredit-0.1.68-windows-x64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.68/oredit-0.1.68-windows-x64.zip",
+          "size": 5625328
+        },
+        {
+          "name": "oredit-0.1.68-windows-x64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.68/oredit-0.1.68-windows-x64.zip.sha256",
+          "size": 97
+        }
+      ]
+    },
     {
       "tag_name": "codemap-v0.1.28",
       "name": "CodeMap v0.1.28",
