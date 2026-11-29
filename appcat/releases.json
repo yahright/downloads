@@ -1,8 +1,37 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-11-29T23:41:56.181Z",
+  "generated_at": "2026-11-29T23:58:13.887Z",
   "releases": [
+    {
+      "tag_name": "appcat-v0.4.0",
+      "name": "AppCat 0.4.0 (Windows)",
+      "published_at": "2026-11-29T23:57:48Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "appcat-0.4.0-windows-amd64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.0/appcat-0.4.0-windows-amd64.zip",
+          "size": 30922417
+        },
+        {
+          "name": "appcat-0.4.0-windows-amd64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.0/appcat-0.4.0-windows-amd64.zip.sha256",
+          "size": 98
+        },
+        {
+          "name": "appcat-0.4.0-windows-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.0/appcat-0.4.0-windows-arm64.zip",
+          "size": 30070382
+        },
+        {
+          "name": "appcat-0.4.0-windows-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.0/appcat-0.4.0-windows-arm64.zip.sha256",
+          "size": 98
+        }
+      ]
+    },
     {
       "tag_name": "oredit-v0.1.68",
       "name": "oredit 0.1.68 Windows beta",
