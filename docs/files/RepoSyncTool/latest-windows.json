@@ -1,25 +1,25 @@
 {
-    "version":  "0.29.23",
+    "version":  "0.29.24",
     "channel":  "Beta",
-    "releaseTag":  "reposynctool-v0.29.23",
-    "sourceCommit":  "22c639bb7667021f5a6419ac8e61d372b4771d02",
-    "publishedAtUtc":  "2026-11-28T07:55:23.9545944+00:00",
-    "notes":  "# RepoSyncTool 0.29.23 ベータ（Windows）\n\n- リポジトリ一覧を固定タブにまとめ、開いたタブの保存・復元、並べ替え、右クリック操作に対応しました。\n- 変更行のステージ・取り消し、ブランチ管理の履歴とコミット詳細、Issue・PR への入口を改善しました。\n- 初回プッシュ、サブモジュール操作、Git エラーの説明、ショートカットと外部ツールの設定を改善しました。\n- ブランチ切り替え時の処理を高速化しました。\r\n",
+    "releaseTag":  "reposynctool-v0.29.24",
+    "sourceCommit":  "e431a74816e0d87e0f3e55c655e5ccbbcf7b6ab9",
+    "publishedAtUtc":  "2026-11-29T23:39:21.9969126+00:00",
+    "notes":  "# RepoSyncTool 0.29.24 ベータ（Windows）\n\n- バイナリ差分の16進比較を必要なときに作成し、大きなファイルを開く際の画面停止を軽減しました。\n- 追跡中のファイルを無視に追加すると、Git の追跡解除を提案するようにしました。\n- Issue・PR の接続先追加時にリポジトリのリモートから接続情報を自動入力し、PR のマージ方式の説明を追加しました。\n",
     "downloads":  [
                       {
                           "platform":  "win-x64",
                           "kind":  "portable-zip",
-                          "url":  "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.23/RepoSyncTool-0.29.23-win-x64-portable.zip",
-                          "sha256":  "0b1b0eceef62624d5ea451ba70e6defa53f4187679cb9b2d6c289b4d7e7e95ce",
-                          "size":  51796680,
+                          "url":  "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.24/RepoSyncTool-0.29.24-win-x64-portable.zip",
+                          "sha256":  "c4712099d956715a710e1c7b735ca53b13c9c48099300f21ac0dde4200b60f29",
+                          "size":  51801591,
                           "signed":  false
                       },
                       {
                           "platform":  "win-arm64",
                           "kind":  "portable-zip",
-                          "url":  "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.23/RepoSyncTool-0.29.23-win-arm64-portable.zip",
-                          "sha256":  "16eaa1c7d498c0e34329eb2495d3447a1bdfe73693ddf166122203297ba8e442",
-                          "size":  49515531,
+                          "url":  "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.24/RepoSyncTool-0.29.24-win-arm64-portable.zip",
+                          "sha256":  "0145148998f24c6d843f2cc8b7855972eae9216f7bba1ef6dfb718063f234b81",
+                          "size":  49520450,
                           "signed":  false
                       }
                   ]
