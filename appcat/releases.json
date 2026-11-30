@@ -1,8 +1,37 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-11-30T05:16:14.946Z",
+  "generated_at": "2026-11-30T05:55:29.591Z",
   "releases": [
+    {
+      "tag_name": "appcat-v0.4.1",
+      "name": "AppCat 0.4.1 (Windows)",
+      "published_at": "2026-11-30T05:55:06Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "appcat-0.4.1-windows-amd64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.1/appcat-0.4.1-windows-amd64.zip",
+          "size": 30922810
+        },
+        {
+          "name": "appcat-0.4.1-windows-amd64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.1/appcat-0.4.1-windows-amd64.zip.sha256",
+          "size": 98
+        },
+        {
+          "name": "appcat-0.4.1-windows-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.1/appcat-0.4.1-windows-arm64.zip",
+          "size": 30070749
+        },
+        {
+          "name": "appcat-0.4.1-windows-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.1/appcat-0.4.1-windows-arm64.zip.sha256",
+          "size": 98
+        }
+      ]
+    },
     {
       "tag_name": "logmonitor-v0.18.0",
       "name": "LogMonitor 0.18.0 (Windows Beta)",
