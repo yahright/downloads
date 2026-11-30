@@ -385,30 +385,30 @@
       "name": "Sgrep for Visual Studio",
       "type": "gui",
       "description": "Visual Studio用Sgrep拡張（ダウンロード専用）",
-      "latest": "1.0.20261127.3",
+      "latest": "1.0.20261130.1",
       "download_only": true,
       "artifacts": [
         {
           "os": "windows",
           "arch": "amd64",
           "kind": "vsix",
-          "url": "https://github.com/yahright/downloads/releases/download/sgrep-vsix-v1.0.20261127.3/SgrepVSIX-1.0.20261127.3-x64.vsix",
-          "sha256": "da66aecf505caedf3aa1c820d99c17a8d6153727a0369f3005a6a89002e562b4",
-          "size": 4021597,
+          "url": "https://github.com/yahright/downloads/releases/download/sgrep-vsix-v1.0.20261130.1/SgrepVSIX-1.0.20261130.1-x64.vsix",
+          "sha256": "35e3d89851bcaef4a644adaa7169a2b0362e852ac66629eb98c7e9597a959cb0",
+          "size": 4021668,
           "strip_components": 0,
-          "entry": "SgrepVSIX-1.0.20261127.3-x64.vsix",
-          "version": "1.0.20261127.3"
+          "entry": "SgrepVSIX-1.0.20261130.1-x64.vsix",
+          "version": "1.0.20261130.1"
         },
         {
           "os": "windows",
           "arch": "arm64",
           "kind": "vsix",
-          "url": "https://github.com/yahright/downloads/releases/download/sgrep-vsix-v1.0.20261127.3/SgrepVSIX-1.0.20261127.3-ARM64.vsix",
-          "sha256": "bd954fc27d5cd202a3a290829e99d53cbcdc55f020bdff5b014fc73fea7e520e",
-          "size": 4021601,
+          "url": "https://github.com/yahright/downloads/releases/download/sgrep-vsix-v1.0.20261130.1/SgrepVSIX-1.0.20261130.1-ARM64.vsix",
+          "sha256": "a227a705f2dc37a9fcb5c80b6b58b538fbee0db20e894d9afe03d7e4840908cf",
+          "size": 4021645,
           "strip_components": 0,
-          "entry": "SgrepVSIX-1.0.20261127.3-ARM64.vsix",
-          "version": "1.0.20261127.3"
+          "entry": "SgrepVSIX-1.0.20261130.1-ARM64.vsix",
+          "version": "1.0.20261130.1"
         }
       ]
     },
@@ -417,30 +417,30 @@
       "name": "Sgrep Visual Studio",
       "type": "gui",
       "description": "Visual Studio用Sgrep拡張（ダウンロード専用）",
-      "latest": "1.0.20261127.3",
+      "latest": "1.0.20261130.1",
       "download_only": true,
       "artifacts": [
         {
           "os": "windows",
           "arch": "amd64",
           "kind": "vsix",
-          "url": "https://github.com/yahright/downloads/releases/download/sgrep-vsix-v1.0.20261127.3/SgrepVSIX-1.0.20261127.3-x64.vsix",
-          "sha256": "da66aecf505caedf3aa1c820d99c17a8d6153727a0369f3005a6a89002e562b4",
-          "size": 4021597,
+          "url": "https://github.com/yahright/downloads/releases/download/sgrep-vsix-v1.0.20261130.1/SgrepVSIX-1.0.20261130.1-x64.vsix",
+          "sha256": "35e3d89851bcaef4a644adaa7169a2b0362e852ac66629eb98c7e9597a959cb0",
+          "size": 4021668,
           "strip_components": 0,
-          "entry": "SgrepVSIX-1.0.20261127.3-x64.vsix",
-          "version": "1.0.20261127.3"
+          "entry": "SgrepVSIX-1.0.20261130.1-x64.vsix",
+          "version": "1.0.20261130.1"
         },
         {
           "os": "windows",
           "arch": "arm64",
           "kind": "vsix",
-          "url": "https://github.com/yahright/downloads/releases/download/sgrep-vsix-v1.0.20261127.3/SgrepVSIX-1.0.20261127.3-ARM64.vsix",
-          "sha256": "bd954fc27d5cd202a3a290829e99d53cbcdc55f020bdff5b014fc73fea7e520e",
-          "size": 4021601,
+          "url": "https://github.com/yahright/downloads/releases/download/sgrep-vsix-v1.0.20261130.1/SgrepVSIX-1.0.20261130.1-ARM64.vsix",
+          "sha256": "a227a705f2dc37a9fcb5c80b6b58b538fbee0db20e894d9afe03d7e4840908cf",
+          "size": 4021645,
           "strip_components": 0,
-          "entry": "SgrepVSIX-1.0.20261127.3-ARM64.vsix",
-          "version": "1.0.20261127.3"
+          "entry": "SgrepVSIX-1.0.20261130.1-ARM64.vsix",
+          "version": "1.0.20261130.1"
         }
       ]
     },
