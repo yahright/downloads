@@ -1,25 +1,25 @@
 {
-  "version": "0.29.22",
+  "version": "0.29.24",
   "channel": "Beta",
-  "releaseTag": "reposynctool-v0.29.22",
-  "sourceCommit": "06ea773afd6d851d83445ed17a4786214faab4e9",
-  "publishedAtUtc": "2026-11-28T07:43:29.7689760+00:00",
-  "notes": "# RepoSyncTool 0.29.22 ベータ（macOS）\n\n- 開いたリポジトリが Git ワークスペース上部のタブに並びます。リポジトリ一覧や ⌘O から開けます。同じリポジトリをもう一度開くと、そのタブに戻ります。タブを閉じてもリポジトリ一覧の登録は残ります。\n- リポジトリ一覧は Git ワークスペースのタブの「⌂ 一覧」として開きます。タブの ＋ やタイトル行からリポジトリを開けます。\n- ブランチ管理では、チェックアウト中のブランチを初期表示の先頭に置き、名前を太字にして「チェックアウト中」の状態を青く表示します。選んだコミットのメッセージ・変更ファイル・差分をその場で確認でき、ブランチはツリー表示と、ローカル／リモートの切り替えに対応しました。リモートで削除されたブランチを追跡しているローカルブランチは、まとめて削除できます。\n- 変更一覧の行に、ステージ／アンステージのボタンを追加しました。フォルダーとセクションにも使えます。\n- 変更の取り消し（↶）と ＋／− のボタンを、Visual Studio に近い専用の列に表示します。\n- Git のエラーには原因と対処のヒントを表示し、エラー文の複写や Web 検索ができます。\n- 使い慣れたショートカットは ⚙ → ショートカット… で変更できます。ツールバーのボタンにもキーを割り当てられます。\n- テキストエディタでファイルを開く操作と、フォルダーをツールで開く操作を分けました。どのツールを使うかは決めつけません。\n- 開発ビルドは表示名に +Debug を付けて、配布版と見分けられるようにしました。\n- Push の画面から、リモートのないリポジトリを公開できます。\n- サブモジュールの操作を改善し、ブランチ切り替えの待ち時間を短くしました（実リポジトリでの計測で 33〜38% 短縮）。\n- Issue・PR はリポジトリのツールバーから開けます。一覧のボタンは、すべてのリポジトリが対象であることを表示します。\n- 「ログ」画面で、直近 2,000 件のデバッグログを確認できます（メイン画面と Git ワークスペースの設定から開きます）。\n- GitHub・Forgejo の HTTPS リポジトリでは、接続先の既定アカウントやリポジトリ・リモートに割り当てたアカウントで Fetch／Push と Issue・PR の操作ができます。\n- Git ワークスペースの「リモート」で、名前・取得 URL・送信 URL を一覧表示し、追加・名前変更・URL の変更・削除ができます。\n- 履歴では Shift+クリックでコミットを範囲選択できます。Explorer ではファイル本文を選択・コピーし、本文と差分を検索できます。\n",
+  "releaseTag": "reposynctool-v0.29.24",
+  "sourceCommit": "e431a74816e0d87e0f3e55c655e5ccbbcf7b6ab9",
+  "publishedAtUtc": "2026-11-30T10:49:13.6256170+00:00",
+  "notes": "# RepoSyncTool 0.29.24 ベータ（macOS）\n\n- バイナリ差分を開いた後、「16進で比較」を押したときに比較を生成するようにし、大きなファイルを開く際の待ち時間を短くしました。\n- 追跡中のファイルを無視に追加すると、ローカルのファイルを残したまま Git の追跡を外す操作を提案します。\n- Issue・PR の接続先を追加するときに、開いているリポジトリの GitHub または GitLab リモートから接続情報を自動入力します。PR のマージ画面には merge・squash・rebase の説明を追加しました。\n",
   "downloads": [
     {
       "platform": "osx-arm64",
       "kind": "app-zip",
-      "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.22/RepoSyncTool-0.29.22-osx-arm64.zip",
-      "sha256": "8b0f2ef9bad6252ac03401f2fb34a862d75a867602927a6714545e5af0502fb8",
-      "size": 49602132,
+      "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.24/RepoSyncTool-0.29.24-osx-arm64.zip",
+      "sha256": "bec3bd42f35a4cc2fb121c940b13b92799ec7e0c8159fd4266e354714761c7b4",
+      "size": 49606430,
       "signed": true
     },
     {
       "platform": "osx-x64",
       "kind": "app-zip",
-      "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.22/RepoSyncTool-0.29.22-osx-x64.zip",
-      "sha256": "e0c81f31048a1705500f05f79759ab296f36cfb5ea109f7f9ae625a014c3a37a",
-      "size": 55319460,
+      "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.24/RepoSyncTool-0.29.24-osx-x64.zip",
+      "sha256": "3428d622d2d32ce03a90aa6fbcd13c012ab4c46a1c2caca0eaf1c798a2c54f86",
+      "size": 55323652,
       "signed": true
     }
   ]
