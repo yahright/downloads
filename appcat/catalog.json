@@ -583,6 +583,58 @@
           "entry": "Scopy.Gui.exe"
         }
       ]
+    },
+    {
+      "id": "screenport",
+      "name": "ScreenPort",
+      "type": "gui",
+      "description": "AIやスクリプトから許可したアプリの画面を取得・操作するツール",
+      "latest": "0.2.4",
+      "detect": {
+        "darwin": {
+          "bundle_id": "com.yahright.screenport"
+        }
+      },
+      "signer": {
+        "darwin_team_id": "529DV36G29"
+      },
+      "artifacts": [
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "version": "0.2.4",
+          "kind": "zip",
+          "url": "https://github.com/yahright/downloads/releases/download/screenport-v0.2.4/ScreenPort-0.2.4-macos-arm64-app.zip",
+          "sha256": "48446c11582503bdbe13243357a25ade1060309e9ef6d9ba752e1b65eef01321",
+          "size": 623451,
+          "strip_components": 0,
+          "entry": "ScreenPort.app",
+          "version_kind": "plist",
+          "version_field": "CFBundleShortVersionString"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "version": "0.2.3",
+          "kind": "zip",
+          "url": "https://github.com/yahright/downloads/releases/download/screenport-v0.2.3/ScreenPort-0.2.3-win-x64.zip",
+          "sha256": "9ff62bc6417180544f1532247e28126512528e800cd8d42f00802f2f3a2344cb",
+          "size": 9386238,
+          "strip_components": 0,
+          "entry": "ScreenPortApp.exe"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "version": "0.2.3",
+          "kind": "zip",
+          "url": "https://github.com/yahright/downloads/releases/download/screenport-v0.2.3/ScreenPort-0.2.3-win-arm64.zip",
+          "sha256": "4afb33ad68f4a8bd25d432aee027be5a50b15245adbc3fe4304923a63d7b164d",
+          "size": 10360088,
+          "strip_components": 0,
+          "entry": "ScreenPortApp.exe"
+        }
+      ]
     }
   ],
   "profiles": {
