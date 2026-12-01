@@ -1,25 +1,25 @@
 {
-  "version": "0.29.24",
+  "version": "0.29.25",
   "channel": "Beta",
-  "releaseTag": "reposynctool-v0.29.24",
-  "sourceCommit": "e431a74816e0d87e0f3e55c655e5ccbbcf7b6ab9",
-  "publishedAtUtc": "2026-11-30T10:49:13.6256170+00:00",
-  "notes": "# RepoSyncTool 0.29.24 ベータ（macOS）\n\n- バイナリ差分を開いた後、「16進で比較」を押したときに比較を生成するようにし、大きなファイルを開く際の待ち時間を短くしました。\n- 追跡中のファイルを無視に追加すると、ローカルのファイルを残したまま Git の追跡を外す操作を提案します。\n- Issue・PR の接続先を追加するときに、開いているリポジトリの GitHub または GitLab リモートから接続情報を自動入力します。PR のマージ画面には merge・squash・rebase の説明を追加しました。\n",
+  "releaseTag": "reposynctool-v0.29.25",
+  "sourceCommit": "85c7fe79b94647414e3e35c78fa31456c08453de",
+  "publishedAtUtc": "2026-12-01T05:39:38.3392880+00:00",
+  "notes": "# RepoSyncTool 0.29.25 ベータ（macOS）\n\n- リポジトリ画面のツールバーから Issue・PR を開いたとき、そのリポジトリの接続先を選ぶようにしました。これまでは接続先が1件だけだと、別のリポジトリの一覧が表示されていました。\n- そのリポジトリの接続先がまだ無いときは、一覧の代わりに「このリポジトリを接続先に追加…」と「登録済みのほかの接続先を見る」を表示します。追加ではリモートの URL から接続情報を入力しておきます。\n- リポジトリ一覧（⌂ 一覧）からの Issue・PR は、これまでどおり登録済みの全接続先をまとめて表示します。\n",
   "downloads": [
     {
       "platform": "osx-arm64",
       "kind": "app-zip",
-      "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.24/RepoSyncTool-0.29.24-osx-arm64.zip",
-      "sha256": "bec3bd42f35a4cc2fb121c940b13b92799ec7e0c8159fd4266e354714761c7b4",
-      "size": 49606430,
+      "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.25/RepoSyncTool-0.29.25-osx-arm64.zip",
+      "sha256": "d03955557b6545609c8ead041101624259a88e2d7bac69791d671158100ed4cc",
+      "size": 49606984,
       "signed": true
     },
     {
       "platform": "osx-x64",
       "kind": "app-zip",
-      "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.24/RepoSyncTool-0.29.24-osx-x64.zip",
-      "sha256": "3428d622d2d32ce03a90aa6fbcd13c012ab4c46a1c2caca0eaf1c798a2c54f86",
-      "size": 55323652,
+      "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.25/RepoSyncTool-0.29.25-osx-x64.zip",
+      "sha256": "34f596afbb21ada4b4274ecc6d0c1395c847e9d7146748823b16ce864cff1c43",
+      "size": 55324299,
       "signed": true
     }
   ]
