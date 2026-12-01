@@ -1,8 +1,22 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-01T20:36:37.882Z",
+  "generated_at": "2026-12-01T23:36:53.045Z",
   "releases": [
+    {
+      "tag_name": "codemap-v0.1.29",
+      "name": "CodeMap v0.1.29",
+      "published_at": "2026-12-01T23:36:25Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "codemap-0.1.29.vsix",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/codemap-v0.1.29/codemap-0.1.29.vsix",
+          "size": 755140
+        }
+      ]
+    },
     {
       "tag_name": "benchport-v0.1.0",
       "name": "BenchPort 0.1.0",
