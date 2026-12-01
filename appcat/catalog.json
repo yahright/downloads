@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-30T22:03:41Z",
+  "generated_at": "2026-12-01T20:35:55Z",
   "packages": [
     {
       "id": "deckstudio",
@@ -633,6 +633,50 @@
           "size": 10360088,
           "strip_components": 0,
           "entry": "ScreenPortApp.exe"
+        }
+      ]
+    },
+    {
+      "id": "benchport",
+      "name": "BenchPort",
+      "type": "gui",
+      "description": "テスト前のスペック記録と CPU・メモリ・ディスク・ネットワークの測定（GUI・CLI）",
+      "latest": "0.1.0",
+      "artifacts": [
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "version": "0.1.0",
+          "kind": "zip",
+          "url": "https://github.com/yahright/downloads/releases/download/benchport-v0.1.0/BenchPort-0.1.0-macos-arm64.zip",
+          "sha256": "97c9738512f2b17eae62cc4afa40780fdd99a2d950e211c4491cbbdc0ec0ce8d",
+          "size": 24846539,
+          "strip_components": 0,
+          "entry": "BenchPort.app",
+          "version_kind": "plist",
+          "version_field": "CFBundleShortVersionString"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "version": "0.1.0",
+          "kind": "zip",
+          "url": "https://github.com/yahright/downloads/releases/download/benchport-v0.1.0/BenchPort-0.1.0-windows-arm64.zip",
+          "sha256": "22aae74a7c640c22d5ab11dfb7b85bd736be180ac3531c3fb4d65431e419f65a",
+          "size": 22096479,
+          "strip_components": 0,
+          "entry": "BenchPortStudio.exe"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "version": "0.1.0",
+          "kind": "zip",
+          "url": "https://github.com/yahright/downloads/releases/download/benchport-v0.1.0/BenchPort-0.1.0-windows-x64.zip",
+          "sha256": "51b4a96a80a5d0d7073b0143cfb235acf71b0b8f13a8071dd464f546e870bbb5",
+          "size": 21970517,
+          "strip_components": 0,
+          "entry": "BenchPortStudio.exe"
         }
       ]
     }
