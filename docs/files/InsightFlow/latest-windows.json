@@ -1,9 +1,14 @@
 {
-  "version": "0.10.57",
+  "version": "0.10.58",
   "channel": "Beta",
   "notesUrl": "",
-  "notes": "- ディスク使用量のツリーとツリーマップで、ディスク上のサイズを基準に表示します。論理サイズに関する説明は「！」から確認できます。\n- ICO・ICNS・SVG を画像としてプレビューできます。選択を変えたりプレビューを閉じたりすると、読み込みを中止できます。\n- ZIP プレビューの操作ボタンを一覧の上に移し、先頭行の種類とサイズを読めるようにしました。\n- 2,000 件を超えるフォルダーでも、すべての項目を一覧に表示します。\n- ポータブル版で更新のダウンロードを途中でキャンセルできます。\n\nDisk Usage now bases its folder tree and treemap on size on disk. This release also adds cancellable ICO, ICNS and SVG previews, keeps ZIP preview actions above the list, removes the 2,000-item pane limit, and lets you cancel portable update downloads.",
+  "notes": "- 設定で既定の並べ替えを指定し、Alt+S または表示メニューから操作中のペインを保存した順序に戻せるようにしました。\n- オフラインで ZIP から更新を始めると、更新確認の失敗表示から「更新中」に切り替わります。取り消しや失敗も状態欄に表示します。\n- ZIP 内で選んだファイルを反対ペインにまとめてコピーするときの待ち時間を短縮しました。",
   "notesHistory": [
+    {
+      "version": "0.10.58",
+      "notes": "- 設定で既定の並べ替えを指定し、Alt+S または表示メニューから操作中のペインを保存した順序に戻せるようにしました。\n- オフラインで ZIP から更新を始めると、更新確認の失敗表示から「更新中」に切り替わります。取り消しや失敗も状態欄に表示します。\n- ZIP 内で選んだファイルを反対ペインにまとめてコピーするときの待ち時間を短縮しました。",
+      "publishedAtUtc": "2026-12-02T05:52:39Z"
+    },
     {
       "version": "0.10.57",
       "notes": "- ディスク使用量のツリーとツリーマップで、ディスク上のサイズを基準に表示します。論理サイズに関する説明は「！」から確認できます。\n- ICO・ICNS・SVG を画像としてプレビューできます。選択を変えたりプレビューを閉じたりすると、読み込みを中止できます。\n- ZIP プレビューの操作ボタンを一覧の上に移し、先頭行の種類とサイズを読めるようにしました。\n- 2,000 件を超えるフォルダーでも、すべての項目を一覧に表示します。\n- ポータブル版で更新のダウンロードを途中でキャンセルできます。\n\nDisk Usage now bases its folder tree and treemap on size on disk. This release also adds cancellable ICO, ICNS and SVG previews, keeps ZIP preview actions above the list, removes the 2,000-item pane limit, and lets you cancel portable update downloads.",
@@ -48,27 +53,22 @@
       "version": "0.10.47",
       "notes": "- feat(network): offer to remount a remembered network volume when opening it unmounted\n- fix(network): open the folder after remounting and detect a just-unmounted volume\n- fix(diskusage): skip cloud/FUSE mounts when scanning a local Mac volume\n- feat(preview): play video/audio inline with Quick Look on macOS\n- feat(diskusage): rank largest files by on-disk size; size columns side by side and reorderable\n- fix(diskusage): keep the largest on-disk files when a scan exceeds MaxItems",
       "publishedAtUtc": "2026-11-08T00:46:17Z"
-    },
-    {
-      "version": "0.10.46",
-      "notes": "Version update only; no functional changes since Windows 0.10.45.",
-      "publishedAtUtc": "2026-11-06T12:08:18Z"
     }
   ],
   "downloads": [
     {
       "platform": "win-x64",
       "kind": "portable-zip",
-      "url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.57/InsightFlow-0.10.57-win-x64-portable.zip",
-      "sha256": "bf15722b4e7bbe75bb2f3e498036afdba07e71e796a1a3d42a25a9045fbf760b",
-      "size": 111167204
+      "url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.58/InsightFlow-0.10.58-win-x64-portable.zip",
+      "sha256": "a90249352bccf18073a885bdca66a29e06b3cc94cad0235b6e7228b7732c0132",
+      "size": 111170146
     },
     {
       "platform": "win-arm64",
       "kind": "portable-zip",
-      "url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.57/InsightFlow-0.10.57-win-arm64-portable.zip",
-      "sha256": "d0e85f3a6e58fde80f555ef930e09bb8f8c70df9455cfe8a5e1dfcc29464e402",
-      "size": 107514513
+      "url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.58/InsightFlow-0.10.58-win-arm64-portable.zip",
+      "sha256": "0237e361129893936c353900f95ca4fa2dbd25a8da73ca56549f79dd8bac3754",
+      "size": 107517466
     }
   ]
 }
