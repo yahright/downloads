@@ -1,8 +1,27 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-01T23:36:53.045Z",
+  "generated_at": "2026-12-02T00:51:49.412Z",
   "releases": [
+    {
+      "tag_name": "quicknav-vscode-v0.9.0",
+      "name": "QuickNav for VS Code 0.9.0",
+      "published_at": "2026-12-02T00:51:23Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "quicknav-vscode-0.9.0.vsix",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/quicknav-vscode-v0.9.0/quicknav-vscode-0.9.0.vsix",
+          "size": 560022
+        },
+        {
+          "name": "quicknav-vscode-0.9.0.vsix.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/quicknav-vscode-v0.9.0/quicknav-vscode-0.9.0.vsix.sha256",
+          "size": 94
+        }
+      ]
+    },
     {
       "tag_name": "codemap-v0.1.29",
       "name": "CodeMap v0.1.29",
