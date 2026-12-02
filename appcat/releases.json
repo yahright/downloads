@@ -1,8 +1,22 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-02T05:53:22.716Z",
+  "generated_at": "2026-12-02T05:59:01.391Z",
   "releases": [
+    {
+      "tag_name": "codemap-vs-v0.1.17",
+      "name": "CodeMap for Visual Studio v0.1.17",
+      "published_at": "2026-12-02T05:58:34Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "CodeMap.VS-0.1.17.vsix",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/codemap-vs-v0.1.17/CodeMap.VS-0.1.17.vsix",
+          "size": 5213654
+        }
+      ]
+    },
     {
       "tag_name": "codemap-v0.1.30",
       "name": "CodeMap v0.1.30",
