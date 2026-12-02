@@ -1,24 +1,24 @@
 {
   "product": "oredit",
-  "version": "0.1.68",
+  "version": "0.1.69",
   "platform": "windows",
   "channel": "beta",
-  "source_sha": "8e6092739895fae124fc0debbd9f5679c409747b",
-  "release_url": "https://github.com/yahright/downloads/releases/tag/oredit-v0.1.68",
-  "published_at": "2026-11-29T23:25:46.014635+00:00",
+  "source_sha": "c37db0673c0b908ab036ad0ff318cc9901324b12",
+  "release_url": "https://github.com/yahright/downloads/releases/tag/oredit-v0.1.69",
+  "published_at": "2026-12-02T04:30:45.995385+00:00",
   "assets": [
     {
       "architecture": "x64",
-      "url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.68/oredit-0.1.68-windows-x64.zip",
-      "sha256": "0aed4ef487d10fa841fae39c0cf71e0e540779a3381522a020507c71114d929b",
-      "bytes": 5625328
+      "url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.69/oredit-0.1.69-windows-x64.zip",
+      "sha256": "2bf218eca883062e60e690241f4ab3f310e15df82f36e51368cb3c0735edeece",
+      "bytes": 5626043
     },
     {
       "architecture": "arm64",
-      "url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.68/oredit-0.1.68-windows-arm64.zip",
-      "sha256": "5dc369710cce2c3db20199bb68efe3d74bf33933804c002bb2c2de3bf53a1161",
-      "bytes": 4956214
+      "url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.69/oredit-0.1.69-windows-arm64.zip",
+      "sha256": "15c98e73b475ef6f3e60bcadf18976e055645b388815436d416b543887363235",
+      "bytes": 4956379
     }
   ],
-  "notes": "oredit 0.1.68 Windows beta\n\n- アプリアイコンを更新しました。\n- ファイルを開くときの進捗をステータスバーに表示します。\n- Grep結果の一致箇所だけを強調し、結果タブを閉じるときに設定フォルダーのgrep-resultsへ連番で保存します。保存に失敗した場合はタブを保持します。\n\nWindows 10/11 x64 and arm64, static MSVC runtime, bundled license notices in six files, including Sgrep/RE2/Abseil/SIMDe/Sparser. Common Release tests and Windows native self-tests pass for each published architecture. Unsigned beta. Real Microsoft IME candidate interaction, power-loss recovery, physical disk-full and the 100ms GUI-present budget remain acceptance items. macOS is not included in this Windows release.\n"
+  "notes": "oredit 0.1.69 Windows beta\n\n- 日本語入力を確定する前に Backspace で消した文字が、画面に残る不具合を修正しました。\n\nWindows 10/11 x64 and arm64, static MSVC runtime, bundled license notices in six files, including Sgrep/RE2/Abseil/SIMDe/Sparser. Common Release tests and Windows native self-tests pass for each published architecture. Unsigned beta. Real Microsoft IME candidate interaction, power-loss recovery, physical disk-full and the 100ms GUI-present budget remain acceptance items. macOS is not included in this Windows release.\n"
 }
