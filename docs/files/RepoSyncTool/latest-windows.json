@@ -1,26 +1,26 @@
 {
-    "version":  "0.29.24",
-    "channel":  "Beta",
-    "releaseTag":  "reposynctool-v0.29.24",
-    "sourceCommit":  "e431a74816e0d87e0f3e55c655e5ccbbcf7b6ab9",
-    "publishedAtUtc":  "2026-11-29T23:39:21.9969126+00:00",
-    "notes":  "# RepoSyncTool 0.29.24 ベータ（Windows）\n\n- バイナリ差分の16進比較を必要なときに作成し、大きなファイルを開く際の画面停止を軽減しました。\n- 追跡中のファイルを無視に追加すると、Git の追跡解除を提案するようにしました。\n- Issue・PR の接続先追加時にリポジトリのリモートから接続情報を自動入力し、PR のマージ方式の説明を追加しました。\n",
-    "downloads":  [
-                      {
-                          "platform":  "win-x64",
-                          "kind":  "portable-zip",
-                          "url":  "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.24/RepoSyncTool-0.29.24-win-x64-portable.zip",
-                          "sha256":  "c4712099d956715a710e1c7b735ca53b13c9c48099300f21ac0dde4200b60f29",
-                          "size":  51801591,
-                          "signed":  false
-                      },
-                      {
-                          "platform":  "win-arm64",
-                          "kind":  "portable-zip",
-                          "url":  "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.24/RepoSyncTool-0.29.24-win-arm64-portable.zip",
-                          "sha256":  "0145148998f24c6d843f2cc8b7855972eae9216f7bba1ef6dfb718063f234b81",
-                          "size":  49520450,
-                          "signed":  false
-                      }
-                  ]
+  "version": "0.29.26",
+  "channel": "Beta",
+  "releaseTag": "reposynctool-v0.29.26",
+  "sourceCommit": "1041fdebb9025b11d86aeeecb4ef80816e151ce1",
+  "publishedAtUtc": "2026-12-03T00:34:07.0909692+00:00",
+  "notes": "# RepoSyncTool 0.29.26 ベータ（Windows）\n\n- フェッチなどのダイアログを開いたときに、ダイアログへキーボードフォーカスを移します。Enter で実行でき、背後の履歴の選択が動きません。\n- 大きな差分ウィンドウを開いたまま履歴に戻っても、選んだファイルの差分を表示します。履歴側の「差分を表示」で表示・非表示を切り替えられます。\n- リポジトリのツールバーから開く Issue・PR を、そのリポジトリの接続先に絞ります。接続先が未登録の場合は追加を案内します。\n",
+  "downloads": [
+    {
+      "platform": "win-x64",
+      "kind": "portable-zip",
+      "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.26/RepoSyncTool-0.29.26-win-x64-portable.zip",
+      "sha256": "66b24d4ef2db1b4c03d1ea1d3e75093821595dcb9f869e7923cccc89a21a79e9",
+      "size": 53387734,
+      "signed": false
+    },
+    {
+      "platform": "win-arm64",
+      "kind": "portable-zip",
+      "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.26/RepoSyncTool-0.29.26-win-arm64-portable.zip",
+      "sha256": "ba928351c88c81b8f90f87b4956a6a04c530d62dc3e7643bb6ba30a27560df4d",
+      "size": 50991937,
+      "signed": false
+    }
+  ]
 }
