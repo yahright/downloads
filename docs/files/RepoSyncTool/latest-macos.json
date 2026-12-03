@@ -1,25 +1,25 @@
 {
-  "version": "0.29.25",
+  "version": "0.29.28",
   "channel": "Beta",
-  "releaseTag": "reposynctool-v0.29.25",
-  "sourceCommit": "85c7fe79b94647414e3e35c78fa31456c08453de",
-  "publishedAtUtc": "2026-12-01T05:39:38.3392880+00:00",
-  "notes": "# RepoSyncTool 0.29.25 ベータ（macOS）\n\n- リポジトリ画面のツールバーから Issue・PR を開いたとき、そのリポジトリの接続先を選ぶようにしました。これまでは接続先が1件だけだと、別のリポジトリの一覧が表示されていました。\n- そのリポジトリの接続先がまだ無いときは、一覧の代わりに「このリポジトリを接続先に追加…」と「登録済みのほかの接続先を見る」を表示します。追加ではリモートの URL から接続情報を入力しておきます。\n- リポジトリ一覧（⌂ 一覧）からの Issue・PR は、これまでどおり登録済みの全接続先をまとめて表示します。\n",
+  "releaseTag": "reposynctool-v0.29.28",
+  "sourceCommit": "282885b7e83c746d48b5c38f3e6f591384feb7af",
+  "publishedAtUtc": "2026-12-03T11:08:09.354420+00:00",
+  "notes": "# RepoSyncTool 0.29.28 ベータ（macOS）\n\n- フェッチなどのダイアログで Enter キーによる実行がしやすくなりました。\n- 大きな差分ウィンドウを開いたまま履歴に戻っても、選んだファイルの差分を表示します。\n- 左バーのお気に入り表示と、チェックアウト前に履歴へ表示するブランチの範囲を選ぶ機能を追加しました。\n- リポジトリ一覧の状態色を見やすくし、サブモジュールの状態表示を修正しました。\n- 差分ペイン上部をコンパクトにしました。\n",
   "downloads": [
     {
       "platform": "osx-arm64",
       "kind": "app-zip",
-      "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.25/RepoSyncTool-0.29.25-osx-arm64.zip",
-      "sha256": "d03955557b6545609c8ead041101624259a88e2d7bac69791d671158100ed4cc",
-      "size": 49606984,
+      "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.28/RepoSyncTool-0.29.28-osx-arm64.zip",
+      "sha256": "40865dbb454af272a333c2b886d2ee1e29540b55161d2009f5311fc378738ae5",
+      "size": 49616080,
       "signed": true
     },
     {
       "platform": "osx-x64",
       "kind": "app-zip",
-      "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.25/RepoSyncTool-0.29.25-osx-x64.zip",
-      "sha256": "34f596afbb21ada4b4274ecc6d0c1395c847e9d7146748823b16ce864cff1c43",
-      "size": 55324299,
+      "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.28/RepoSyncTool-0.29.28-osx-x64.zip",
+      "sha256": "29ce100f8401590771202fe6989d3c3723d9b09ac27ba45cc393a9a557ea86e6",
+      "size": 55333145,
       "signed": true
     }
   ]
