@@ -1,24 +1,24 @@
 {
   "product": "oredit",
-  "version": "0.1.69",
+  "version": "0.1.70",
   "platform": "windows",
   "channel": "beta",
-  "source_sha": "c37db0673c0b908ab036ad0ff318cc9901324b12",
-  "release_url": "https://github.com/yahright/downloads/releases/tag/oredit-v0.1.69",
-  "published_at": "2026-12-02T04:30:45.995385+00:00",
+  "source_sha": "30cdd31ba8f2b497099e0a71eb0c5f98d4df62bb",
+  "release_url": "https://github.com/yahright/downloads/releases/tag/oredit-v0.1.70",
+  "published_at": "2026-12-03T09:00:25.266064+00:00",
   "assets": [
     {
       "architecture": "x64",
-      "url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.69/oredit-0.1.69-windows-x64.zip",
-      "sha256": "2bf218eca883062e60e690241f4ab3f310e15df82f36e51368cb3c0735edeece",
-      "bytes": 5626043
+      "url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.70/oredit-0.1.70-windows-x64.zip",
+      "sha256": "8becf7dc828e6a34a1ee18b1b9f7dab11fa88d544f952c9e50f86f6d7749d816",
+      "bytes": 5627341
     },
     {
       "architecture": "arm64",
-      "url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.69/oredit-0.1.69-windows-arm64.zip",
-      "sha256": "15c98e73b475ef6f3e60bcadf18976e055645b388815436d416b543887363235",
-      "bytes": 4956379
+      "url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.70/oredit-0.1.70-windows-arm64.zip",
+      "sha256": "ebfeeb4575e57dea09f25fad10e381b98c6ef724972f348a77e501005e6bedda",
+      "bytes": 4956513
     }
   ],
-  "notes": "oredit 0.1.69 Windows beta\n\n- 日本語入力を確定する前に Backspace で消した文字が、画面に残る不具合を修正しました。\n\nWindows 10/11 x64 and arm64, static MSVC runtime, bundled license notices in six files, including Sgrep/RE2/Abseil/SIMDe/Sparser. Common Release tests and Windows native self-tests pass for each published architecture. Unsigned beta. Real Microsoft IME candidate interaction, power-loss recovery, physical disk-full and the 100ms GUI-present budget remain acceptance items. macOS is not included in this Windows release.\n"
+  "notes": "oredit 0.1.70 Windows beta\n\n- CSV表でマウスの水平ホイールが反応しない不具合を修正しました。Shift＋縦ホイールでも左右に移動できます。\n- ［ツール］→［データ］→［1行目をヘッダーとして扱う］を追加しました。オンにすると先頭行が固定され、ソートやフィルタの見出し行数の初期値も1になります。元のCSVは変更しません。\n\nWindows 10/11 x64 and arm64, static MSVC runtime, bundled license notices in six files, including Sgrep/RE2/Abseil/SIMDe/Sparser. Common Release tests and Windows native self-tests pass for each published architecture. Unsigned beta. Real Microsoft IME candidate interaction, power-loss recovery, physical disk-full and the 100ms GUI-present budget remain acceptance items. macOS is not included in this Windows release.\n"
 }
