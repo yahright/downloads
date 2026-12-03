@@ -1,25 +1,25 @@
 {
-  "version": "0.29.26",
+  "version": "0.29.27",
   "channel": "Beta",
-  "releaseTag": "reposynctool-v0.29.26",
-  "sourceCommit": "1041fdebb9025b11d86aeeecb4ef80816e151ce1",
-  "publishedAtUtc": "2026-12-03T00:34:07.0909692+00:00",
-  "notes": "# RepoSyncTool 0.29.26 ベータ（Windows）\n\n- フェッチなどのダイアログを開いたときに、ダイアログへキーボードフォーカスを移します。Enter で実行でき、背後の履歴の選択が動きません。\n- 大きな差分ウィンドウを開いたまま履歴に戻っても、選んだファイルの差分を表示します。履歴側の「差分を表示」で表示・非表示を切り替えられます。\n- リポジトリのツールバーから開く Issue・PR を、そのリポジトリの接続先に絞ります。接続先が未登録の場合は追加を案内します。\n",
+  "releaseTag": "reposynctool-v0.29.27",
+  "sourceCommit": "3f33c9c7beb747f65f70ee0edafdabdcee691d6d",
+  "publishedAtUtc": "2026-12-03T07:03:03.8529100+00:00",
+  "notes": "# RepoSyncTool 0.29.27 ベータ（Windows）\n\n- 左バーのお気に入りを、通常のブランチの絞り込みにかかわらず上部に表示します。「絞込」の「お気に入りを表示」で切り替えられます。\n- ブランチをチェックアウトする前に、履歴へ表示するブランチの範囲を選べます。左バーも同じ範囲に絞れます。\n- 「履歴に表示するブランチ」に、すべて・現在のブランチ・派生ブランチ込み・各 worktree をすぐ選べるボタンを追加しました。\n- リポジトリ一覧の「状態」を色分けし、ダークテーマや選択行でも読みやすくしました。\n",
   "downloads": [
     {
       "platform": "win-x64",
       "kind": "portable-zip",
-      "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.26/RepoSyncTool-0.29.26-win-x64-portable.zip",
-      "sha256": "66b24d4ef2db1b4c03d1ea1d3e75093821595dcb9f869e7923cccc89a21a79e9",
-      "size": 53387734,
+      "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.27/RepoSyncTool-0.29.27-win-x64-portable.zip",
+      "sha256": "1b95dc18bd0ba4a963b0b921ace8e5f5dc56681ca5d7533f3121945a113d969c",
+      "size": 53394630,
       "signed": false
     },
     {
       "platform": "win-arm64",
       "kind": "portable-zip",
-      "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.26/RepoSyncTool-0.29.26-win-arm64-portable.zip",
-      "sha256": "ba928351c88c81b8f90f87b4956a6a04c530d62dc3e7643bb6ba30a27560df4d",
-      "size": 50991937,
+      "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.27/RepoSyncTool-0.29.27-win-arm64-portable.zip",
+      "sha256": "50c7f7bc34d0ea58cb3afb359d5f6cc432e0c4fd1df909abf44bab06b86c5ad3",
+      "size": 50998801,
       "signed": false
     }
   ]
