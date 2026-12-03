@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-03T12:53:37Z",
+  "generated_at": "2026-12-03T13:02:17Z",
   "packages": [
     {
       "id": "deckstudio",
@@ -693,8 +693,8 @@
           "version": "0.1.0",
           "kind": "zip",
           "url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.0/AIWorkView-0.1.0-macos-arm64-app.zip",
-          "sha256": "1e1fb5dd25093aa1845ecb3b4dc2f6ff667b5343c5821001c2b9228597df8c51",
-          "size": 29767038,
+          "sha256": "4709b2db458831f946cd0d76c46eedf75d4ec6602511d898271c6319f0724c6d",
+          "size": 29740757,
           "strip_components": 0,
           "entry": "AI Work View.app",
           "version_kind": "plist",
