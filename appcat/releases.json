@@ -1,8 +1,22 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-03T13:03:07.805Z",
+  "generated_at": "2026-12-03T20:42:01.869Z",
   "releases": [
+    {
+      "tag_name": "codemap-v0.1.32",
+      "name": "CodeMap v0.1.32",
+      "published_at": "2026-12-03T20:41:34Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "codemap-0.1.32.vsix",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/codemap-v0.1.32/codemap-0.1.32.vsix",
+          "size": 1789127
+        }
+      ]
+    },
     {
       "tag_name": "reposynctool-v0.29.28",
       "name": "RepoSyncTool 0.29.28 (macOS beta)",
@@ -135,6 +149,35 @@
           "name": "LogMonitor-0.20.0-x64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/logmonitor-v0.20.0/LogMonitor-0.20.0-x64.zip.sha256",
           "size": 93
+        }
+      ]
+    },
+    {
+      "tag_name": "aiworkview-v0.1.1",
+      "name": "AI Work View 0.1.1 Beta (macOS)",
+      "published_at": "2026-12-03T20:09:12Z",
+      "draft": false,
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "AIWorkView-0.1.1-macos-arm64-app.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.1/AIWorkView-0.1.1-macos-arm64-app.zip",
+          "size": 29748643
+        },
+        {
+          "name": "AIWorkView-0.1.1-macos-arm64-app.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.1/AIWorkView-0.1.1-macos-arm64-app.zip.sha256",
+          "size": 103
+        },
+        {
+          "name": "AIWorkView-0.1.1-macos-arm64.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.1/AIWorkView-0.1.1-macos-arm64.dmg",
+          "size": 33853734
+        },
+        {
+          "name": "AIWorkView-0.1.1-macos-arm64.dmg.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.1/AIWorkView-0.1.1-macos-arm64.dmg.sha256",
+          "size": 99
         }
       ]
     },
