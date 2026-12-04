@@ -1,26 +1,26 @@
 {
-  "version": "0.29.30",
-  "channel": "Beta",
-  "releaseTag": "reposynctool-v0.29.30",
-  "sourceCommit": "f0b49eb31335de2b83ac02cb873373ba215f7132",
-  "publishedAtUtc": "2026-12-04T07:55:50.3635717+00:00",
-  "notes": "# RepoSyncTool 0.29.30 ベータ（Windows）\n\n- 一覧とリポジトリ画面の ⚙ →「ショートカット…」から、タブ切替・状態更新・コマンドパレット・ツールバーなどのキーを変更できます。変更は開いているタブにすぐ反映されます。\n- 「⌂ 一覧」タブを色で区別しました。変更あり・未取得・未プッシュの件数は、一覧の ⚙ →「一覧タブに件数を表示」で切り替えられます。\n- コミットメッセージ欄の Ctrl+Enter で、通常の検証を通してローカルにコミットできます。\n- プッシュ中のダイアログに、送信先のリモート名が表示されます。\n- チェリーピックの「操作を一括変更」から、全コミットまたは選択した複数コミットをまとめて Edit、Squash、Fixup などに変更できます。\n",
-  "downloads": [
-    {
-      "platform": "win-x64",
-      "kind": "portable-zip",
-      "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.30/RepoSyncTool-0.29.30-win-x64-portable.zip",
-      "sha256": "5a902026bf3f78d1dd46a19c02aafc85c01eeb5140676650c8d91b3f61f324c9",
-      "size": 53405361,
-      "signed": false
-    },
-    {
-      "platform": "win-arm64",
-      "kind": "portable-zip",
-      "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.30/RepoSyncTool-0.29.30-win-arm64-portable.zip",
-      "sha256": "3b0f9790ad122c5f63eb248fa1c24f7dd2287c6f17bae52d31d8b07b8b9f15b0",
-      "size": 51009562,
-      "signed": false
-    }
-  ]
+    "version":  "0.29.31",
+    "channel":  "Beta",
+    "releaseTag":  "reposynctool-v0.29.31",
+    "sourceCommit":  "c99e82ecf72c08c8f5277c9d95e2552649fac99f",
+    "publishedAtUtc":  "2026-12-04T13:10:42.3984935+00:00",
+    "notes":  "# RepoSyncTool 0.29.31 ベータ（Windows）\n\n- コードの文字を見やすくしました。既定のフォントを Cascadia Mono 13px（無ければ Menlo → Consolas）にし、⚙ →「コードの文字（フォント・サイズ）…」でフォントとサイズを選べます。差分・ファイル内容・Blame・コンフリクト解決などコードを表示する画面にすぐ反映されます。\n- 外部の AI ツールへレビューを頼む依頼文を作れます。履歴で選んだコミット、ファイル一覧のファイル、差分の変更箇所を右クリックし、依頼文をコピーまたは保存します。既定ではパス・コミット・行と差分を見る git コマンドを入れ、差分本文を含めることもできます。\n- ファイルの文字コードを、ライト・ダークのテーマに合わせた色で見分けられます。\n- レビュー済みのマークを切り替えても、選んでいる差分が変わらないようにしました。\n",
+    "downloads":  [
+                      {
+                          "platform":  "win-x64",
+                          "kind":  "portable-zip",
+                          "url":  "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.31/RepoSyncTool-0.29.31-win-x64-portable.zip",
+                          "sha256":  "7281968f6248df22b31bdf50136d1239d1986d4321c43d114e9bfe9c9f56d7a7",
+                          "size":  51851597,
+                          "signed":  false
+                      },
+                      {
+                          "platform":  "win-arm64",
+                          "kind":  "portable-zip",
+                          "url":  "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.31/RepoSyncTool-0.29.31-win-arm64-portable.zip",
+                          "sha256":  "63504c71cd34a87d145ed63b3056b243a8e0297d1c39418eca24df4098c8225a",
+                          "size":  49570468,
+                          "signed":  false
+                      }
+                  ]
 }
