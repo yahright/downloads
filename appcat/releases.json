@@ -1,8 +1,37 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-04T00:04:07.172Z",
+  "generated_at": "2026-12-04T00:18:00.893Z",
   "releases": [
+    {
+      "tag_name": "insightflow-v0.10.59",
+      "name": "InsightFlow 0.10.59",
+      "published_at": "2026-12-04T00:17:31Z",
+      "draft": false,
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "InsightFlow-0.10.59-win-arm64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.59/InsightFlow-0.10.59-win-arm64-portable.zip",
+          "size": 107517686
+        },
+        {
+          "name": "InsightFlow-0.10.59-win-arm64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.59/InsightFlow-0.10.59-win-arm64-portable.zip.sha256",
+          "size": 110
+        },
+        {
+          "name": "InsightFlow-0.10.59-win-x64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.59/InsightFlow-0.10.59-win-x64-portable.zip",
+          "size": 111170369
+        },
+        {
+          "name": "InsightFlow-0.10.59-win-x64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.59/InsightFlow-0.10.59-win-x64-portable.zip.sha256",
+          "size": 108
+        }
+      ]
+    },
     {
       "tag_name": "codemap-v0.1.32",
       "name": "CodeMap v0.1.32",
