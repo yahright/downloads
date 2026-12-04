@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-04T01:03:33.257Z",
+  "generated_at": "2026-12-04T02:42:24.022Z",
   "releases": [
     {
       "tag_name": "appcat-v0.4.6",
@@ -29,6 +29,35 @@
           "name": "appcat-0.4.6-windows-arm64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.6/appcat-0.4.6-windows-arm64.zip.sha256",
           "size": 98
+        }
+      ]
+    },
+    {
+      "tag_name": "reposynctool-v0.29.29",
+      "name": "RepoSyncTool 0.29.29 (Windows beta)",
+      "published_at": "2026-12-04T02:41:34Z",
+      "draft": false,
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "RepoSyncTool-0.29.29-win-arm64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.29/RepoSyncTool-0.29.29-win-arm64-portable.zip",
+          "size": 51005322
+        },
+        {
+          "name": "RepoSyncTool-0.29.29-win-arm64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.29/RepoSyncTool-0.29.29-win-arm64-portable.zip.sha256",
+          "size": 110
+        },
+        {
+          "name": "RepoSyncTool-0.29.29-win-x64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.29/RepoSyncTool-0.29.29-win-x64-portable.zip",
+          "size": 53401117
+        },
+        {
+          "name": "RepoSyncTool-0.29.29-win-x64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.29/RepoSyncTool-0.29.29-win-x64-portable.zip.sha256",
+          "size": 108
         }
       ]
     },
