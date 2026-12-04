@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-04T05:44:49.049Z",
+  "generated_at": "2026-12-04T07:10:11.874Z",
   "releases": [
     {
       "tag_name": "appcat-v0.4.6",
@@ -58,6 +58,45 @@
           "name": "RepoSyncTool-0.29.29-win-x64-portable.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.29/RepoSyncTool-0.29.29-win-x64-portable.zip.sha256",
           "size": 108
+        }
+      ]
+    },
+    {
+      "tag_name": "oredit-v0.1.72",
+      "name": "oredit 0.1.72 Windows beta",
+      "published_at": "2026-12-04T07:09:33Z",
+      "draft": false,
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "manifest-arm64.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.72/manifest-arm64.json",
+          "size": 1495
+        },
+        {
+          "name": "manifest-x64.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.72/manifest-x64.json",
+          "size": 1451
+        },
+        {
+          "name": "oredit-0.1.72-windows-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.72/oredit-0.1.72-windows-arm64.zip",
+          "size": 4970577
+        },
+        {
+          "name": "oredit-0.1.72-windows-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.72/oredit-0.1.72-windows-arm64.zip.sha256",
+          "size": 99
+        },
+        {
+          "name": "oredit-0.1.72-windows-x64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.72/oredit-0.1.72-windows-x64.zip",
+          "size": 5637957
+        },
+        {
+          "name": "oredit-0.1.72-windows-x64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.72/oredit-0.1.72-windows-x64.zip.sha256",
+          "size": 97
         }
       ]
     },
