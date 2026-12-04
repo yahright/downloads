@@ -1,24 +1,24 @@
 {
   "product": "oredit",
-  "version": "0.1.70",
+  "version": "0.1.72",
   "platform": "windows",
   "channel": "beta",
-  "source_sha": "30cdd31ba8f2b497099e0a71eb0c5f98d4df62bb",
-  "release_url": "https://github.com/yahright/downloads/releases/tag/oredit-v0.1.70",
-  "published_at": "2026-12-03T09:00:25.266064+00:00",
+  "source_sha": "5b09ce02005368414ffe414269d76239ad69ccf2",
+  "release_url": "https://github.com/yahright/downloads/releases/tag/oredit-v0.1.72",
+  "published_at": "2026-12-04T07:09:26.601760+00:00",
   "assets": [
     {
       "architecture": "x64",
-      "url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.70/oredit-0.1.70-windows-x64.zip",
-      "sha256": "8becf7dc828e6a34a1ee18b1b9f7dab11fa88d544f952c9e50f86f6d7749d816",
-      "bytes": 5627341
+      "url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.72/oredit-0.1.72-windows-x64.zip",
+      "sha256": "66cc60eeaa2d6c32fb0a88b0e15ffeede961d9897327a17c8c0ec7043a5399e1",
+      "bytes": 5637957
     },
     {
       "architecture": "arm64",
-      "url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.70/oredit-0.1.70-windows-arm64.zip",
-      "sha256": "ebfeeb4575e57dea09f25fad10e381b98c6ef724972f348a77e501005e6bedda",
-      "bytes": 4956513
+      "url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.72/oredit-0.1.72-windows-arm64.zip",
+      "sha256": "e20ba04316bdf666065d2d89789be041d25f8147c764f98506f7db78f09b1fec",
+      "bytes": 4970577
     }
   ],
-  "notes": "oredit 0.1.70 Windows beta\n\n- CSV表でマウスの水平ホイールが反応しない不具合を修正しました。Shift＋縦ホイールでも左右に移動できます。\n- ［ツール］→［データ］→［1行目をヘッダーとして扱う］を追加しました。オンにすると先頭行が固定され、ソートやフィルタの見出し行数の初期値も1になります。元のCSVは変更しません。\n\nWindows 10/11 x64 and arm64, static MSVC runtime, bundled license notices in six files, including Sgrep/RE2/Abseil/SIMDe/Sparser. Common Release tests and Windows native self-tests pass for each published architecture. Unsigned beta. Real Microsoft IME candidate interaction, power-loss recovery, physical disk-full and the 100ms GUI-present budget remain acceptance items. macOS is not included in this Windows release.\n"
+  "notes": "oredit 0.1.72 Windows beta\n\n- 折り返しなしで本文が画面に収まらない場合に、右側の縦スクロールバーを表示します。\n- TSVを表表示にするとタブで列を分けます。200件単位の読み込み境界で、末尾に到達したときのエラーを修正しました。\n- CSV／TSVの列色を見分けやすくし、設定から変更できるようにしました。表の左上で見出し行を切り替えられます。\n- 一括置換の「プレビュー」で、適用前に置換対象を本文にマークし、件数を表示します。\n- 折り返しや行番号などの表示設定を保存し、次回起動時に復元します。\n\nWindows 10/11 x64 and arm64, static MSVC runtime, bundled license notices in six files, including Sgrep/RE2/Abseil/SIMDe/Sparser. Common Release tests and Windows native self-tests pass for each published architecture. Unsigned beta. Real Microsoft IME candidate interaction, power-loss recovery, physical disk-full and the 100ms GUI-present budget remain acceptance items. macOS is not included in this Windows release.\n"
 }
