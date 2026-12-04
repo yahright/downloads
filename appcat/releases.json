@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-04T02:42:24.022Z",
+  "generated_at": "2026-12-04T02:55:49.250Z",
   "releases": [
     {
       "tag_name": "appcat-v0.4.6",
@@ -366,7 +366,7 @@
     },
     {
       "tag_name": "aiworkview-v0.1.1",
-      "name": "AI Work View 0.1.1 Beta (macOS)",
+      "name": "AI Work View 0.1.1 Beta (macOS / Windows)",
       "published_at": "2026-12-03T20:09:12Z",
       "draft": false,
       "prerelease": true,
@@ -390,6 +390,16 @@
           "name": "AIWorkView-0.1.1-macos-arm64.dmg.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.1/AIWorkView-0.1.1-macos-arm64.dmg.sha256",
           "size": 99
+        },
+        {
+          "name": "AIWorkView-0.1.1-windows-x64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.1/AIWorkView-0.1.1-windows-x64.zip",
+          "size": 24920505
+        },
+        {
+          "name": "AIWorkView-0.1.1-windows-x64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.1/AIWorkView-0.1.1-windows-x64.zip.sha256",
+          "size": 100
         }
       ]
     },
