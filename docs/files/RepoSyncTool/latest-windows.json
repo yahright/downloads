@@ -1,25 +1,25 @@
 {
-  "version": "0.29.29",
+  "version": "0.29.30",
   "channel": "Beta",
-  "releaseTag": "reposynctool-v0.29.29",
-  "sourceCommit": "dcacb706f2d843a34b62c270933bb4fbcb21d3b9",
-  "publishedAtUtc": "2026-12-04T02:27:35.0850905+00:00",
-  "notes": "# RepoSyncTool 0.29.29 ベータ（Windows）\n\n- 履歴の「下部を隠す」または Ctrl+Shift+Y で、コミット詳細・変更ファイル・差分をまとめて隠せます。履歴一覧が下まで広がり、再表示するとスプリッターの位置が戻ります。\n- コミットのエラー画面から「無視してコミット」で、文字コード検査と Git の検証フックを今回だけ省略して再試行できます。コミット欄の「⋯」からリポジトリごとに設定を記憶できます。\n- コミット欄の「⋯」とコミットのエラー画面から、そのリポジトリの Git フック一覧を開けます。\n- 最近チェックアウトしたローカルブランチを最大5本選び、履歴に表示できます。\n- アプリの更新ファイルをダウンロード中に、キャンセルや更新画面を閉じる操作ができます。\n",
+  "releaseTag": "reposynctool-v0.29.30",
+  "sourceCommit": "f0b49eb31335de2b83ac02cb873373ba215f7132",
+  "publishedAtUtc": "2026-12-04T07:55:50.3635717+00:00",
+  "notes": "# RepoSyncTool 0.29.30 ベータ（Windows）\n\n- 一覧とリポジトリ画面の ⚙ →「ショートカット…」から、タブ切替・状態更新・コマンドパレット・ツールバーなどのキーを変更できます。変更は開いているタブにすぐ反映されます。\n- 「⌂ 一覧」タブを色で区別しました。変更あり・未取得・未プッシュの件数は、一覧の ⚙ →「一覧タブに件数を表示」で切り替えられます。\n- コミットメッセージ欄の Ctrl+Enter で、通常の検証を通してローカルにコミットできます。\n- プッシュ中のダイアログに、送信先のリモート名が表示されます。\n- チェリーピックの「操作を一括変更」から、全コミットまたは選択した複数コミットをまとめて Edit、Squash、Fixup などに変更できます。\n",
   "downloads": [
     {
       "platform": "win-x64",
       "kind": "portable-zip",
-      "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.29/RepoSyncTool-0.29.29-win-x64-portable.zip",
-      "sha256": "b0cde60fdbf9492ca71a998fc4ede304672f47fb158f9577cb25c41bbc29046c",
-      "size": 53401117,
+      "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.30/RepoSyncTool-0.29.30-win-x64-portable.zip",
+      "sha256": "5a902026bf3f78d1dd46a19c02aafc85c01eeb5140676650c8d91b3f61f324c9",
+      "size": 53405361,
       "signed": false
     },
     {
       "platform": "win-arm64",
       "kind": "portable-zip",
-      "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.29/RepoSyncTool-0.29.29-win-arm64-portable.zip",
-      "sha256": "390598ac33e20d101f1e8ad6de4371fbeaa82258fac6401c377caed6424ebd19",
-      "size": 51005322,
+      "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.30/RepoSyncTool-0.29.30-win-arm64-portable.zip",
+      "sha256": "3b0f9790ad122c5f63eb248fa1c24f7dd2287c6f17bae52d31d8b07b8b9f15b0",
+      "size": 51009562,
       "signed": false
     }
   ]
