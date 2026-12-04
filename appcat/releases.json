@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-04T13:11:49.541Z",
+  "generated_at": "2026-12-04T19:42:44.391Z",
   "releases": [
     {
       "tag_name": "appcat-v0.4.8",
@@ -378,6 +378,35 @@
           "name": "InsightFlow-0.10.59-win-x64-portable.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.59/InsightFlow-0.10.59-win-x64-portable.zip.sha256",
           "size": 108
+        }
+      ]
+    },
+    {
+      "tag_name": "deckstudio-v0.7.0",
+      "name": "Deck Studio 0.7.0 Beta (macOS)",
+      "published_at": "2026-12-04T19:42:09Z",
+      "draft": false,
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "DeckStudio-0.7.0-macos-arm64-app.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.7.0/DeckStudio-0.7.0-macos-arm64-app.zip",
+          "size": 27519724
+        },
+        {
+          "name": "DeckStudio-0.7.0-macos-arm64-app.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.7.0/DeckStudio-0.7.0-macos-arm64-app.zip.sha256",
+          "size": 103
+        },
+        {
+          "name": "DeckStudio-0.7.0-macos-arm64.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.7.0/DeckStudio-0.7.0-macos-arm64.dmg",
+          "size": 30619800
+        },
+        {
+          "name": "DeckStudio-0.7.0-macos-arm64.dmg.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.7.0/DeckStudio-0.7.0-macos-arm64.dmg.sha256",
+          "size": 99
         }
       ]
     },
