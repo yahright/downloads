@@ -699,6 +699,19 @@
           "entry": "AI Work View.app",
           "version_kind": "plist",
           "version_field": "CFBundleShortVersionString"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "version": "0.1.1",
+          "kind": "zip",
+          "url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.1/AIWorkView-0.1.1-windows-x64.zip",
+          "sha256": "4b376a5202c4c0b92dd10d2020a85b42547427d871ec71b8588d4fa277a7f3ad",
+          "size": 24920505,
+          "strip_components": 1,
+          "entry": "AIWorkView.exe",
+          "version_kind": "pe",
+          "version_field": "FileVersion"
         }
       ]
     }
