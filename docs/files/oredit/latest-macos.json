@@ -1,26 +1,26 @@
 {
     "product": "oredit",
     "platform": "macos",
-    "version": "0.1.71",
+    "version": "0.1.73",
     "channel": "beta",
-    "source_sha": "d3d0d13368b82930687caa116b5a81806547a351",
-    "release_url": "https://github.com/yahright/downloads/releases/tag/oredit-macos-v0.1.71",
-    "published_at": "2026-12-04T00:03:41Z",
+    "source_sha": "bf55863886428bf94c0c4c4b1e6165db94b23da8",
+    "release_url": "https://github.com/yahright/downloads/releases/tag/oredit-macos-v0.1.73",
+    "published_at": "2026-12-05T07:30:48Z",
     "assets": [
         {
             "architecture": "arm64",
-            "url": "https://github.com/yahright/downloads/releases/download/oredit-macos-v0.1.71/oredit-0.1.71-macos-arm64.zip",
-            "bytes": 4603607,
-            "sha256": "f7cb5d5c971745e7965111dc799c428a0b093f4e116c12c91b04dffaa905d4ba",
+            "url": "https://github.com/yahright/downloads/releases/download/oredit-macos-v0.1.73/oredit-0.1.73-macos-arm64.zip",
+            "bytes": 4638405,
+            "sha256": "37705bde9ab19aa6d9f44ca7d1c629b06028e3dccc5f1426b53da19462ef4c2e",
             "type": "zip"
         },
         {
             "architecture": "arm64",
-            "url": "https://github.com/yahright/downloads/releases/download/oredit-macos-v0.1.71/oredit-0.1.71-macos-arm64.dmg",
-            "bytes": 4903259,
-            "sha256": "54edc238b24cae2d18b220fe1af22968fa6c7096824af6d704de27bc2e7f9aa1",
+            "url": "https://github.com/yahright/downloads/releases/download/oredit-macos-v0.1.73/oredit-0.1.73-macos-arm64.dmg",
+            "bytes": 4947808,
+            "sha256": "e6b4be83ea4654a76a8dbc0068cf70e994c8ea98564000d755bf674fb95ce73d",
             "type": "dmg"
         }
     ],
-    "notes": "oredit 0.1.71 macOS beta\n\n- CSV/TSVの列の色分けを、ライト・ダークとも見分けやすい6色（青・赤・緑・赤紫・青緑・黄土）に変更しました。\n- CSV列の色を設定で変えられます（色の設定「CSV列1〜6（ライト）」「CSV列1〜6（ダーク）」、空欄で既定色）。\n- CSV表の左上の「見出し」チェックで、1行目を見出しとして扱うかを切り替えられます。\n\n既知の問題: 自動試験の一部（Markdown Liveの削除後の再解析、保存先のないGrep結果を閉じる動作、キーワードファイルの読み込み試験）が未解決です。\n\nApple Silicon（arm64）、macOS 13以降。Developer ID署名・Apple公証済みです。Intel Mac向けの公開版は0.1.48 universalのままです。\n"
+    "notes": "oredit 0.1.73 macOS beta\n\n- 左サイドバーの「JSON」タブで JSON と JSONL の構造を確認できます。ツリーと本文の位置を連動させ、キー・値・パスをコピーできます。構文エラーがあるときは「エラーへ」で該当箇所へ移動できます。\n- 一括置換の対象と件数をプレビューできます。折り返しと行番号の設定をファイルの種類ごとに保存します。\n- 縦スクロールバーで最終行まで移動できるようにし、TSV の表表示と末尾の判定を修正しました。\n\n既知の問題として、Grep 結果の保存確認、Markdown Live、キーワード設定の読み込みに関する自動試験に未解決の項目があります。\n\nApple Silicon（arm64）、macOS 13 以降に対応します。Developer ID 署名・Apple 公証済みです。Intel Mac 向けの最終 universal 版は 0.1.48 です。\n"
 }
