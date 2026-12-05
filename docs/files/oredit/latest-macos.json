@@ -4,22 +4,15 @@
     "version": "0.1.74",
     "channel": "beta",
     "source_sha": "a7851469ae0d150ba56c4cb35d61a9d0e2e4dbd9",
-    "release_url": "https://github.com/yahright/downloads/releases/tag/oredit-macos-v0.1.74",
+    "release_url": "https://github.com/yahright/downloads/releases/tag/oredit-v0.1.74",
     "published_at": "2026-12-05T11:02:45Z",
     "assets": [
         {
             "architecture": "arm64",
-            "url": "https://github.com/yahright/downloads/releases/download/oredit-macos-v0.1.74/oredit-0.1.74-macos-arm64.zip",
+            "url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.74/oredit-0.1.74-macos-arm64.zip",
             "bytes": 4657268,
             "sha256": "9a2edc799a74ff899e2a0fdaa3e6f671582a12815a8260e0b5add975106d7b92",
             "type": "zip"
-        },
-        {
-            "architecture": "arm64",
-            "url": "https://github.com/yahright/downloads/releases/download/oredit-macos-v0.1.74/oredit-0.1.74-macos-arm64.dmg",
-            "bytes": 4968508,
-            "sha256": "566388b21920d702f4735713cbc6115eb48ac11b9da82404e613c74b6624c51d",
-            "type": "dmg"
         }
     ],
     "notes": "oredit 0.1.74 macOS beta\n\n- JSON タブの検索欄でキーや値を検索できます。Enter または ↓ で次の一致へ、Shift+Enter または ↑ で前の一致へ移動します。\n- 検索欄に `$.items[3]` のようなパスを入力して、その要素へ移動できます。右クリックメニューからツリーの全展開（最大2,000件）と全折りたたみ、キー・値の検索対象の切り替えができます。\n- 詳細欄で日時、URL、メールアドレス、色、UUID、UNIX 時刻を推定表示します。\n\n既知の問題として、Grep 結果の保存確認、Markdown Live、キーワード設定の読み込みに関する自動試験に未解決の項目があります。\n\nApple Silicon（arm64）、macOS 13 以降に対応します。Developer ID 署名・Apple 公証済みです。Intel Mac 向けの最終 universal 版は 0.1.48 です。\n"
