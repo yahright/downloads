@@ -7,7 +7,7 @@
       "name": "Deck Studio",
       "type": "gui",
       "description": "Elgato Stream Deck MK.2 のキー編集・操作",
-      "latest": "0.7.0",
+      "latest": "0.7.1",
       "artifacts": [
         {
           "os": "windows",
@@ -38,11 +38,11 @@
         {
           "os": "darwin",
           "arch": "arm64",
-          "version": "0.7.0",
+          "version": "0.7.1",
           "kind": "zip",
-          "url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.7.0/DeckStudio-0.7.0-macos-arm64-app.zip",
-          "sha256": "9aae27a0b7063b4621a71165b9cfa045f3ea96928ff58e5e28ebf40a00503220",
-          "size": 27519724,
+          "url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.7.1/DeckStudio-0.7.1-macos-arm64-app.zip",
+          "sha256": "38dab38412e202c0c25a2c02357f1b1739a1b4bf1c298be40619f8f0e6fff5ac",
+          "size": 27522710,
           "strip_components": 0,
           "entry": "Deck Studio.app",
           "version_kind": "plist",
