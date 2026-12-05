@@ -1,8 +1,57 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-05T00:56:14.442Z",
+  "generated_at": "2026-12-05T01:16:17.304Z",
   "releases": [
+    {
+      "tag_name": "appcat-v0.4.13",
+      "name": "AppCat 0.4.13 (macOS)",
+      "published_at": "2026-12-05T01:15:46Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "appcat-0.4.13-darwin-amd64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.13/appcat-0.4.13-darwin-amd64.zip",
+          "size": 3838532
+        },
+        {
+          "name": "appcat-0.4.13-darwin-amd64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.13/appcat-0.4.13-darwin-amd64.zip.sha256",
+          "size": 97
+        },
+        {
+          "name": "appcat-0.4.13-darwin-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.13/appcat-0.4.13-darwin-arm64.zip",
+          "size": 3411946
+        },
+        {
+          "name": "appcat-0.4.13-darwin-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.13/appcat-0.4.13-darwin-arm64.zip.sha256",
+          "size": 97
+        },
+        {
+          "name": "AppCat-0.4.13-macos-amd64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.13/AppCat-0.4.13-macos-amd64.zip",
+          "size": 31613175
+        },
+        {
+          "name": "AppCat-0.4.13-macos-amd64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.13/AppCat-0.4.13-macos-amd64.zip.sha256",
+          "size": 96
+        },
+        {
+          "name": "AppCat-0.4.13-macos-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.13/AppCat-0.4.13-macos-arm64.zip",
+          "size": 30597810
+        },
+        {
+          "name": "AppCat-0.4.13-macos-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.13/AppCat-0.4.13-macos-arm64.zip.sha256",
+          "size": 96
+        }
+      ]
+    },
     {
       "tag_name": "reposynctool-v0.29.32",
       "name": "RepoSyncTool 0.29.32 (macOS beta)",
