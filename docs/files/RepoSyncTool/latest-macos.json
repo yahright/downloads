@@ -1,25 +1,25 @@
 {
-  "version": "0.29.28",
+  "version": "0.29.32",
   "channel": "Beta",
-  "releaseTag": "reposynctool-v0.29.28",
-  "sourceCommit": "282885b7e83c746d48b5c38f3e6f591384feb7af",
-  "publishedAtUtc": "2026-12-03T11:08:09.354420+00:00",
-  "notes": "# RepoSyncTool 0.29.28 ベータ（macOS）\n\n- フェッチなどのダイアログで Enter キーによる実行がしやすくなりました。\n- 大きな差分ウィンドウを開いたまま履歴に戻っても、選んだファイルの差分を表示します。\n- 左バーのお気に入り表示と、チェックアウト前に履歴へ表示するブランチの範囲を選ぶ機能を追加しました。\n- リポジトリ一覧の状態色を見やすくし、サブモジュールの状態表示を修正しました。\n- 差分ペイン上部をコンパクトにしました。\n",
+  "releaseTag": "reposynctool-v0.29.32",
+  "sourceCommit": "c6296c4a1afcf4c568a803f37e22d56b3785de64",
+  "publishedAtUtc": "2026-12-05T00:55:24.0125460+00:00",
+  "notes": "# RepoSyncTool 0.29.32 ベータ（macOS）\n\n前回の macOS 版 0.29.28 以降の変更（Windows 0.29.29〜0.29.31 の内容を含む）です。\n\n- Explorer で .md ファイルを開いたとき、見出しの「Markdown」で整形した文書として読めます。ON のまま他の .md を選んでも整形表示を続けます。\n- URL からのクローン中に、受信率・転送量・速度などの進み具合をステータス欄に表示します。\n- コードの文字を見やすくしました。⚙ →「コードの文字（フォント・サイズ）…」でフォントとサイズを選べ、差分・ファイル内容・Blame・コンフリクト解決などにすぐ反映されます。\n- 外部の AI ツールへレビューを頼む依頼文を、履歴のコミット・ファイル一覧・差分の変更箇所の右クリックから作れます。\n- ファイルの文字コードを、テーマに合わせた色で見分けられます。レビュー済みのマークを切り替えても、選んでいる差分が変わらないようにしました。\n- ⚙ →「ショートカット…」から、タブ切替・状態更新・コマンドパレット・ツールバーなどのキーを変更できます。\n- 「⌂ 一覧」タブを色で区別し、変更あり・未取得・未プッシュの件数を表示できます。\n- コミットメッセージ欄からキー操作でコミットでき、プッシュ中のダイアログに送信先のリモート名が表示されます。\n- チェリーピックの「操作を一括変更」で、複数のコミットをまとめて Edit・Squash・Fixup などに変えられます。\n- 履歴の「下部を隠す」で、コミット詳細・変更ファイル・差分をまとめて隠せます。\n- コミットのエラー画面から、文字コード検査と Git の検証フックを今回だけ省略して再試行できます。Git フックの一覧も開けます。\n- 最近チェックアウトしたローカルブランチを最大5本、履歴に表示できます。\n- アプリの更新ファイルのダウンロード中に、キャンセルや更新画面を閉じる操作ができます。\n",
   "downloads": [
     {
       "platform": "osx-arm64",
       "kind": "app-zip",
-      "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.28/RepoSyncTool-0.29.28-osx-arm64.zip",
-      "sha256": "40865dbb454af272a333c2b886d2ee1e29540b55161d2009f5311fc378738ae5",
-      "size": 49616080,
+      "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.32/RepoSyncTool-0.29.32-osx-arm64.zip",
+      "sha256": "497ec58a832bdde6f581f2696ca00b1f85ec5814c6f02edfb0457b0d8fad9952",
+      "size": 49658182,
       "signed": true
     },
     {
       "platform": "osx-x64",
       "kind": "app-zip",
-      "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.28/RepoSyncTool-0.29.28-osx-x64.zip",
-      "sha256": "29ce100f8401590771202fe6989d3c3723d9b09ac27ba45cc393a9a557ea86e6",
-      "size": 55333145,
+      "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.32/RepoSyncTool-0.29.32-osx-x64.zip",
+      "sha256": "74caa2287864930ad8388fd43ff45aeb48ce2492b230faee4da3df1831d0ecae",
+      "size": 55375552,
       "signed": true
     }
   ]
