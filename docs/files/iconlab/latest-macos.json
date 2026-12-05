@@ -1,0 +1,20 @@
+{
+    "product": "iconlab",
+    "name": "IconLabo",
+    "platform": "macos",
+    "version": "0.1.0",
+    "channel": "beta",
+    "source_sha": "f656f1918a1c9d9df2d447e39ed203ac3e8e5e48",
+    "release_url": "https://github.com/yahright/downloads/releases/tag/iconlab-v0.1.0",
+    "published_at": "2026-12-05T08:13:37Z",
+    "assets": [
+        {
+            "architecture": "arm64",
+            "url": "https://github.com/yahright/downloads/releases/download/iconlab-v0.1.0/IconLabo-0.1.0-macos-arm64.zip",
+            "bytes": 128134835,
+            "sha256": "89bfc8b920425fcf2449337cf24d30e3b970854faf3f0d0e837138aabb8971cc",
+            "type": "zip"
+        }
+    ],
+    "notes": "IconLabo 0.1.0（macOS）\n\n最初の公開版（ベータ）です。\n\n- リファレンスの棚: 画像・アイコンファイル・アプリ（.app / .exe）・開発中のフォルダ・URL から取り込み、階層つきの仮想フォルダで整理します。\n- プロジェクト: アイコンを枝分かれする案として記録し、並べて比べ、書き出し・取り込み元への書き戻しができます。\n- AI パネル: 手元の Claude Code / Codex / GitHub Copilot / Gemini（Antigravity CLI）を、それぞれの契約のまま使えます（API キーは扱いません）。セットアップで接続を確かめます。\n- ターミナルの AI からも使う: セットアップから Claude Code / Codex / Gemini にアイコンラボを MCP として登録できます。\n- 自動バックアップ（世代・復元）。\n\nApple Silicon（arm64）、macOS 12 以降。Developer ID 署名・Apple 公証済み。"
+}

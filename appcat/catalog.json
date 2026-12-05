@@ -714,6 +714,28 @@
           "version_field": "FileVersion"
         }
       ]
+    },
+    {
+      "id": "iconlab",
+      "name": "IconLabo",
+      "type": "gui",
+      "description": "アイコン作りの道具。リファレンスの棚・枝分かれする案・AI パネル（Claude / Codex / Copilot / Gemini）",
+      "latest": "0.1.0",
+      "artifacts": [
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "version": "0.1.0",
+          "kind": "zip",
+          "url": "https://github.com/yahright/downloads/releases/download/iconlab-v0.1.0/IconLabo-0.1.0-macos-arm64.zip",
+          "sha256": "89bfc8b920425fcf2449337cf24d30e3b970854faf3f0d0e837138aabb8971cc",
+          "size": 128134835,
+          "strip_components": 0,
+          "entry": "IconLabo.app",
+          "version_kind": "plist",
+          "version_field": "CFBundleShortVersionString"
+        }
+      ]
     }
   ],
   "profiles": {
