@@ -1,19 +1,19 @@
 {
     "product": "oredit",
     "platform": "macos",
-    "version": "0.1.75",
+    "version": "0.1.76",
     "channel": "beta",
-    "source_sha": "c074ed922d912f09596fa098b9e473749ed797a2",
-    "release_url": "https://github.com/yahright/downloads/releases/tag/oredit-v0.1.75",
-    "published_at": "2026-12-05T12:10:59Z",
+    "source_sha": "48054b1bfeebb4ebe2aba0f1269984868cc371d4",
+    "release_url": "https://github.com/yahright/downloads/releases/tag/oredit-v0.1.76",
+    "published_at": "2026-12-05T13:43:38Z",
     "assets": [
         {
             "architecture": "arm64",
-            "url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.75/oredit-0.1.75-macos-arm64.zip",
-            "bytes": 4695825,
-            "sha256": "7bdd2a9ecc34881edc0e34daa68142f617ea6beab57ad3d491a4ba810012a93f",
+            "url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.76/oredit-0.1.76-macos-arm64.zip",
+            "bytes": 4696456,
+            "sha256": "39a02148a400d1b55708b73c746ae990569776ed6fdcd7e9625674c4e49ad01f",
             "type": "zip"
         }
     ],
-    "notes": "oredit 0.1.75 macOS beta\n\n- JSON タブで配列を右クリックして「CSV 表で開く」を選ぶと、新しいタブで表として読めます。JSON Lines にも対応します。\n- JSON タブの検索欄に JSONPath を入力して Enter を押すと、一致した値を ↑↓ で移動できます。「絞り込み結果を JSONL で開く」で結果を取り出し、そのまま CSV 表にできます。\n\nApple Silicon（arm64）、macOS 13 以降に対応します。手動インストールには DMG、アプリ内更新には ZIP を使用します。どちらも Developer ID 署名・Apple 公証済みです。Intel Mac 向けの最終 universal 版は 0.1.48 です。\n\n既知の問題として、Grep 結果の保存確認、Markdown Live、キーワード設定の読み込みに関する自動試験に未解決の項目があります。\n"
+    "notes": "oredit 0.1.76 macOS beta\n\n「更新を確認…」で、Mac 専用タグ（oredit-macos-v）を使う配布や ZIP と DMG が併記された配布からも、対応する ZIP を選べるようになりました。\n\nApple Silicon（arm64）、macOS 13 以降に対応します。手動インストールには DMG、アプリ内更新には ZIP を使用します。どちらも Developer ID 署名・Apple 公証済みです。Intel Mac 向けの最終 universal 版は 0.1.48 です。\n\n既知の問題として、Grep 結果の保存確認、Markdown Live、キーワード設定の読み込みに関する自動試験に未解決の項目があります。\n"
 }
