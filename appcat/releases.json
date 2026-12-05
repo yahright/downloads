@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-05T13:44:05.546Z",
+  "generated_at": "2026-12-05T21:52:12.981Z",
   "releases": [
     {
       "tag_name": "iconlab-v0.1.0",
@@ -192,6 +192,35 @@
           "name": "oredit-0.1.73-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-macos-v0.1.73/oredit-0.1.73-macos-arm64.zip",
           "size": 4638405
+        }
+      ]
+    },
+    {
+      "tag_name": "deckstudio-v0.7.1",
+      "name": "Deck Studio 0.7.1 Beta (macOS)",
+      "published_at": "2026-12-05T21:51:46Z",
+      "draft": false,
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "DeckStudio-0.7.1-macos-arm64-app.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.7.1/DeckStudio-0.7.1-macos-arm64-app.zip",
+          "size": 27522710
+        },
+        {
+          "name": "DeckStudio-0.7.1-macos-arm64-app.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.7.1/DeckStudio-0.7.1-macos-arm64-app.zip.sha256",
+          "size": 103
+        },
+        {
+          "name": "DeckStudio-0.7.1-macos-arm64.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.7.1/DeckStudio-0.7.1-macos-arm64.dmg",
+          "size": 30621816
+        },
+        {
+          "name": "DeckStudio-0.7.1-macos-arm64.dmg.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.7.1/DeckStudio-0.7.1-macos-arm64.dmg.sha256",
+          "size": 99
         }
       ]
     },
