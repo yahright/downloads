@@ -760,5 +760,12 @@
       "scopy",
       "scopy-gui"
     ]
+  },
+  "kinds": {
+    "autoapprover": "vscode",
+    "codemap": "vscode",
+    "oremp": "vscode",
+    "specmap": "vscode",
+    "vc6syncext": "visualstudio"
   }
 }
