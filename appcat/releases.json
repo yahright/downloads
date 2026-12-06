@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-05T22:47:14.463Z",
+  "generated_at": "2026-12-06T03:04:39.355Z",
   "releases": [
     {
       "tag_name": "mytimerapp-v1.1.0",
@@ -87,6 +87,25 @@
           "name": "AppCat-0.4.13-macos-arm64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.13/AppCat-0.4.13-macos-arm64.zip.sha256",
           "size": 96
+        }
+      ]
+    },
+    {
+      "tag_name": "appcat-android-v0.1.0",
+      "name": "AppCat Android 0.1.0",
+      "published_at": "2026-12-06T03:04:13Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "AppCat-0.1.0-android-universal.apk",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-android-v0.1.0/AppCat-0.1.0-android-universal.apk",
+          "size": 7135247
+        },
+        {
+          "name": "AppCat-0.1.0-android-universal.apk.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-android-v0.1.0/AppCat-0.1.0-android-universal.apk.sha256",
+          "size": 101
         }
       ]
     },
