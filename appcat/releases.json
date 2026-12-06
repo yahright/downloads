@@ -1,8 +1,22 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-06T22:55:52.777Z",
+  "generated_at": "2026-12-06T23:05:57.049Z",
   "releases": [
+    {
+      "tag_name": "codemap-v0.1.35",
+      "name": "CodeMap v0.1.35",
+      "published_at": "2026-12-06T23:05:32Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "codemap-0.1.35.vsix",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/codemap-v0.1.35/codemap-0.1.35.vsix",
+          "size": 1813643
+        }
+      ]
+    },
     {
       "tag_name": "codemap-v0.1.34",
       "name": "CodeMap v0.1.34",
