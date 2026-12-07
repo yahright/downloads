@@ -1,25 +1,25 @@
 {
-  "version": "0.29.33",
+  "version": "0.29.34",
   "channel": "Beta",
-  "releaseTag": "reposynctool-v0.29.33",
-  "sourceCommit": "37cc45d364b6f0c221cad98b63f81e9ca95f2dca",
-  "publishedAtUtc": "2026-12-07T03:17:01.9897934+00:00",
-  "notes": "# RepoSyncTool 0.29.33 ベータ（Windows）\n\n- 差分ツールバーの左側に現在の変更番号とファイル内の変更総数を表示します。▲・▼、または F7・Shift+F7 で前後の変更へ移動できます。\n",
+  "releaseTag": "reposynctool-v0.29.34",
+  "sourceCommit": "3f6bdf66131dc0e80a57c9f114ebb953c4edfa31",
+  "publishedAtUtc": "2026-12-07T23:22:36.2490869+00:00",
+  "notes": "# RepoSyncTool 0.29.34 ベータ（Windows）\n\n- 0.29.33 と同じ機能を収録し、バージョンを 0.29.34 に更新しました。\n",
   "downloads": [
     {
       "platform": "win-x64",
       "kind": "portable-zip",
-      "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.33/RepoSyncTool-0.29.33-win-x64-portable.zip",
-      "sha256": "361367d791ab945b9f75c2db7d3afd3b61ae6812746364917f24646bcf5e19b6",
-      "size": 53436785,
+      "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.34/RepoSyncTool-0.29.34-win-x64-portable.zip",
+      "sha256": "719c104768f04854c6c67243f1706940b3abb045466903ad56a7c4b3c4fc0054",
+      "size": 53436570,
       "signed": false
     },
     {
       "platform": "win-arm64",
       "kind": "portable-zip",
-      "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.33/RepoSyncTool-0.29.33-win-arm64-portable.zip",
-      "sha256": "41010dc45d3eec0bea3f52b5f853eafa13ab4d14984a23a007254a6f155d6d7f",
-      "size": 51040949,
+      "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.34/RepoSyncTool-0.29.34-win-arm64-portable.zip",
+      "sha256": "e165c7af4ff72cb6f3f148425d623146b8ca82bb894b7805769f9b82842688fa",
+      "size": 51040735,
       "signed": false
     }
   ]
