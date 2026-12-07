@@ -1,25 +1,25 @@
 {
-  "version": "0.29.32",
+  "version": "0.29.33",
   "channel": "Beta",
-  "releaseTag": "reposynctool-v0.29.32",
-  "sourceCommit": "c6296c4a1afcf4c568a803f37e22d56b3785de64",
-  "publishedAtUtc": "2026-12-06T20:46:50.8101467+00:00",
-  "notes": "# RepoSyncTool 0.29.32 ベータ（Windows）\n\nWindows 版 0.29.31 からの変更です。\n\n- Explorer で Markdown ファイルを開くと、「Markdown」ボタンで整形表示とテキスト表示を切り替えられます。整形表示をオンにしたまま別の Markdown ファイルを選んでも、整形表示が続きます。\n- URL からリポジトリをクローンしている間、ステータス欄に受信率・転送量・転送速度などの進捗が表示されます。\n",
+  "releaseTag": "reposynctool-v0.29.33",
+  "sourceCommit": "37cc45d364b6f0c221cad98b63f81e9ca95f2dca",
+  "publishedAtUtc": "2026-12-07T03:17:01.9897934+00:00",
+  "notes": "# RepoSyncTool 0.29.33 ベータ（Windows）\n\n- 差分ツールバーの左側に現在の変更番号とファイル内の変更総数を表示します。▲・▼、または F7・Shift+F7 で前後の変更へ移動できます。\n",
   "downloads": [
     {
       "platform": "win-x64",
       "kind": "portable-zip",
-      "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.32/RepoSyncTool-0.29.32-win-x64-portable.zip",
-      "sha256": "da9a10e92e1ff657915e5d2993f6e2f4fdd00e39321f8d957294bae577e49dae",
-      "size": 53435930,
+      "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.33/RepoSyncTool-0.29.33-win-x64-portable.zip",
+      "sha256": "361367d791ab945b9f75c2db7d3afd3b61ae6812746364917f24646bcf5e19b6",
+      "size": 53436785,
       "signed": false
     },
     {
       "platform": "win-arm64",
       "kind": "portable-zip",
-      "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.32/RepoSyncTool-0.29.32-win-arm64-portable.zip",
-      "sha256": "dc6df67e4ee67e338ece06ce732295558136508d4d167533e2dae637c962a715",
-      "size": 51040104,
+      "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.33/RepoSyncTool-0.29.33-win-arm64-portable.zip",
+      "sha256": "41010dc45d3eec0bea3f52b5f853eafa13ab4d14984a23a007254a6f155d6d7f",
+      "size": 51040949,
       "signed": false
     }
   ]
