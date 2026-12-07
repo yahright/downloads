@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-07T22:35:30.030Z",
+  "generated_at": "2026-12-07T23:24:26.854Z",
   "releases": [
     {
       "tag_name": "codemap-v0.1.42",
@@ -126,6 +126,35 @@
           "name": "RepoSyncTool-0.29.33-win-x64-portable.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.33/RepoSyncTool-0.29.33-win-x64-portable.zip.sha256",
           "size": 108
+        }
+      ]
+    },
+    {
+      "tag_name": "deckstudio-v0.7.3",
+      "name": "Deck Studio 0.7.3 Beta (Windows)",
+      "published_at": "2026-12-07T23:24:01Z",
+      "draft": false,
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "DeckStudio-0.7.3-win-arm64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.7.3/DeckStudio-0.7.3-win-arm64-portable.zip",
+          "size": 22881126
+        },
+        {
+          "name": "DeckStudio-0.7.3-win-arm64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.7.3/DeckStudio-0.7.3-win-arm64-portable.zip.sha256",
+          "size": 107
+        },
+        {
+          "name": "DeckStudio-0.7.3-win-x64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.7.3/DeckStudio-0.7.3-win-x64-portable.zip",
+          "size": 22841557
+        },
+        {
+          "name": "DeckStudio-0.7.3-win-x64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.7.3/DeckStudio-0.7.3-win-x64-portable.zip.sha256",
+          "size": 105
         }
       ]
     },
