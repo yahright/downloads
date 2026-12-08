@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-08T06:36:37.834Z",
+  "generated_at": "2026-12-08T07:03:34.561Z",
   "releases": [
     {
       "tag_name": "sgrep-vscode-v0.0.47",
@@ -63,6 +63,35 @@
           "name": "codemap-0.1.44.vsix",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/codemap-v0.1.44/codemap-0.1.44.vsix",
           "size": 1862395
+        }
+      ]
+    },
+    {
+      "tag_name": "appcat-v0.4.19",
+      "name": "AppCat 0.4.19 (Windows)",
+      "published_at": "2026-12-08T07:03:06Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "appcat-0.4.19-windows-amd64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.19/appcat-0.4.19-windows-amd64.zip",
+          "size": 31232131
+        },
+        {
+          "name": "appcat-0.4.19-windows-amd64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.19/appcat-0.4.19-windows-amd64.zip.sha256",
+          "size": 99
+        },
+        {
+          "name": "appcat-0.4.19-windows-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.19/appcat-0.4.19-windows-arm64.zip",
+          "size": 30353956
+        },
+        {
+          "name": "appcat-0.4.19-windows-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.19/appcat-0.4.19-windows-arm64.zip.sha256",
+          "size": 99
         }
       ]
     },
