@@ -1,8 +1,37 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-08T00:58:38.727Z",
+  "generated_at": "2026-12-08T02:01:18.315Z",
   "releases": [
+    {
+      "tag_name": "reposynctool-v0.29.35",
+      "name": "RepoSyncTool 0.29.35 (Windows beta)",
+      "published_at": "2026-12-08T02:00:51Z",
+      "draft": false,
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "RepoSyncTool-0.29.35-win-arm64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.35/RepoSyncTool-0.29.35-win-arm64-portable.zip",
+          "size": 51041681
+        },
+        {
+          "name": "RepoSyncTool-0.29.35-win-arm64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.35/RepoSyncTool-0.29.35-win-arm64-portable.zip.sha256",
+          "size": 110
+        },
+        {
+          "name": "RepoSyncTool-0.29.35-win-x64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.35/RepoSyncTool-0.29.35-win-x64-portable.zip",
+          "size": 53437482
+        },
+        {
+          "name": "RepoSyncTool-0.29.35-win-x64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.35/RepoSyncTool-0.29.35-win-x64-portable.zip.sha256",
+          "size": 108
+        }
+      ]
+    },
     {
       "tag_name": "oredit-v0.1.77",
       "name": "oredit 0.1.77 Windows beta",
