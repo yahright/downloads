@@ -1,8 +1,8 @@
 {
-  "version": "0.0.46",
-  "tag": "sgrep-vscode-v0.0.46",
-  "releaseDateUtc": "2026-11-27T00:43:05Z",
-  "notesUrl": "https://github.com/yahright/downloads/releases/tag/sgrep-vscode-v0.0.46",
+  "version": "0.0.47",
+  "tag": "sgrep-vscode-v0.0.47",
+  "releaseDateUtc": "2026-12-08T05:54:12Z",
+  "notesUrl": "https://github.com/yahright/downloads/releases/tag/sgrep-vscode-v0.0.47",
   "downloads": [
     {
       "product": "Sgrep for VS Code",
@@ -26,33 +26,33 @@
       "product": "Sgrep for VS Code",
       "platform": "x64",
       "kind": "vscode-vsix",
-      "size": 12954506,
-      "sha256": "ae0ec9aaf2c0dc59f7cce546842466b93df5b717ba696b30b3a613bfa2eda0d5",
-      "url": "https://github.com/yahright/downloads/releases/download/sgrep-vscode-v0.0.46/sgrep-vscode-0.0.46-win32-x64.vsix"
+      "size": 13825271,
+      "sha256": "f611d95be33e113db3407595024ed90422db64bd7bb134dd22d9cab469f979bd",
+      "url": "https://github.com/yahright/downloads/releases/download/sgrep-vscode-v0.0.47/sgrep-vscode-0.0.47-win32-x64.vsix"
     },
     {
       "product": "Sgrep for VS Code",
       "platform": "x64",
       "kind": "vscode-vsix-zip",
-      "size": 12939512,
-      "sha256": "edcc6e3e9509e8bae8933194702dedcc321dbe6e2be9d847dba8217eb8937372",
-      "url": "https://github.com/yahright/downloads/releases/download/sgrep-vscode-v0.0.46/sgrep-vscode-0.0.46-win32-x64.zip"
+      "size": 13809351,
+      "sha256": "f4a2598971ba81e62667e7f2b8440697097aea387b4864b77a5d8b9ef195b329",
+      "url": "https://github.com/yahright/downloads/releases/download/sgrep-vscode-v0.0.47/sgrep-vscode-0.0.47-win32-x64.zip"
     },
     {
       "product": "Sgrep for VS Code",
       "platform": "ARM64",
       "kind": "vscode-vsix",
-      "size": 12954507,
-      "sha256": "a7312b66d52cb587d39caf8b3ab849e9a09b7f2a97fb3ce5e304b67d98de6b69",
-      "url": "https://github.com/yahright/downloads/releases/download/sgrep-vscode-v0.0.46/sgrep-vscode-0.0.46-win32-arm64.vsix"
+      "size": 13825272,
+      "sha256": "10429ff46a970b616d912e6075a44a61ea86c8b342606e9547a001e807dd6563",
+      "url": "https://github.com/yahright/downloads/releases/download/sgrep-vscode-v0.0.47/sgrep-vscode-0.0.47-win32-arm64.vsix"
     },
     {
       "product": "Sgrep for VS Code",
       "platform": "ARM64",
       "kind": "vscode-vsix-zip",
-      "size": 12939301,
-      "sha256": "7ffc1c71fc067147a19d3b4d83b86c70097fd686e0d2c309466032f56021efbc",
-      "url": "https://github.com/yahright/downloads/releases/download/sgrep-vscode-v0.0.46/sgrep-vscode-0.0.46-win32-arm64.zip"
+      "size": 13809357,
+      "sha256": "ddef27a8725b56037b6ae14dfe1489a0131abc0401481e029f0a721fa3933b07",
+      "url": "https://github.com/yahright/downloads/releases/download/sgrep-vscode-v0.0.47/sgrep-vscode-0.0.47-win32-arm64.zip"
     }
   ]
 }
