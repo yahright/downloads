@@ -211,16 +211,16 @@
       "name": "QuickNav for Visual Studio",
       "type": "gui",
       "description": "Visual Studio用ナビゲーション拡張（ダウンロード専用）",
-      "latest": "1.0.20260717.1242",
+      "latest": "1.0.20261208.1246",
       "download_only": true,
       "artifacts": [
         {
           "os": "windows",
           "arch": "amd64",
           "kind": "zip",
-          "url": "https://yahright.github.io/downloads/files/all/QuickNav-Release-x64-v1.0.20260717.1242.zip",
-          "sha256": "e2ee3af1ec2073247a293aeace13645d5facc63f94e20e692f199b424c941e66",
-          "size": 2491772,
+          "url": "https://github.com/yahright/downloads/releases/download/quicknav-vs-v1.0.20261208.1246/QuickNav-Release-x64-v1.0.20261208.1246.zip",
+          "sha256": "7aa1a38bd752cdf12bf3251a93643b3a2265ab45c3d8db86cc4de204b9c6303b",
+          "size": 2629767,
           "strip_components": 0,
           "entry": "QuickNav.vsix"
         },
@@ -228,9 +228,9 @@
           "os": "windows",
           "arch": "arm64",
           "kind": "zip",
-          "url": "https://yahright.github.io/downloads/files/all/QuickNav-Release-arm64-v1.0.20260717.1242.zip",
-          "sha256": "c53ac7cb426a408aa988133752bedfa4a8ce20d171a1b155fa570681f0b4d707",
-          "size": 2492406,
+          "url": "https://github.com/yahright/downloads/releases/download/quicknav-vs-v1.0.20261208.1246/QuickNav-Release-arm64-v1.0.20261208.1246.zip",
+          "sha256": "4124b87301ee7b2e998242a18917e1ded5da046185998d82fdb1e4c890433b37",
+          "size": 2630515,
           "strip_components": 0,
           "entry": "QuickNav.vsix"
         }
