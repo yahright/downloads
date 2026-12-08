@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-08T03:31:33.513Z",
+  "generated_at": "2026-12-08T03:59:44.781Z",
   "releases": [
     {
       "tag_name": "codemap-v0.1.44",
@@ -82,6 +82,35 @@
           "name": "oredit-0.1.77-windows-x64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.77/oredit-0.1.77-windows-x64.zip.sha256",
           "size": 97
+        }
+      ]
+    },
+    {
+      "tag_name": "deckstudio-v0.8.1",
+      "name": "Deck Studio 0.8.1 Beta (Windows)",
+      "published_at": "2026-12-08T03:59:18Z",
+      "draft": false,
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "DeckStudio-0.8.1-win-arm64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.8.1/DeckStudio-0.8.1-win-arm64-portable.zip",
+          "size": 23062156
+        },
+        {
+          "name": "DeckStudio-0.8.1-win-arm64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.8.1/DeckStudio-0.8.1-win-arm64-portable.zip.sha256",
+          "size": 107
+        },
+        {
+          "name": "DeckStudio-0.8.1-win-x64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.8.1/DeckStudio-0.8.1-win-x64-portable.zip",
+          "size": 23026749
+        },
+        {
+          "name": "DeckStudio-0.8.1-win-x64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.8.1/DeckStudio-0.8.1-win-x64-portable.zip.sha256",
+          "size": 105
         }
       ]
     },
