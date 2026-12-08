@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-08T07:52:24.438Z",
+  "generated_at": "2026-12-08T22:50:53.523Z",
   "releases": [
     {
       "tag_name": "sgrep-vscode-v0.0.47",
@@ -68,6 +68,25 @@
           "name": "QuickNav-Release-x64-v1.0.20261208.1246.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/quicknav-vs-v1.0.20261208.1246/QuickNav-Release-x64-v1.0.20261208.1246.zip",
           "size": 2629767
+        }
+      ]
+    },
+    {
+      "tag_name": "coffeelog-v1.0.1",
+      "name": "CoffeeLog 1.0.1 (Android)",
+      "published_at": "2026-12-08T22:50:09Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "CoffeeLog-1.0.1-android-universal.apk",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/coffeelog-v1.0.1/CoffeeLog-1.0.1-android-universal.apk",
+          "size": 68567818
+        },
+        {
+          "name": "CoffeeLog-1.0.1-android-universal.apk.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/coffeelog-v1.0.1/CoffeeLog-1.0.1-android-universal.apk.sha256",
+          "size": 104
         }
       ]
     },
