@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-09T06:10:29.794Z",
+  "generated_at": "2026-12-09T06:56:12.325Z",
   "releases": [
     {
       "tag_name": "appcat-v0.4.21",
@@ -69,6 +69,35 @@
           "name": "appcat-0.4.21-windows-arm64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.21/appcat-0.4.21-windows-arm64.zip.sha256",
           "size": 98
+        }
+      ]
+    },
+    {
+      "tag_name": "aiworkview-v0.1.2",
+      "name": "AI Work View 0.1.2 Beta (macOS)",
+      "published_at": "2026-12-09T06:55:46Z",
+      "draft": false,
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "AIWorkView-0.1.2-macos-arm64-app.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.2/AIWorkView-0.1.2-macos-arm64-app.zip",
+          "size": 29763503
+        },
+        {
+          "name": "AIWorkView-0.1.2-macos-arm64-app.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.2/AIWorkView-0.1.2-macos-arm64-app.zip.sha256",
+          "size": 103
+        },
+        {
+          "name": "AIWorkView-0.1.2-macos-arm64.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.2/AIWorkView-0.1.2-macos-arm64.dmg",
+          "size": 33870826
+        },
+        {
+          "name": "AIWorkView-0.1.2-macos-arm64.dmg.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.2/AIWorkView-0.1.2-macos-arm64.dmg.sha256",
+          "size": 99
         }
       ]
     },
