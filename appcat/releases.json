@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-09T03:22:47.477Z",
+  "generated_at": "2026-12-09T06:00:49.183Z",
   "releases": [
     {
       "tag_name": "sgrep-vscode-v0.0.47",
@@ -10,6 +10,11 @@
       "draft": false,
       "prerelease": false,
       "assets": [
+        {
+          "name": "appcat.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vscode-v0.0.47/appcat.json",
+          "size": 634
+        },
         {
           "name": "sgrep-vscode-0.0.47-win32-arm64.vsix",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vscode-v0.0.47/sgrep-vscode-0.0.47-win32-arm64.vsix",
@@ -122,9 +127,19 @@
       "prerelease": false,
       "assets": [
         {
+          "name": "appcat.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/codemap-v0.1.44/appcat.json",
+          "size": 382
+        },
+        {
           "name": "codemap-0.1.44.vsix",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/codemap-v0.1.44/codemap-0.1.44.vsix",
           "size": 1862395
+        },
+        {
+          "name": "codemap-0.1.44.vsix.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/codemap-v0.1.44/codemap-0.1.44.vsix.sha256",
+          "size": 86
         }
       ]
     },
@@ -2209,6 +2224,11 @@
       "prerelease": false,
       "assets": [
         {
+          "name": "appcat.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/quicknav-vscode-v0.9.0/appcat.json",
+          "size": 164
+        },
+        {
           "name": "quicknav-vscode-0.9.0.vsix",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/quicknav-vscode-v0.9.0/quicknav-vscode-0.9.0.vsix",
           "size": 560022
@@ -3237,6 +3257,11 @@
       "prerelease": false,
       "assets": [
         {
+          "name": "appcat.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vscode-v0.0.43/appcat.json",
+          "size": 634
+        },
+        {
           "name": "sgrep-vscode-0.0.43.vsix",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vscode-v0.0.43/sgrep-vscode-0.0.43.vsix",
           "size": 14754038
@@ -3295,6 +3320,11 @@
       "prerelease": false,
       "assets": [
         {
+          "name": "appcat.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/open-in-visual-studio-v0.1.0/appcat.json",
+          "size": 239
+        },
+        {
           "name": "open-in-visual-studio-0.1.0.vsix",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/open-in-visual-studio-v0.1.0/open-in-visual-studio-0.1.0.vsix",
           "size": 11119
@@ -3342,6 +3372,11 @@
       "draft": false,
       "prerelease": true,
       "assets": [
+        {
+          "name": "appcat.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sjis-agent-kit-v0.2.11/appcat.json",
+          "size": 408
+        },
         {
           "name": "sjis-agent-kit-0.2.11.vsix",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/sjis-agent-kit-v0.2.11/sjis-agent-kit-0.2.11.vsix",
@@ -7608,6 +7643,11 @@
       "prerelease": true,
       "assets": [
         {
+          "name": "appcat.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/autoapprover-v0.1.12/appcat.json",
+          "size": 410
+        },
+        {
           "name": "AutoApprover-0.1.12.vsix",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/autoapprover-v0.1.12/AutoApprover-0.1.12.vsix",
           "size": 60443
@@ -11247,6 +11287,11 @@
       "prerelease": true,
       "assets": [
         {
+          "name": "appcat.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/onenote-mcp-v0.1.0/appcat.json",
+          "size": 219
+        },
+        {
           "name": "onenote-mcp-0.1.0.vsix",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/onenote-mcp-v0.1.0/onenote-mcp-0.1.0.vsix",
           "size": 107849
@@ -13755,6 +13800,11 @@
       "prerelease": true,
       "assets": [
         {
+          "name": "appcat.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/copilot-cli-chat-v0.2.0/appcat.json",
+          "size": 694
+        },
+        {
           "name": "copilot-cli-chat-darwin-arm64-0.2.0.vsix",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/copilot-cli-chat-v0.2.0/copilot-cli-chat-darwin-arm64-0.2.0.vsix",
           "size": 54388103
@@ -14961,9 +15011,19 @@
       "prerelease": false,
       "assets": [
         {
+          "name": "appcat.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oremp-v0.4.0/appcat.json",
+          "size": 382
+        },
+        {
           "name": "oremp-0.4.0.vsix",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/oremp-v0.4.0/oremp-0.4.0.vsix",
           "size": 177174
+        },
+        {
+          "name": "oremp-0.4.0.vsix.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oremp-v0.4.0/oremp-0.4.0.vsix.sha256",
+          "size": 83
         }
       ]
     },
@@ -17104,6 +17164,11 @@
       "prerelease": true,
       "assets": [
         {
+          "name": "appcat.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/svnbridge-v1.1.0/appcat.json",
+          "size": 222
+        },
+        {
           "name": "SvnBridge-1.1.0-visualstudio.vsix",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/svnbridge-v1.1.0/SvnBridge-1.1.0-visualstudio.vsix",
           "size": 9700
@@ -17143,9 +17208,19 @@
       "prerelease": true,
       "assets": [
         {
+          "name": "appcat.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/specmap-v0.1.0/appcat.json",
+          "size": 402
+        },
+        {
           "name": "specmap-code-0.1.0.vsix",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/specmap-v0.1.0/specmap-code-0.1.0.vsix",
           "size": 7005
+        },
+        {
+          "name": "specmap-code-0.1.0.vsix.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/specmap-v0.1.0/specmap-code-0.1.0.vsix.sha256",
+          "size": 90
         }
       ]
     },
@@ -18173,6 +18248,11 @@
       "draft": false,
       "prerelease": true,
       "assets": [
+        {
+          "name": "appcat.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/vc6-build-vscode-v0.1.0/appcat.json",
+          "size": 215
+        },
         {
           "name": "vc6-build-0.1.0.vsix",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/vc6-build-vscode-v0.1.0/vc6-build-0.1.0.vsix",
