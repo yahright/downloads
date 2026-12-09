@@ -1,8 +1,32 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-09T08:31:10.730Z",
+  "generated_at": "2026-12-09T22:26:00.179Z",
   "releases": [
+    {
+      "tag_name": "codemap-v0.1.45",
+      "name": "CodeMap v0.1.45 (VS Code)",
+      "published_at": "2026-12-09T22:25:32Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "appcat.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/codemap-v0.1.45/appcat.json",
+          "size": 382
+        },
+        {
+          "name": "codemap-0.1.45.vsix",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/codemap-v0.1.45/codemap-0.1.45.vsix",
+          "size": 1855513
+        },
+        {
+          "name": "codemap-0.1.45.vsix.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/codemap-v0.1.45/codemap-0.1.45.vsix.sha256",
+          "size": 86
+        }
+      ]
+    },
     {
       "tag_name": "appcat-v0.4.21",
       "name": "AppCat 0.4.21",
