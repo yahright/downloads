@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-09T22:26:00.179Z",
+  "generated_at": "2026-12-09T22:38:41.690Z",
   "releases": [
     {
       "tag_name": "codemap-v0.1.45",
@@ -93,6 +93,35 @@
           "name": "appcat-0.4.21-windows-arm64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.21/appcat-0.4.21-windows-arm64.zip.sha256",
           "size": 98
+        }
+      ]
+    },
+    {
+      "tag_name": "deckstudio-v0.11.0",
+      "name": "Deck Studio 0.11.0 Beta (Windows)",
+      "published_at": "2026-12-09T22:38:10Z",
+      "draft": false,
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "DeckStudio-0.11.0-win-arm64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.11.0/DeckStudio-0.11.0-win-arm64-portable.zip",
+          "size": 23419749
+        },
+        {
+          "name": "DeckStudio-0.11.0-win-arm64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.11.0/DeckStudio-0.11.0-win-arm64-portable.zip.sha256",
+          "size": 108
+        },
+        {
+          "name": "DeckStudio-0.11.0-win-x64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.11.0/DeckStudio-0.11.0-win-x64-portable.zip",
+          "size": 23392640
+        },
+        {
+          "name": "DeckStudio-0.11.0-win-x64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.11.0/DeckStudio-0.11.0-win-x64-portable.zip.sha256",
+          "size": 106
         }
       ]
     },
