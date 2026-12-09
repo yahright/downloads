@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-09T22:39:14.673Z",
+  "generated_at": "2026-12-09T23:40:03.210Z",
   "releases": [
     {
       "tag_name": "codemap-v0.1.45",
@@ -24,6 +24,35 @@
           "name": "codemap-0.1.45.vsix.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/codemap-v0.1.45/codemap-0.1.45.vsix.sha256",
           "size": 86
+        }
+      ]
+    },
+    {
+      "tag_name": "appcat-v0.4.22",
+      "name": "AppCat 0.4.22 (Windows)",
+      "published_at": "2026-12-09T23:39:34Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "appcat-0.4.22-windows-amd64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.22/appcat-0.4.22-windows-amd64.zip",
+          "size": 31283673
+        },
+        {
+          "name": "appcat-0.4.22-windows-amd64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.22/appcat-0.4.22-windows-amd64.zip.sha256",
+          "size": 99
+        },
+        {
+          "name": "appcat-0.4.22-windows-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.22/appcat-0.4.22-windows-arm64.zip",
+          "size": 30394227
+        },
+        {
+          "name": "appcat-0.4.22-windows-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.22/appcat-0.4.22-windows-arm64.zip.sha256",
+          "size": 99
         }
       ]
     },
