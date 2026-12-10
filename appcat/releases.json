@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-10T22:37:07.241Z",
+  "generated_at": "2026-12-10T23:35:37.584Z",
   "releases": [
     {
       "tag_name": "windbg-local-vscode-v0.1.1",
@@ -154,6 +154,35 @@
           "name": "RepoSyncTool-0.29.36-win-x64-portable.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.36/RepoSyncTool-0.29.36-win-x64-portable.zip.sha256",
           "size": 108
+        }
+      ]
+    },
+    {
+      "tag_name": "deckstudio-v0.12.0",
+      "name": "Deck Studio 0.12.0 Beta (Windows)",
+      "published_at": "2026-12-10T23:35:11Z",
+      "draft": false,
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "DeckStudio-0.12.0-win-arm64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.12.0/DeckStudio-0.12.0-win-arm64-portable.zip",
+          "size": 23638777
+        },
+        {
+          "name": "DeckStudio-0.12.0-win-arm64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.12.0/DeckStudio-0.12.0-win-arm64-portable.zip.sha256",
+          "size": 108
+        },
+        {
+          "name": "DeckStudio-0.12.0-win-x64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.12.0/DeckStudio-0.12.0-win-x64-portable.zip",
+          "size": 23611011
+        },
+        {
+          "name": "DeckStudio-0.12.0-win-x64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.12.0/DeckStudio-0.12.0-win-x64-portable.zip.sha256",
+          "size": 106
         }
       ]
     },
