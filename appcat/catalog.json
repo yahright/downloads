@@ -7,33 +7,33 @@
       "name": "Deck Studio",
       "type": "gui",
       "description": "Elgato Stream Deck MK.2 のキー編集・操作",
-      "latest": "0.11.2",
+      "latest": "0.12.0",
       "artifacts": [
         {
           "os": "windows",
           "arch": "amd64",
           "kind": "zip",
-          "url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.11.2/DeckStudio-0.11.2-win-x64-portable.zip",
-          "sha256": "a3bed351a354f26852baad54bc2d8f45a8e16917be877e107874f87282ff96d4",
-          "size": 23603647,
+          "url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.12.0/DeckStudio-0.12.0-win-x64-portable.zip",
+          "sha256": "75f696e9b0ea581e35dfb602bbf283e1313e50eaf14cba057c8c6d19c5dbacc7",
+          "size": 23611011,
           "strip_components": 0,
           "entry": "Deck Studio.exe",
           "version_kind": "pe",
           "version_field": "FileVersion",
-          "version": "0.11.2"
+          "version": "0.12.0"
         },
         {
           "os": "windows",
           "arch": "arm64",
           "kind": "zip",
-          "url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.11.2/DeckStudio-0.11.2-win-arm64-portable.zip",
-          "sha256": "db3c362af19985cc84b129c71e2a0c5521f10c5ee2fbfdcf8737e66f60cfa611",
-          "size": 23633771,
+          "url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.12.0/DeckStudio-0.12.0-win-arm64-portable.zip",
+          "sha256": "5ba9dd586c23198aeaf244ddd7dc8d1640537745d94f9f3c572d7d776127c8fd",
+          "size": 23638777,
           "strip_components": 0,
           "entry": "Deck Studio.exe",
           "version_kind": "pe",
           "version_field": "FileVersion",
-          "version": "0.11.2"
+          "version": "0.12.0"
         },
         {
           "os": "darwin",
