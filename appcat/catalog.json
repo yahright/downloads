@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-09T06:55:56Z",
+  "generated_at": "2026-12-10T07:56:50Z",
   "packages": [
     {
       "id": "deckstudio",
@@ -734,6 +734,65 @@
           "entry": "IconLabo.app",
           "version_kind": "plist",
           "version_field": "CFBundleShortVersionString"
+        }
+      ]
+    },
+    {
+      "id": "wdbg",
+      "name": "WinDbg CLI",
+      "type": "cli",
+      "kind": "cli",
+      "latest": "0.1.1",
+      "description": "WinDbg の x64 ユーザーダンプを選んでスタック・スレッド・シンボル状態を照会",
+      "artifacts": [
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "version": "0.1.1",
+          "kind": "zip",
+          "url": "https://github.com/yahright/downloads/releases/download/wdbg-v0.1.1/windbg-cli-0.1.1-win-x64.zip",
+          "sha256": "500631bb239f1dab595992c9e6c1872ec455a1640ec0d7f5f78737aaa4a66a33",
+          "size": 369611,
+          "strip_components": 0,
+          "entry": "wdbg.exe",
+          "version_kind": "cli",
+          "version_field": "--version"
+        }
+      ]
+    },
+    {
+      "id": "windbg-local-vscode",
+      "name": "WinDbg Local for VS Code",
+      "type": "gui",
+      "kind": "vscode",
+      "latest": "0.1.1",
+      "description": "ローカルの x64 WinDbg を GitHub Copilot Chat から操作する Windows 用拡張",
+      "download_only": true,
+      "detect": {
+        "vscode": "yahright.windbg-local"
+      },
+      "artifacts": [
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "version": "0.1.1",
+          "kind": "vsix",
+          "url": "https://github.com/yahright/downloads/releases/download/windbg-local-vscode-v0.1.1/windbg-local-0.1.1-windows-vscode.vsix",
+          "sha256": "c3b535c7804b0303dbca1d99153514ab7aa39ce1e849fedc914a338fe6569ee0",
+          "size": 368859,
+          "strip_components": 0,
+          "entry": "windbg-local-0.1.1-windows-vscode.vsix"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "version": "0.1.1",
+          "kind": "vsix",
+          "url": "https://github.com/yahright/downloads/releases/download/windbg-local-vscode-v0.1.1/windbg-local-0.1.1-windows-vscode.vsix",
+          "sha256": "c3b535c7804b0303dbca1d99153514ab7aa39ce1e849fedc914a338fe6569ee0",
+          "size": 368859,
+          "strip_components": 0,
+          "entry": "windbg-local-0.1.1-windows-vscode.vsix"
         }
       ]
     }
