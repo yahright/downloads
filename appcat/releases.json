@@ -1,8 +1,37 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-10T03:36:24.489Z",
+  "generated_at": "2026-12-10T05:58:51.768Z",
   "releases": [
+    {
+      "tag_name": "reposynctool-v0.29.36",
+      "name": "RepoSyncTool 0.29.36 (Windows beta)",
+      "published_at": "2026-12-10T05:58:25Z",
+      "draft": false,
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "RepoSyncTool-0.29.36-win-arm64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.36/RepoSyncTool-0.29.36-win-arm64-portable.zip",
+          "size": 51044543
+        },
+        {
+          "name": "RepoSyncTool-0.29.36-win-arm64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.36/RepoSyncTool-0.29.36-win-arm64-portable.zip.sha256",
+          "size": 110
+        },
+        {
+          "name": "RepoSyncTool-0.29.36-win-x64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.36/RepoSyncTool-0.29.36-win-x64-portable.zip",
+          "size": 53440321
+        },
+        {
+          "name": "RepoSyncTool-0.29.36-win-x64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.36/RepoSyncTool-0.29.36-win-x64-portable.zip.sha256",
+          "size": 108
+        }
+      ]
+    },
     {
       "tag_name": "deckstudio-v0.11.2",
       "name": "Deck Studio 0.11.2 Beta (Windows)",
