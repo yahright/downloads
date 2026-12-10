@@ -1,20 +1,20 @@
 {
   "schema": 1,
-  "version": "1.37.0",
-  "build": 43,
-  "releasedAt": "2026-09-10",
-  "notesUrl": "https://github.com/yahright/downloads/releases/tag/stask-v1.37.0",
-  "notes": "Windows x64版の配布物を修正し、実行ファイルのバージョン検証を追加しました。",
+  "version": "1.38.0",
+  "build": 44,
+  "releasedAt": "2026-12-11",
+  "notesUrl": "https://github.com/yahright/downloads/releases/tag/stask-v1.38.0",
+  "notes": "Android版: ホーム画面のウィジェットからInboxへ直接タスクを追加できるようになりました。DB版34へ自動更新します。",
   "minSupported": "1.0.0",
   "artifacts": [
     {
-      "platform": "windows-x64",
-      "kind": "portable-zip",
-      "os": "windows",
-      "arch": "amd64",
-      "url": "https://github.com/yahright/downloads/releases/download/stask-v1.37.0/Stask-1.37.0-windows-x64.zip",
-      "sha256": "7d1947b74993e7ffabe2f4004dd1c0dbd808a93cd9dcf9d7437a7eaca103e1f1",
-      "size": 20170437
+      "platform": "android-arm64",
+      "kind": "apk",
+      "url": "https://github.com/yahright/downloads/releases/download/stask-v1.38.0/Stask-1.38.0-android-arm64.apk",
+      "sha256": "8d65d97d54fa86363236679d7d22532d6243c5b34029003ecc476278bb92ef43",
+      "size": 31099168,
+      "os": "android",
+      "arch": "arm64"
     }
   ],
   "appcat": {
@@ -26,13 +26,6 @@
       "win-dev",
       "mac-dev"
     ],
-    "targets": {
-      "windows": {
-        "strip_components": 1,
-        "entry": "Stask.exe",
-        "version_kind": "pe",
-        "version_field": "FileVersion"
-      }
-    }
+    "targets": {}
   }
 }
