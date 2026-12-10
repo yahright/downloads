@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-10T07:50:37.654Z",
+  "generated_at": "2026-12-10T07:51:07.366Z",
   "releases": [
     {
       "tag_name": "windbg-local-vscode-v0.1.0",
