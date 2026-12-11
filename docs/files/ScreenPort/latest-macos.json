@@ -1,18 +1,18 @@
 {
   "product": "ScreenPort",
-  "version": "0.2.4",
+  "version": "0.2.5",
   "channel": "beta",
-  "sourceCommit": "d7b0a8864adbae58d450003e86ab0afd06bac45c",
+  "sourceCommit": "eb34b3e8fc1f614e8478c47f35edfd76970e0de3",
   "minimumMacOS": "14.0",
   "packages": [
     {
       "rid": "macos-arm64",
-      "file": "ScreenPort-0.2.4-macos-arm64-app.zip",
-      "sha256": "48446c11582503bdbe13243357a25ade1060309e9ef6d9ba752e1b65eef01321",
-      "size": 623451,
-      "url": "https://github.com/yahright/downloads/releases/download/screenport-v0.2.4/ScreenPort-0.2.4-macos-arm64-app.zip"
+      "file": "ScreenPort-0.2.5-macos-arm64-app.zip",
+      "sha256": "70decc93fb7d87f7d552eeb647848fd4bcf41720c1e3b1a253533ec633214e6b",
+      "size": 1553252,
+      "url": "https://github.com/yahright/downloads/releases/download/screenport-v0.2.5/ScreenPort-0.2.5-macos-arm64-app.zip"
     }
   ],
-  "releaseTag": "screenport-v0.2.4",
-  "releaseUrl": "https://github.com/yahright/downloads/releases/tag/screenport-v0.2.4"
+  "releaseTag": "screenport-v0.2.5",
+  "releaseUrl": "https://github.com/yahright/downloads/releases/tag/screenport-v0.2.5"
 }

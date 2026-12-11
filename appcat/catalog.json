@@ -589,7 +589,7 @@
       "name": "ScreenPort",
       "type": "gui",
       "description": "AIやスクリプトから許可したアプリの画面を取得・操作するツール",
-      "latest": "0.2.4",
+      "latest": "0.2.5",
       "detect": {
         "darwin": {
           "bundle_id": "com.yahright.screenport"
@@ -602,11 +602,11 @@
         {
           "os": "darwin",
           "arch": "arm64",
-          "version": "0.2.4",
+          "version": "0.2.5",
           "kind": "zip",
-          "url": "https://github.com/yahright/downloads/releases/download/screenport-v0.2.4/ScreenPort-0.2.4-macos-arm64-app.zip",
-          "sha256": "48446c11582503bdbe13243357a25ade1060309e9ef6d9ba752e1b65eef01321",
-          "size": 623451,
+          "url": "https://github.com/yahright/downloads/releases/download/screenport-v0.2.5/ScreenPort-0.2.5-macos-arm64-app.zip",
+          "sha256": "70decc93fb7d87f7d552eeb647848fd4bcf41720c1e3b1a253533ec633214e6b",
+          "size": 1553252,
           "strip_components": 0,
           "entry": "ScreenPort.app",
           "version_kind": "plist",
