@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-11T13:12:27.742Z",
+  "generated_at": "2026-12-11T13:30:38.924Z",
   "releases": [
     {
       "tag_name": "appcat-v0.4.24",
@@ -98,6 +98,25 @@
           "name": "appcat-0.4.23-windows-arm64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.23/appcat-0.4.23-windows-arm64.zip.sha256",
           "size": 99
+        }
+      ]
+    },
+    {
+      "tag_name": "screenport-v0.2.5",
+      "name": "ScreenPort 0.2.5 Beta (macOS)",
+      "published_at": "2026-12-11T13:30:01Z",
+      "draft": false,
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "ScreenPort-0.2.5-macos-arm64-app.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/screenport-v0.2.5/ScreenPort-0.2.5-macos-arm64-app.zip",
+          "size": 1553252
+        },
+        {
+          "name": "ScreenPort-0.2.5-macos-arm64-app.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/screenport-v0.2.5/ScreenPort-0.2.5-macos-arm64-app.zip.sha256",
+          "size": 103
         }
       ]
     },
