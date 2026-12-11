@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-10T23:35:37.584Z",
+  "generated_at": "2026-12-11T00:05:45.626Z",
   "releases": [
     {
       "tag_name": "windbg-local-vscode-v0.1.1",
@@ -154,6 +154,25 @@
           "name": "RepoSyncTool-0.29.36-win-x64-portable.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.36/RepoSyncTool-0.29.36-win-x64-portable.zip.sha256",
           "size": 108
+        }
+      ]
+    },
+    {
+      "tag_name": "logmonitor-v0.24.0",
+      "name": "LogMonitor 0.24.0 (Windows Beta)",
+      "published_at": "2026-12-11T00:05:19Z",
+      "draft": false,
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "LogMonitor-0.24.0-x64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/logmonitor-v0.24.0/LogMonitor-0.24.0-x64.zip",
+          "size": 1272948
+        },
+        {
+          "name": "LogMonitor-0.24.0-x64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/logmonitor-v0.24.0/LogMonitor-0.24.0-x64.zip.sha256",
+          "size": 93
         }
       ]
     },
