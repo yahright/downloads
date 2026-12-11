@@ -795,6 +795,36 @@
           "entry": "windbg-local-0.1.1-windows-vscode.vsix"
         }
       ]
+    },
+    {
+      "id": "screenslit",
+      "name": "ScreenSlit",
+      "type": "gui",
+      "description": "画面を覆い、読んでいる行だけをスリットから見せる常駐アプリ",
+      "latest": "0.1.0",
+      "detect": {
+        "darwin": {
+          "bundle_id": "com.yahright.screenslit"
+        }
+      },
+      "signer": {
+        "darwin_team_id": "529DV36G29"
+      },
+      "artifacts": [
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "version": "0.1.0",
+          "kind": "zip",
+          "url": "https://github.com/yahright/downloads/releases/download/screenslit-v0.1.0/ScreenSlit-0.1.0-macos-arm64-app.zip",
+          "sha256": "5199f8c73adc02ca2aaedc942201724d2c14aeaa7a22e16ed54a06fe8c1ea2e6",
+          "size": 26727330,
+          "strip_components": 0,
+          "entry": "ScreenSlit.app",
+          "version_kind": "plist",
+          "version_field": "CFBundleShortVersionString"
+        }
+      ]
     }
   ],
   "profiles": {
