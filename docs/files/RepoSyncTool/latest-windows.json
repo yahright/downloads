@@ -1,26 +1,26 @@
 {
-  "version": "0.29.38",
-  "channel": "Beta",
-  "releaseTag": "reposynctool-v0.29.38",
-  "sourceCommit": "6d4c5381d1967fd799c6978e1e0a092e5255b7e3",
-  "publishedAtUtc": "2026-12-11T01:43:59.9156914+00:00",
-  "notes": "# RepoSyncTool 0.29.38 ベータ（Windows）\n\n- コミット画面の「ステージ済み」と「未ステージ」の間にスプリッタを追加しました。境界を上下にドラッグすると、両一覧の高さを調整できます。\n- 左右差分ビューの横スクロールを修正しました。コードの文字サイズを変更した場合も、長い行の末尾まで表示できます。\n",
-  "downloads": [
-    {
-      "platform": "win-x64",
-      "kind": "portable-zip",
-      "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.38/RepoSyncTool-0.29.38-win-x64-portable.zip",
-      "sha256": "8206c985046569a9500b67c84dc0b49377f67d9b748839f63568bf602ada76c2",
-      "size": 53450722,
-      "signed": false
-    },
-    {
-      "platform": "win-arm64",
-      "kind": "portable-zip",
-      "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.38/RepoSyncTool-0.29.38-win-arm64-portable.zip",
-      "sha256": "399fbb285c4bb6f618c8995277667642524323e2397179da76db04f840cc2ae5",
-      "size": 51054907,
-      "signed": false
-    }
-  ]
+    "version":  "0.29.39",
+    "channel":  "Beta",
+    "releaseTag":  "reposynctool-v0.29.39",
+    "sourceCommit":  "b6f5614e1f2c46a5adc28355d77a6858a44b13e4",
+    "publishedAtUtc":  "2026-12-11T03:23:05.6976695+00:00",
+    "notes":  "# RepoSyncTool 0.29.39 ベータ（Windows）\n\n- 差分ビューでファイルを切り替えるときの表示を高速化しました。履歴で一度開いたファイルに戻ると、取得済みの差分を再利用します。\n- WinMerge などで「外部 Diff」を開いたままでも、RepoSyncTool 側で同じファイルや別のファイルを選んで内蔵の差分を表示できます。\n",
+    "downloads":  [
+                      {
+                          "platform":  "win-x64",
+                          "kind":  "portable-zip",
+                          "url":  "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.39/RepoSyncTool-0.29.39-win-x64-portable.zip",
+                          "sha256":  "150335ef1db3cc8e56f22f552ef7717db1a99e7c3354f8a82412fd34961bcde9",
+                          "size":  51870304,
+                          "signed":  false
+                      },
+                      {
+                          "platform":  "win-arm64",
+                          "kind":  "portable-zip",
+                          "url":  "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.39/RepoSyncTool-0.29.39-win-arm64-portable.zip",
+                          "sha256":  "fa68fcd7aec6e6ad16b1dbe4df89060569b58371c2df1168f9f404c3f94bada3",
+                          "size":  49589186,
+                          "signed":  false
+                      }
+                  ]
 }
