@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-11T22:48:32Z",
+  "generated_at": "2026-12-11T22:55:55Z",
   "packages": [
     {
       "id": "deckstudio",
       "name": "Deck Studio",
       "type": "gui",
       "description": "Elgato Stream Deck MK.2 のキー編集・操作",
-      "latest": "0.13.1",
+      "latest": "0.13.2",
       "artifacts": [
         {
           "os": "windows",
@@ -38,11 +38,11 @@
         {
           "os": "darwin",
           "arch": "arm64",
-          "version": "0.13.1",
+          "version": "0.13.2",
           "kind": "zip",
-          "url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.13.1/DeckStudio-0.13.1-macos-arm64-app.zip",
-          "sha256": "a98fbe3ae9480f8e65609da8e4179cb96e845633625c18f7bcdbe787c53376f5",
-          "size": 28422018,
+          "url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.13.2/DeckStudio-0.13.2-macos-arm64-app.zip",
+          "sha256": "bde06d2203f9af72095f5deb7226d9bb9469e7006486adb57ac180ef7659d2b4",
+          "size": 28479161,
           "strip_components": 0,
           "entry": "Deck Studio.app",
           "version_kind": "plist",
