@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-11T22:57:05.849Z",
+  "generated_at": "2026-12-11T23:12:11.866Z",
   "releases": [
     {
       "tag_name": "screenslit-v0.1.0",
@@ -467,6 +467,45 @@
           "name": "DeckStudio-0.12.1-win-x64-portable.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.12.1/DeckStudio-0.12.1-win-x64-portable.zip.sha256",
           "size": 106
+        }
+      ]
+    },
+    {
+      "tag_name": "aiworkview-v0.1.3",
+      "name": "AI Work View 0.1.3 Beta",
+      "published_at": "2026-12-11T23:11:39Z",
+      "draft": false,
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "AIWorkView-0.1.3-macos-arm64-app.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.3/AIWorkView-0.1.3-macos-arm64-app.zip",
+          "size": 29775080
+        },
+        {
+          "name": "AIWorkView-0.1.3-macos-arm64-app.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.3/AIWorkView-0.1.3-macos-arm64-app.zip.sha256",
+          "size": 103
+        },
+        {
+          "name": "AIWorkView-0.1.3-macos-arm64.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.3/AIWorkView-0.1.3-macos-arm64.dmg",
+          "size": 33887501
+        },
+        {
+          "name": "AIWorkView-0.1.3-macos-arm64.dmg.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.3/AIWorkView-0.1.3-macos-arm64.dmg.sha256",
+          "size": 99
+        },
+        {
+          "name": "AIWorkView-0.1.3-windows-x64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.3/AIWorkView-0.1.3-windows-x64.zip",
+          "size": 24088167
+        },
+        {
+          "name": "AIWorkView-0.1.3-windows-x64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.3/AIWorkView-0.1.3-windows-x64.zip.sha256",
+          "size": 99
         }
       ]
     },
