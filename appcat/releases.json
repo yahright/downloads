@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-11T11:37:07.219Z",
+  "generated_at": "2026-12-11T11:57:43.541Z",
   "releases": [
     {
       "tag_name": "appcat-v0.4.24",
@@ -233,6 +233,16 @@
           "name": "manifest-x64.json",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.78/manifest-x64.json",
           "size": 1419
+        },
+        {
+          "name": "oredit-0.1.78-macos-arm64.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.78/oredit-0.1.78-macos-arm64.dmg",
+          "size": 5002498
+        },
+        {
+          "name": "oredit-0.1.78-macos-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.78/oredit-0.1.78-macos-arm64.zip",
+          "size": 4698350
         },
         {
           "name": "oredit-0.1.78-windows-arm64.zip",
