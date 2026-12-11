@@ -1,25 +1,25 @@
 {
-  "version": "0.29.36",
+  "version": "0.29.37",
   "channel": "Beta",
-  "releaseTag": "reposynctool-v0.29.36",
-  "sourceCommit": "06f5bb8d7e3caff1534f740459f9e0329e532320",
-  "publishedAtUtc": "2026-12-10T05:57:21.2597156+00:00",
-  "notes": "# RepoSyncTool 0.29.36 ベータ（Windows）\n\n- 差分ビューの自動判定で、Shift_JIS から UTF-8 に変換したファイルの変更前後を正しく表示します。文字コードが変わった場合は、変更後の文字コードの隣に太枠で「文字コード変更」と表示します。\n- リポジトリ上部のボタンにショートカットキーを表示します。直系のコミットを SHA で絞り込むと一致した行を選択します。\n",
+  "releaseTag": "reposynctool-v0.29.37",
+  "sourceCommit": "af424b018670845103b64e312392916ef7331aaf",
+  "publishedAtUtc": "2026-12-11T00:54:35.3214392+00:00",
+  "notes": "# RepoSyncTool 0.29.37 ベータ（Windows）\n\n- リポジトリ画面の左バーで、見出しを個別に開閉できます。検索欄の下に「すべて折り畳む」「すべて展開」を追加しました。\n- 左バーの見出しを「お気に入りブランチ」「コミットブックマーク」に変更しました。\n- コミットブックマークを一覧で確認し、対象のコミットを履歴で開けます。一覧と左バーのツールチップで、ブックマーク作成日時や対象のコミット情報を確認できます。左バーのブックマーク表示は「表示」から切り替えられます。\n- ブランチ作成ダイアログで、起点コミットの短縮 SHA と件名を作成前に確認できます。\n",
   "downloads": [
     {
       "platform": "win-x64",
       "kind": "portable-zip",
-      "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.36/RepoSyncTool-0.29.36-win-x64-portable.zip",
-      "sha256": "0e9fe38e975e6b5215677499c19f55d626faed203f8343f1921e6eeb528299c3",
-      "size": 53440321,
+      "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.37/RepoSyncTool-0.29.37-win-x64-portable.zip",
+      "sha256": "b2d27a8c8f0e8694cac807b223ec99c0f06d93df950b9740339ac399d123953d",
+      "size": 53450350,
       "signed": false
     },
     {
       "platform": "win-arm64",
       "kind": "portable-zip",
-      "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.36/RepoSyncTool-0.29.36-win-arm64-portable.zip",
-      "sha256": "f409a128625682fe520af3fd6eab49a06cb23392d16124d99e15f23ee3e2218b",
-      "size": 51044543,
+      "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.37/RepoSyncTool-0.29.37-win-arm64-portable.zip",
+      "sha256": "baf4b7657577547a4bafe9ee069df8205351ad15d314c705f37e7211932cbbb7",
+      "size": 51054568,
       "signed": false
     }
   ]
