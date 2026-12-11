@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-11T13:31:51.446Z",
+  "generated_at": "2026-12-11T22:48:50.904Z",
   "releases": [
     {
       "tag_name": "screenslit-v0.1.0",
@@ -331,6 +331,35 @@
           "name": "oredit-0.1.78-windows-x64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.78/oredit-0.1.78-windows-x64.zip.sha256",
           "size": 97
+        }
+      ]
+    },
+    {
+      "tag_name": "deckstudio-v0.13.1",
+      "name": "Deck Studio 0.13.1 Beta (macOS)",
+      "published_at": "2026-12-11T22:48:23Z",
+      "draft": false,
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "DeckStudio-0.13.1-macos-arm64-app.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.13.1/DeckStudio-0.13.1-macos-arm64-app.zip",
+          "size": 28422018
+        },
+        {
+          "name": "DeckStudio-0.13.1-macos-arm64-app.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.13.1/DeckStudio-0.13.1-macos-arm64-app.zip.sha256",
+          "size": 104
+        },
+        {
+          "name": "DeckStudio-0.13.1-macos-arm64.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.13.1/DeckStudio-0.13.1-macos-arm64.dmg",
+          "size": 31622985
+        },
+        {
+          "name": "DeckStudio-0.13.1-macos-arm64.dmg.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.13.1/DeckStudio-0.13.1-macos-arm64.dmg.sha256",
+          "size": 100
         }
       ]
     },
