@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-12T08:06:13.453Z",
+  "generated_at": "2026-12-12T08:10:19.685Z",
   "releases": [
     {
       "tag_name": "appcat-v0.4.28",
-      "name": "AppCat 0.4.28 (macOS)",
+      "name": "AppCat 0.4.28",
       "published_at": "2026-12-12T08:05:48Z",
       "draft": false,
       "prerelease": false,
@@ -49,6 +49,26 @@
           "name": "AppCat-0.4.28-macos-arm64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.28/AppCat-0.4.28-macos-arm64.zip.sha256",
           "size": 96
+        },
+        {
+          "name": "appcat-0.4.28-windows-amd64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.28/appcat-0.4.28-windows-amd64.zip",
+          "size": 34271502
+        },
+        {
+          "name": "appcat-0.4.28-windows-amd64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.28/appcat-0.4.28-windows-amd64.zip.sha256",
+          "size": 98
+        },
+        {
+          "name": "appcat-0.4.28-windows-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.28/appcat-0.4.28-windows-arm64.zip",
+          "size": 32932696
+        },
+        {
+          "name": "appcat-0.4.28-windows-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.28/appcat-0.4.28-windows-arm64.zip.sha256",
+          "size": 98
         }
       ]
     },
@@ -285,6 +305,45 @@
           "name": "InsightFlow-0.10.61-win-x64-portable.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.61/InsightFlow-0.10.61-win-x64-portable.zip.sha256",
           "size": 107
+        }
+      ]
+    },
+    {
+      "tag_name": "aiworkview-v0.1.4",
+      "name": "AI Work View 0.1.4 Beta",
+      "published_at": "2026-12-12T08:10:03Z",
+      "draft": false,
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "AIWorkView-0.1.4-windows-x64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.4/AIWorkView-0.1.4-windows-x64.zip",
+          "size": 24083736
+        },
+        {
+          "name": "AIWorkView-0.1.4-windows-x64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.4/AIWorkView-0.1.4-windows-x64.zip.sha256",
+          "size": 100
+        },
+        {
+          "name": "AIWorkView-mac-arm64-0.1.4.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.4/AIWorkView-mac-arm64-0.1.4.dmg",
+          "size": 33887481
+        },
+        {
+          "name": "AIWorkView-mac-arm64-0.1.4.dmg.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.4/AIWorkView-mac-arm64-0.1.4.dmg.sha256",
+          "size": 97
+        },
+        {
+          "name": "AIWorkView-mac-arm64-0.1.4.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.4/AIWorkView-mac-arm64-0.1.4.zip",
+          "size": 29775100
+        },
+        {
+          "name": "AIWorkView-mac-arm64-0.1.4.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.4/AIWorkView-mac-arm64-0.1.4.zip.sha256",
+          "size": 97
         }
       ]
     },
