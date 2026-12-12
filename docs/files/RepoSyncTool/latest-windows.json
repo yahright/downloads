@@ -1,25 +1,25 @@
 {
-  "version": "0.29.40",
+  "version": "0.29.41",
   "channel": "Beta",
-  "releaseTag": "reposynctool-v0.29.40",
-  "sourceCommit": "e7b9b09f120aac34625e720590f9ab72c5e17689",
-  "publishedAtUtc": "2026-12-11T05:00:27.4759674+00:00",
-  "notes": "# RepoSyncTool 0.29.40 ベータ（Windows）\n\n- 差分ウィンドウに「一覧を上に」を追加しました。上段にコミットメッセージとファイル一覧を横並びに表示し、下段の差分はウィンドウ全幅で確認できます。\n- 上段の左右の幅と、差分の高さをスプリッタで調整できます。配置と分割位置はウィンドウを開き直しても復元されます。\n",
+  "releaseTag": "reposynctool-v0.29.41",
+  "sourceCommit": "c69f57029606c6c5d650972d2f3dd739a8dc7343",
+  "publishedAtUtc": "2026-12-12T08:01:33.2821850+00:00",
+  "notes": "# RepoSyncTool 0.29.41 ベータ（Windows）\n\n- リポジトリ一覧から、GitHub 上のリポジトリを名前の入力と ID の再照合を経て削除できるようにしました。\n- この端末のリポジトリをごみ箱に移す操作を追加しました。移動に成功すると、一覧と起動時のキャッシュから対象を取り除きます。\n",
   "downloads": [
     {
       "platform": "win-x64",
       "kind": "portable-zip",
-      "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.40/RepoSyncTool-0.29.40-win-x64-portable.zip",
-      "sha256": "1674127e3005c0c475e86d2b0b7d64e1071faf19ead0f42430bcf44586239bb5",
-      "size": 53454342,
+      "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.41/RepoSyncTool-0.29.41-win-x64-portable.zip",
+      "sha256": "d10420c67c73e10fe3f404f23ebed9f26c1375ebc354ad411c54ab444adf1dc3",
+      "size": 51751327,
       "signed": false
     },
     {
       "platform": "win-arm64",
       "kind": "portable-zip",
-      "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.40/RepoSyncTool-0.29.40-win-arm64-portable.zip",
-      "sha256": "a807616e74f20e3c187f4acc71f1b8d6c48a6b59d21110a9eec61488dc923127",
-      "size": 51058533,
+      "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.41/RepoSyncTool-0.29.41-win-arm64-portable.zip",
+      "sha256": "b4b0fbb6a766a75086002b93cd89157a17be683b1cca9308564b5cad635d29fa",
+      "size": 49506386,
       "signed": false
     }
   ]
