@@ -1,9 +1,14 @@
 {
-  "version": "0.10.57",
+  "version": "0.10.61",
   "channel": "Beta",
-  "notesUrl": "https://github.com/yahright/downloads/releases/tag/insightflow-v0.10.57",
-  "notes": "- ディスク使用量のツリーとツリーマップで、ディスク上のサイズを基準に表示します。論理サイズに関する説明は「！」から確認できます。\n- ICO・ICNS・SVG を画像としてプレビューできます。選択を変えたりプレビューを閉じたりすると、読み込みを中止できます。\n- ZIP プレビューの操作ボタンを一覧の上に移し、先頭行の種類とサイズを読めるようにしました。\n- 2,000 件を超えるフォルダーでも、すべての項目を一覧に表示します。\n- ポータブル版で更新のダウンロードを途中でキャンセルできます。\n\nDisk Usage now bases its folder tree and treemap on size on disk. This release also adds cancellable ICO, ICNS and SVG previews, keeps ZIP preview actions above the list, removes the 2,000-item pane limit, and lets you cancel portable update downloads.",
+  "notesUrl": "https://github.com/yahright/downloads/releases/tag/insightflow-v0.10.61",
+  "notes": "- AIチャットを独立したウィンドウに切り離し、会話や入力を保ったまま本体に戻せます。\n- ディスク使用量の「AIに相談」から走査結果を引き継げます。送信内容を確認し、AIが示した候補を一覧で確認してから、ごみ箱への移動を選べます。\n\nDetach AI Chat into a separate window and dock it again with the conversation and draft intact. Ask AI about Disk Usage, inspect the data before sending, and review suggested files before moving them to Trash.\n\nmacOS 0.10.57 以降の変更も含まれます。お気に入り一覧からファンクションキーを割り当てられ、非選択タブの閉じるボタンはポインターを重ねたときに表示されます。オンラインのみの動画はダウンロード後に Quick Look で再生します。",
   "notesHistory": [
+    {
+      "version": "0.10.61",
+      "notes": "- AIチャットを独立したウィンドウに切り離し、会話や入力を保ったまま本体に戻せます。\n- ディスク使用量の「AIに相談」から走査結果を引き継げます。送信内容を確認し、AIが示した候補を一覧で確認してから、ごみ箱への移動を選べます。\n\nDetach AI Chat into a separate window and dock it again with the conversation and draft intact. Ask AI about Disk Usage, inspect the data before sending, and review suggested files before moving them to Trash.\n\nmacOS 0.10.57 以降の変更も含まれます。お気に入り一覧からファンクションキーを割り当てられ、非選択タブの閉じるボタンはポインターを重ねたときに表示されます。オンラインのみの動画はダウンロード後に Quick Look で再生します。",
+      "publishedAtUtc": "2026-12-12T05:41:33Z"
+    },
     {
       "version": "0.10.57",
       "notes": "- ディスク使用量のツリーとツリーマップで、ディスク上のサイズを基準に表示します。論理サイズに関する説明は「！」から確認できます。\n- ICO・ICNS・SVG を画像としてプレビューできます。選択を変えたりプレビューを閉じたりすると、読み込みを中止できます。\n- ZIP プレビューの操作ボタンを一覧の上に移し、先頭行の種類とサイズを読めるようにしました。\n- 2,000 件を超えるフォルダーでも、すべての項目を一覧に表示します。\n- ポータブル版で更新のダウンロードを途中でキャンセルできます。\n\nDisk Usage now bases its folder tree and treemap on size on disk. This release also adds cancellable ICO, ICNS and SVG previews, keeps ZIP preview actions above the list, removes the 2,000-item pane limit, and lets you cancel portable update downloads.",
@@ -44,16 +49,16 @@
     {
       "platform": "osx-arm64",
       "kind": "app-zip",
-      "url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.57/InsightFlow-0.10.57-osx-arm64-app.zip",
-      "sha256": "a042376964dd127944175e02f66d61f72fffd776f5fb4542216ca95c527ccf0a",
-      "size": 104529545
+      "url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.61/InsightFlow-0.10.61-osx-arm64-app.zip",
+      "sha256": "be74c25aeed107781a0989621fb822750fe21e1a14589923da4a0df5b757dee5",
+      "size": 104557667
     },
     {
       "platform": "osx-arm64",
       "kind": "dmg",
-      "url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.57/InsightFlow-0.10.57-osx-arm64.dmg",
-      "sha256": "de2cf3a55cd483d4deb96e1716e461fffdde301180cfaa2f1067d4e83763cd38",
-      "size": 113634404
+      "url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.61/InsightFlow-0.10.61-osx-arm64.dmg",
+      "sha256": "bd1c6ce078bb55a524c9428055f9457c0323831187fc58711b5e3cebc7a8e381",
+      "size": 113652459
     }
   ]
 }

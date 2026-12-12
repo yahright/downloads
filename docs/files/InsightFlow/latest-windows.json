@@ -1,74 +1,29 @@
 {
-  "version": "0.10.60",
+  "version": "0.10.61",
   "channel": "Beta",
   "notesUrl": "",
-  "notes": "- Download online-only videos before the Mac preview plays them (I-0226)\n- Assign favorites to function keys from the favorites list (I-0229)",
+  "notes": "- AIチャットを独立したウィンドウに切り離し、会話や入力を保ったまま本体に戻せます。\n- ディスク使用量の「AIに相談」から走査結果を引き継げます。送信内容を確認し、AIが示した候補を一覧で確認してから、ごみ箱への移動を選べます。\n\nDetach AI Chat into a separate window and dock it again with the conversation and draft intact. Ask AI about Disk Usage, inspect the data before sending, and review suggested files before moving them to Trash.",
   "notesHistory": [
     {
-      "version": "0.10.60",
-      "notes": "- Download online-only videos before the Mac preview plays them (I-0226)\n- Assign favorites to function keys from the favorites list (I-0229)",
-      "publishedAtUtc": "2026-12-08T06:35:26Z"
-    },
-    {
-      "version": "0.10.59",
-      "notes": "- 選択していないタブも、マウスを乗せると × が表示され、そのまま閉じられます。\n\nHover over an inactive pane tab to reveal its close button. Clicking it leaves the current tab selected.",
-      "publishedAtUtc": "2026-12-04T00:17:16Z"
-    },
-    {
-      "version": "0.10.58",
-      "notes": "- 設定で既定の並べ替えを指定し、Alt+S または表示メニューから操作中のペインを保存した順序に戻せるようにしました。\n- オフラインで ZIP から更新を始めると、更新確認の失敗表示から「更新中」に切り替わります。取り消しや失敗も状態欄に表示します。\n- ZIP 内で選んだファイルを反対ペインにまとめてコピーするときの待ち時間を短縮しました。",
-      "publishedAtUtc": "2026-12-02T05:52:39Z"
-    },
-    {
-      "version": "0.10.57",
-      "notes": "- ディスク使用量のツリーとツリーマップで、ディスク上のサイズを基準に表示します。論理サイズに関する説明は「！」から確認できます。\n- ICO・ICNS・SVG を画像としてプレビューできます。選択を変えたりプレビューを閉じたりすると、読み込みを中止できます。\n- ZIP プレビューの操作ボタンを一覧の上に移し、先頭行の種類とサイズを読めるようにしました。\n- 2,000 件を超えるフォルダーでも、すべての項目を一覧に表示します。\n- ポータブル版で更新のダウンロードを途中でキャンセルできます。\n\nDisk Usage now bases its folder tree and treemap on size on disk. This release also adds cancellable ICO, ICNS and SVG previews, keeps ZIP preview actions above the list, removes the 2,000-item pane limit, and lets you cancel portable update downloads.",
-      "publishedAtUtc": "2026-11-29T06:22:51Z"
-    },
-    {
-      "version": "0.10.56",
-      "notes": "- 設定 → 表示 → フィルターから、F の絞り込みと J のお気に入りで、Esc を押したときに先に入力を消去する動作を選べます。オンにすると、空欄で Esc を押したときに閉じます。\n- Windows で InsightFlow を別フォルダーから起動していると、ポータブル版の更新が誤って止まる問題を修正しました。\n\nIn Settings → View → Filters, enable Esc to clear a query before closing the F and J dialogs. On Windows, starting InsightFlow from a different folder no longer incorrectly blocks an update to a portable copy.",
-      "publishedAtUtc": "2026-11-28T05:20:38Z"
-    },
-    {
-      "version": "0.10.55",
-      "notes": "- Record published macOS and Windows InsightFlow 0.10.54 (I-0195)\n- Fall back to a regular search when the MFT admin helper is declined (I-0192)\n- Translate the Folder sync \"Choose actions\" label so it is not clipped (I-0192)\n- Give dialogs keyboard focus when they open with nothing focused (I-0192)\n- Merge fixes found in the real-app check (I-0192)\n- Add the rule-based Cleanup Tool (I-0198)\n- Cleanup Tool: list rules at once, look on Start, show progress (I-0198)\n- Remove hover-only visual effects across the app (I-0199)\n- Merge Cleanup Tool: list rules at once, look on Start, show progress (I-0198)",
-      "publishedAtUtc": "2026-11-25T23:11:38Z"
-    },
-    {
-      "version": "0.10.54",
-      "notes": "ロケーションランチャーに表示する標準フォルダーとクラウドストレージを、設定 → コマンド → ロケーションランチャー から OS ごとに選べます。クラウドフォルダーは、選択したサービスが検出されたときに表示されます。\n\nChoose which standard folders and detected cloud storage services appear in the Location Launcher from Settings → Commands → Location Launcher. macOS and Windows selections are saved separately.",
-      "publishedAtUtc": "2026-11-22T21:31:52Z"
-    },
-    {
-      "version": "0.10.53",
-      "notes": "- Investigate same-volume move throughput (I-0055)\n- Compare Windows Shell batch moves on generated files (I-0055)\n- Batch cleanup preview selection summaries (I-0159)\n- Clarify file list and saved search workflows (I-0166)\n- Merge branch 'codex/file-list-saved-search-labels' (I-0166)\n- Merge Compare Windows Shell batch moves on generated files (I-0055)\n- Merge Batch cleanup preview selection summaries (I-0159)\n- Split J dialog into file list and saved search tabs with in-place editing (I-0167, I-0168, I-0169)\n- Merge Split J dialog tabs and add file list editing (I-0167, I-0168, I-0169)\n- Point the disabled-Undo hint at the real settings path (I-0174)\n- Start panes in the user profile when launched from the app folder (I-0171)\n- Keep shell-menu startup diagnostics out of the visible log (I-0172)\n- Open files on Enter without an argument prompt (I-0175)\n- Select the name without its extension when renaming (I-0176)\n- Default to name order and break sort ties by name (I-0177)\n- Hide the command log on a fresh install; failures still reveal it (I-0172)\n- Make the command log say what happened instead of \"OK\" (I-0173)\n- Replace in-house jargon with plain Japanese terms (I-0178)\n- Clear the status line once a foreground job has finished (I-0173)\n- Start in the home folder when macOS launches the app in / (I-0180)\n- Merge pre-sale UI fixes from the UI review (I-0171 to I-0178)\n- Give every button one shape and mark the dialog default as primary (I-0182)\n- Put the primary and cancel buttons in one platform order in every dialog (I-0183)\n- Write form labels one way: no colon, regular weight (I-0184)\n- Stop showing exception text and internal names to the user (I-0185)\n- Drop the colon from the Batch rename Scope label too (I-0184)\n- Show the shared empty state in lists that opened as blank boxes (I-0186)\n- Use one tab style and make unselected and selected tabs readable (I-0187)\n- Replace the wall of Change/Clear buttons in Key Bindings with one pair (I-0188)\n- Keep the Disk usage column headers readable and give capacity one line (I-0189)\n- Recognise the default and cancel buttons by their translated labels (I-0182)\n- Merge UI polish fixes from the visual review (I-0182 to I-0189)\n- Recapture the feature guide screenshots for the new button and tab styles",
-      "publishedAtUtc": "2026-11-21T11:50:59Z"
-    },
-    {
-      "version": "0.10.51",
-      "notes": "- Find Files dialog: separate new search from result filter; list cloud folders in launcher (I-0161, I-0162)\n- Merge branch 'fix/find-files-dialog' (I-0161, I-0162, I-0163)\n- Compact desktop density for pane header, launcher, favorites and Find Files\n- Merge branch 'fix/compact-density' (I-0164)",
-      "publishedAtUtc": "2026-11-18T21:06:52Z"
-    },
-    {
-      "version": "0.10.50",
-      "notes": "Windows 0.10.49からの変更:\n- 標準エンジンの完全削除で、独立したローカルファイルを最大4件同時に処理するようにしました。1件ずつ完了を待っていた処理の待ち時間を重ねます。\n- フォルダー、重複したパス、リンク、ネットワーク上の項目などを含む選択は、従来の順次処理を維持します。\n- 個別の失敗と進捗はジョブへ記録します。キャンセルすると新しい削除を始めませんが、すでに始まった最大4件の削除は完了する場合があります。",
-      "publishedAtUtc": "2026-11-17T09:00:19Z"
+      "version": "0.10.61",
+      "notes": "- AIチャットを独立したウィンドウに切り離し、会話や入力を保ったまま本体に戻せます。\n- ディスク使用量の「AIに相談」から走査結果を引き継げます。送信内容を確認し、AIが示した候補を一覧で確認してから、ごみ箱への移動を選べます。\n\nDetach AI Chat into a separate window and dock it again with the conversation and draft intact. Ask AI about Disk Usage, inspect the data before sending, and review suggested files before moving them to Trash.",
+      "publishedAtUtc": "2026-12-12T05:43:31Z"
     }
   ],
   "downloads": [
     {
       "platform": "win-x64",
       "kind": "portable-zip",
-      "url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.60/InsightFlow-0.10.60-win-x64-portable.zip",
-      "sha256": "dbfa7ea03379d8d2ba1bff9bc30a8feb396822f222e925f117f22769cf52ffe2",
-      "size": 111172087
+      "url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.61/InsightFlow-0.10.61-win-x64-portable.zip",
+      "sha256": "9512e40b111bb408c260b0c5497b815237f7d662a80213cebba10db391a23afb",
+      "size": 107938400
     },
     {
       "platform": "win-arm64",
       "kind": "portable-zip",
-      "url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.60/InsightFlow-0.10.60-win-arm64-portable.zip",
-      "sha256": "6edec53d2580fa0fbe19817f3983dbe43333a23df8297f03d39fae8526bbe264",
-      "size": 107519398
+      "url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.61/InsightFlow-0.10.61-win-arm64-portable.zip",
+      "sha256": "aca9b702e2c37729a3cf5d0581955f6b212fc80930e21d847c1f413667ea38d3",
+      "size": 104402503
     }
   ]
 }
