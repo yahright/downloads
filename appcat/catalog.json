@@ -7,7 +7,7 @@
       "name": "Deck Studio",
       "type": "gui",
       "description": "Elgato Stream Deck MK.2 のキー編集・操作",
-      "latest": "0.13.2",
+      "latest": "0.13.3",
       "artifacts": [
         {
           "os": "windows",
@@ -685,7 +685,7 @@
       "name": "AI Work View",
       "type": "gui",
       "description": "Claude Code・Codex などの作業状況と利用枠をまとめて表示（常駐）",
-      "latest": "0.1.3",
+      "latest": "0.1.4",
       "artifacts": [
         {
           "os": "darwin",
