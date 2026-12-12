@@ -20,14 +20,14 @@ ZIP全体を展開し、展開先の `acros.exe` を起動してください。V
 
 ## macOS
 
-**0.1.1 Beta / Apple Silicon（Mシリーズ）/ macOS 26以降**
+**0.1.3 Beta / Apple Silicon（Mシリーズ）/ macOS 26以降**
 
-0.1.1では、マウスのドラッグで文字の選択範囲を広げられない不具合を修正しました。
+「表示」→「見開きでページ全体」で左右のページを画面に収め、見開き単位でページをめくれます。PDFを指定せずに起動すると空のウィンドウが開きます。
 旧版を終了してからアプリを入れ替えてください。
 
-- [DMGをダウンロード](https://github.com/yahright/downloads/releases/download/acros-v0.1.1/acros-0.1.1-osx-arm64.dmg) — 初回インストール用
-- [アプリZIPをダウンロード](https://github.com/yahright/downloads/releases/download/acros-v0.1.1/acros-0.1.1-osx-arm64-app.zip) — 展開して手動で配置
-- [リリースノート・SHA256](https://github.com/yahright/downloads/releases/tag/acros-v0.1.1)
+- [DMGをダウンロード](https://github.com/yahright/downloads/releases/download/acros-v0.1.3/acros-0.1.3-osx-arm64.dmg) — 初回インストール用
+- [アプリZIPをダウンロード](https://github.com/yahright/downloads/releases/download/acros-v0.1.3/acros-0.1.3-osx-arm64-app.zip) — 展開して手動で配置
+- [リリースノート・SHA256](https://github.com/yahright/downloads/releases/tag/acros-v0.1.3)
 - [配布情報JSON](latest-macos.json)
 
 Developer ID署名・Apple公証済みです。DMGを開いてacros.appをApplicationsへドラッグしてください。
@@ -55,5 +55,4 @@ Mac版は Apple Silicon・macOS 26以降が対象です。
 - アプリ内の自動更新は未実装です。新版への更新は手動でアプリを差し替えてください。
 - Reader/Chromeとの網羅的比較、複雑な縦書き・ルビ、実Retina・ピンチ・印刷出力・性能の受入確認が残っています。
 
-MacのReleaseでcore28ケースとUI12ケースを確認しています。日本語注釈・本文・フォームの保存と、
-macOSプレビューでの表示、暗号化PDFの編集保存、配布物の署名・公証・起動も確認済みです。
+Mac版0.1.3ではコア29件とUI 13件の自動テストが通過しました。配布版の起動とテスト用PDFの描画も確認しています。
