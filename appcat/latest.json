@@ -6,6 +6,20 @@
   "source_commit": "8ad4e907df13255c4accd1a954c75d6d89219803",
   "artifacts": [
     {
+      "os": "windows",
+      "arch": "amd64",
+      "url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.28/appcat-0.4.28-windows-amd64.zip",
+      "sha256": "b590c405bcbbf4dacf3b794e95a1404b8ee1f0f6375e25168d5e22297c3aad41",
+      "size": 34271502
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.28/appcat-0.4.28-windows-arm64.zip",
+      "sha256": "f19396da1dedf45f7876019240c53317e1685889b289624228cf6ee75171fbe9",
+      "size": 32932696
+    },
+    {
       "os": "darwin",
       "arch": "amd64",
       "url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.28/appcat-0.4.28-darwin-amd64.zip",
