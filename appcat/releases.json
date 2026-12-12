@@ -1,8 +1,42 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-12T22:24:06.717Z",
+  "generated_at": "2026-12-12T22:40:14.486Z",
   "releases": [
+    {
+      "tag_name": "win-keymap-v0.1.1",
+      "name": "WinKeymap 0.1.1",
+      "published_at": "2026-12-12T22:39:46Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "icon.png",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/win-keymap-v0.1.1/icon.png",
+          "size": 21938
+        },
+        {
+          "name": "WinKeymap-0.1.1-win-arm64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/win-keymap-v0.1.1/WinKeymap-0.1.1-win-arm64-portable.zip",
+          "size": 59001858
+        },
+        {
+          "name": "WinKeymap-0.1.1-win-arm64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/win-keymap-v0.1.1/WinKeymap-0.1.1-win-arm64-portable.zip.sha256",
+          "size": 106
+        },
+        {
+          "name": "WinKeymap-0.1.1-win-x64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/win-keymap-v0.1.1/WinKeymap-0.1.1-win-x64-portable.zip",
+          "size": 63750375
+        },
+        {
+          "name": "WinKeymap-0.1.1-win-x64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/win-keymap-v0.1.1/WinKeymap-0.1.1-win-x64-portable.zip.sha256",
+          "size": 104
+        }
+      ]
+    },
     {
       "tag_name": "vaydeer-configurator-v0.2.0",
       "name": "Vaydeer Configurator 0.2.0",
