@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-11T22:55:55Z",
+  "generated_at": "2026-12-12T20:11:13Z",
   "packages": [
     {
       "id": "deckstudio",
@@ -712,6 +712,44 @@
           "entry": "AIWorkView.exe",
           "version_kind": "pe",
           "version_field": "FileVersion"
+        }
+      ]
+    },
+    {
+      "id": "ai-session-observer",
+      "name": "AI Session Observer",
+      "type": "cli",
+      "description": "AI Work View の作業状態を記録するコア（GUI なし）。導入・更新後は ai-session-observer setup で常駐、削除前は unsetup で解除。",
+      "latest": "0.3.0",
+      "signer": {
+        "darwin_team_id": "529DV36G29"
+      },
+      "artifacts": [
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "version": "0.3.0",
+          "kind": "zip",
+          "url": "https://github.com/yahright/downloads/releases/download/ai-session-observer-v0.3.0/AI-Session-Observer-0.3.0-mac-arm64.zip",
+          "sha256": "042826cde1857dc2d64bd1b6f8bd883baaa1597dd94508d24317da4821237406",
+          "size": 1118252,
+          "strip_components": 1,
+          "entry": "bin/ai-session-observer",
+          "version_kind": "cli",
+          "version_field": "--version-number"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "version": "0.3.0",
+          "kind": "zip",
+          "url": "https://github.com/yahright/downloads/releases/download/ai-session-observer-v0.3.0/AI-Session-Observer-0.3.0-windows-x64.zip",
+          "sha256": "8aed0a0e15292ceeeb08d1922515937789b36620d77555d67b09eb2d0a12126e",
+          "size": 2167664,
+          "strip_components": 1,
+          "entry": "bin/ai-session-observer.exe",
+          "version_kind": "cli",
+          "version_field": "--version-number"
         }
       ]
     },
