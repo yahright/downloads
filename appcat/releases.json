@@ -1,8 +1,77 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-12T00:51:29.159Z",
+  "generated_at": "2026-12-12T03:27:01.716Z",
   "releases": [
+    {
+      "tag_name": "appcat-v0.4.26",
+      "name": "AppCat 0.4.26",
+      "published_at": "2026-12-12T03:26:12Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "appcat-0.4.26-darwin-amd64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.26/appcat-0.4.26-darwin-amd64.zip",
+          "size": 5495061
+        },
+        {
+          "name": "appcat-0.4.26-darwin-amd64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.26/appcat-0.4.26-darwin-amd64.zip.sha256",
+          "size": 97
+        },
+        {
+          "name": "appcat-0.4.26-darwin-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.26/appcat-0.4.26-darwin-arm64.zip",
+          "size": 4874384
+        },
+        {
+          "name": "appcat-0.4.26-darwin-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.26/appcat-0.4.26-darwin-arm64.zip.sha256",
+          "size": 97
+        },
+        {
+          "name": "AppCat-0.4.26-macos-amd64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.26/AppCat-0.4.26-macos-amd64.zip",
+          "size": 33355506
+        },
+        {
+          "name": "AppCat-0.4.26-macos-amd64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.26/AppCat-0.4.26-macos-amd64.zip.sha256",
+          "size": 96
+        },
+        {
+          "name": "AppCat-0.4.26-macos-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.26/AppCat-0.4.26-macos-arm64.zip",
+          "size": 32139028
+        },
+        {
+          "name": "AppCat-0.4.26-macos-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.26/AppCat-0.4.26-macos-arm64.zip.sha256",
+          "size": 96
+        },
+        {
+          "name": "appcat-0.4.26-windows-amd64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.26/appcat-0.4.26-windows-amd64.zip",
+          "size": 34719695
+        },
+        {
+          "name": "appcat-0.4.26-windows-amd64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.26/appcat-0.4.26-windows-amd64.zip.sha256",
+          "size": 98
+        },
+        {
+          "name": "appcat-0.4.26-windows-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.26/appcat-0.4.26-windows-arm64.zip",
+          "size": 33480800
+        },
+        {
+          "name": "appcat-0.4.26-windows-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.26/appcat-0.4.26-windows-arm64.zip.sha256",
+          "size": 98
+        }
+      ]
+    },
     {
       "tag_name": "screenslit-v0.1.0",
       "name": "ScreenSlit 0.1.0 (macOS)",
