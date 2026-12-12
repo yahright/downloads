@@ -1,25 +1,25 @@
 {
-  "version": "0.29.40",
+  "version": "0.29.41",
   "channel": "Beta",
-  "releaseTag": "reposynctool-v0.29.40",
-  "sourceCommit": "e7b9b09f120aac34625e720590f9ab72c5e17689",
-  "publishedAtUtc": "2026-12-11T12:01:46.3524320+00:00",
-  "notes": "# RepoSyncTool 0.29.40 ベータ（macOS）\n\n- 差分ウィンドウに「一覧を上に」を追加しました。上段にコミットメッセージとファイル一覧を横並びに表示し、下段の差分はウィンドウ全幅で確認できます。\n- 上段の左右の幅と、差分の高さをスプリッタで調整できます。配置と分割位置はウィンドウを開き直しても復元されます。\n- 0.29.32 以降の改善も収録します。差分の切り替えを高速化し、外部 Diff を開いたままでも内蔵の差分を表示できます。\n",
+  "releaseTag": "reposynctool-v0.29.41",
+  "sourceCommit": "c69f57029606c6c5d650972d2f3dd739a8dc7343",
+  "publishedAtUtc": "2026-12-12T08:02:27.4481660+00:00",
+  "notes": "# RepoSyncTool 0.29.41 ベータ（macOS）\n\n- リポジトリ一覧から、GitHub 上のリポジトリを名前の入力と ID の再照合を経て削除できるようにしました。\n- この端末のリポジトリをごみ箱に移す操作を追加しました。移動に成功すると、一覧と起動時のキャッシュから対象を取り除きます。\n",
   "downloads": [
     {
       "platform": "osx-arm64",
       "kind": "app-zip",
-      "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.40/RepoSyncTool-0.29.40-osx-arm64.zip",
-      "sha256": "0eeefdd7c728edaaa53d7f92b7ea904f023640f3636c3067c199196b8e4604ad",
-      "size": 49676589,
+      "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.41/RepoSyncTool-0.29.41-osx-arm64.zip",
+      "sha256": "39c513fcd56fabfef6a0647ad5f6b3d9640a768e2fdc46d46e1dd81deb930cd8",
+      "size": 49682379,
       "signed": true
     },
     {
       "platform": "osx-x64",
       "kind": "app-zip",
-      "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.40/RepoSyncTool-0.29.40-osx-x64.zip",
-      "sha256": "6f29a120ee2c2e0b0cef15540750f77596efbef25812ad6790e1945830413316",
-      "size": 55393906,
+      "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.41/RepoSyncTool-0.29.41-osx-x64.zip",
+      "sha256": "684de58a167b5543a126561745c599239f0eaa09999dc18ca004faf57d951b04",
+      "size": 55399620,
       "signed": true
     }
   ]
