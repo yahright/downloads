@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-12T19:02:23.768Z",
+  "generated_at": "2026-12-12T19:12:59.498Z",
   "releases": [
     {
       "tag_name": "appcat-v0.4.29",
@@ -471,6 +471,40 @@
           "name": "AIWorkView-mac-arm64-0.1.4.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.4/AIWorkView-mac-arm64-0.1.4.zip.sha256",
           "size": 97
+        }
+      ]
+    },
+    {
+      "tag_name": "acros-v0.1.3",
+      "name": "acros 0.1.3 — macOS Beta",
+      "published_at": "2026-12-12T19:12:33Z",
+      "draft": false,
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "acros-0.1.3-macos.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/acros-v0.1.3/acros-0.1.3-macos.json",
+          "size": 2500
+        },
+        {
+          "name": "acros-0.1.3-osx-arm64-app.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/acros-v0.1.3/acros-0.1.3-osx-arm64-app.zip",
+          "size": 37982037
+        },
+        {
+          "name": "acros-0.1.3-osx-arm64-app.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/acros-v0.1.3/acros-0.1.3-osx-arm64-app.zip.sha256",
+          "size": 96
+        },
+        {
+          "name": "acros-0.1.3-osx-arm64.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/acros-v0.1.3/acros-0.1.3-osx-arm64.dmg",
+          "size": 41939396
+        },
+        {
+          "name": "acros-0.1.3-osx-arm64.dmg.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/acros-v0.1.3/acros-0.1.3-osx-arm64.dmg.sha256",
+          "size": 92
         }
       ]
     },
