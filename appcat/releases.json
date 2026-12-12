@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-12T21:57:17.331Z",
+  "generated_at": "2026-12-12T22:08:01.319Z",
   "releases": [
     {
       "tag_name": "mytimerapp-v1.2.0",
@@ -24,6 +24,75 @@
           "name": "MyTimerApp-1.2.0-android-universal.apk.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/mytimerapp-v1.2.0/MyTimerApp-1.2.0-android-universal.apk.sha256",
           "size": 105
+        }
+      ]
+    },
+    {
+      "tag_name": "appcat-v0.4.31",
+      "name": "AppCat 0.4.31",
+      "published_at": "2026-12-12T22:07:31Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "appcat-0.4.31-darwin-amd64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.31/appcat-0.4.31-darwin-amd64.zip",
+          "size": 5600667
+        },
+        {
+          "name": "appcat-0.4.31-darwin-amd64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.31/appcat-0.4.31-darwin-amd64.zip.sha256",
+          "size": 97
+        },
+        {
+          "name": "appcat-0.4.31-darwin-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.31/appcat-0.4.31-darwin-arm64.zip",
+          "size": 4968760
+        },
+        {
+          "name": "appcat-0.4.31-darwin-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.31/appcat-0.4.31-darwin-arm64.zip.sha256",
+          "size": 97
+        },
+        {
+          "name": "AppCat-0.4.31-macos-amd64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.31/AppCat-0.4.31-macos-amd64.zip",
+          "size": 33398950
+        },
+        {
+          "name": "AppCat-0.4.31-macos-amd64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.31/AppCat-0.4.31-macos-amd64.zip.sha256",
+          "size": 96
+        },
+        {
+          "name": "AppCat-0.4.31-macos-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.31/AppCat-0.4.31-macos-arm64.zip",
+          "size": 32154419
+        },
+        {
+          "name": "AppCat-0.4.31-macos-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.31/AppCat-0.4.31-macos-arm64.zip.sha256",
+          "size": 96
+        },
+        {
+          "name": "appcat-0.4.31-windows-amd64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.31/appcat-0.4.31-windows-amd64.zip",
+          "size": 33944670
+        },
+        {
+          "name": "appcat-0.4.31-windows-amd64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.31/appcat-0.4.31-windows-amd64.zip.sha256",
+          "size": 98
+        },
+        {
+          "name": "appcat-0.4.31-windows-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.31/appcat-0.4.31-windows-arm64.zip",
+          "size": 32648140
+        },
+        {
+          "name": "appcat-0.4.31-windows-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.31/appcat-0.4.31-windows-arm64.zip.sha256",
+          "size": 98
         }
       ]
     },
