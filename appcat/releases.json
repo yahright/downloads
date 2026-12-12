@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-12T05:46:45.329Z",
+  "generated_at": "2026-12-12T08:03:49.806Z",
   "releases": [
     {
       "tag_name": "appcat-v0.4.27",
@@ -14,6 +14,26 @@
           "name": "appcat-0.4.27-darwin-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.27/appcat-0.4.27-darwin-amd64.zip",
           "size": 5495069
+        },
+        {
+          "name": "appcat-0.4.27-windows-amd64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.27/appcat-0.4.27-windows-amd64.zip",
+          "size": 34785788
+        },
+        {
+          "name": "appcat-0.4.27-windows-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.27/appcat-0.4.27-windows-arm64.zip",
+          "size": 33548045
+        },
+        {
+          "name": "appcat-0.4.27-windows-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.27/appcat-0.4.27-windows-arm64.zip.sha256",
+          "size": 98
+        },
+        {
+          "name": "appcat-0.4.27-windows-amd64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.27/appcat-0.4.27-windows-amd64.zip.sha256",
+          "size": 98
         },
         {
           "name": "appcat-0.4.27-darwin-amd64.zip.sha256",
@@ -31,16 +51,6 @@
           "size": 97
         },
         {
-          "name": "AppCat-0.4.27-macos-amd64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.27/AppCat-0.4.27-macos-amd64.zip",
-          "size": 33218272
-        },
-        {
-          "name": "AppCat-0.4.27-macos-amd64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.27/AppCat-0.4.27-macos-amd64.zip.sha256",
-          "size": 96
-        },
-        {
           "name": "AppCat-0.4.27-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.27/AppCat-0.4.27-macos-arm64.zip",
           "size": 32001476
@@ -51,24 +61,14 @@
           "size": 96
         },
         {
-          "name": "appcat-0.4.27-windows-amd64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.27/appcat-0.4.27-windows-amd64.zip",
-          "size": 34785788
+          "name": "AppCat-0.4.27-macos-amd64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.27/AppCat-0.4.27-macos-amd64.zip",
+          "size": 33218272
         },
         {
-          "name": "appcat-0.4.27-windows-amd64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.27/appcat-0.4.27-windows-amd64.zip.sha256",
-          "size": 98
-        },
-        {
-          "name": "appcat-0.4.27-windows-arm64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.27/appcat-0.4.27-windows-arm64.zip",
-          "size": 33548045
-        },
-        {
-          "name": "appcat-0.4.27-windows-arm64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.27/appcat-0.4.27-windows-arm64.zip.sha256",
-          "size": 98
+          "name": "AppCat-0.4.27-macos-amd64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.27/AppCat-0.4.27-macos-amd64.zip.sha256",
+          "size": 96
         }
       ]
     },
@@ -83,6 +83,26 @@
           "name": "appcat-0.4.26-darwin-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.26/appcat-0.4.26-darwin-amd64.zip",
           "size": 5495061
+        },
+        {
+          "name": "appcat-0.4.26-windows-amd64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.26/appcat-0.4.26-windows-amd64.zip",
+          "size": 34719695
+        },
+        {
+          "name": "appcat-0.4.26-windows-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.26/appcat-0.4.26-windows-arm64.zip",
+          "size": 33480800
+        },
+        {
+          "name": "appcat-0.4.26-windows-amd64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.26/appcat-0.4.26-windows-amd64.zip.sha256",
+          "size": 98
+        },
+        {
+          "name": "appcat-0.4.26-windows-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.26/appcat-0.4.26-windows-arm64.zip.sha256",
+          "size": 98
         },
         {
           "name": "appcat-0.4.26-darwin-amd64.zip.sha256",
@@ -100,16 +120,6 @@
           "size": 97
         },
         {
-          "name": "AppCat-0.4.26-macos-amd64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.26/AppCat-0.4.26-macos-amd64.zip",
-          "size": 33355506
-        },
-        {
-          "name": "AppCat-0.4.26-macos-amd64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.26/AppCat-0.4.26-macos-amd64.zip.sha256",
-          "size": 96
-        },
-        {
           "name": "AppCat-0.4.26-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.26/AppCat-0.4.26-macos-arm64.zip",
           "size": 32139028
@@ -120,24 +130,53 @@
           "size": 96
         },
         {
-          "name": "appcat-0.4.26-windows-amd64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.26/appcat-0.4.26-windows-amd64.zip",
-          "size": 34719695
+          "name": "AppCat-0.4.26-macos-amd64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.26/AppCat-0.4.26-macos-amd64.zip",
+          "size": 33355506
         },
         {
-          "name": "appcat-0.4.26-windows-amd64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.26/appcat-0.4.26-windows-amd64.zip.sha256",
-          "size": 98
+          "name": "AppCat-0.4.26-macos-amd64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.26/AppCat-0.4.26-macos-amd64.zip.sha256",
+          "size": 96
+        }
+      ]
+    },
+    {
+      "tag_name": "reposynctool-v0.29.41",
+      "name": "RepoSyncTool 0.29.41 (Windows beta)",
+      "published_at": "2026-12-12T08:03:01Z",
+      "draft": false,
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "RepoSyncTool-0.29.41-win-arm64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.41/RepoSyncTool-0.29.41-win-arm64-portable.zip",
+          "size": 49506386
         },
         {
-          "name": "appcat-0.4.26-windows-arm64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.26/appcat-0.4.26-windows-arm64.zip",
-          "size": 33480800
+          "name": "RepoSyncTool-0.29.41-win-arm64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.41/RepoSyncTool-0.29.41-win-arm64-portable.zip.sha256",
+          "size": 110
         },
         {
-          "name": "appcat-0.4.26-windows-arm64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.26/appcat-0.4.26-windows-arm64.zip.sha256",
-          "size": 98
+          "name": "RepoSyncTool-0.29.41-win-x64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.41/RepoSyncTool-0.29.41-win-x64-portable.zip.sha256",
+          "size": 108
+        },
+        {
+          "name": "RepoSyncTool-0.29.41-win-x64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.41/RepoSyncTool-0.29.41-win-x64-portable.zip",
+          "size": 51751327
+        },
+        {
+          "name": "RepoSyncTool-0.29.41-osx-x64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.41/RepoSyncTool-0.29.41-osx-x64.zip.sha256",
+          "size": 99
+        },
+        {
+          "name": "RepoSyncTool-0.29.41-osx-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.41/RepoSyncTool-0.29.41-osx-arm64.zip.sha256",
+          "size": 101
         }
       ]
     },
@@ -149,19 +188,14 @@
       "prerelease": true,
       "assets": [
         {
-          "name": "InsightFlow-0.10.61-osx-arm64-app.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.61/InsightFlow-0.10.61-osx-arm64-app.zip",
-          "size": 104557667
-        },
-        {
           "name": "InsightFlow-0.10.61-osx-arm64-app.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.61/InsightFlow-0.10.61-osx-arm64-app.zip.sha256",
           "size": 104
         },
         {
-          "name": "InsightFlow-0.10.61-osx-arm64.dmg",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.61/InsightFlow-0.10.61-osx-arm64.dmg",
-          "size": 113652459
+          "name": "InsightFlow-0.10.61-osx-arm64-app.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.61/InsightFlow-0.10.61-osx-arm64-app.zip",
+          "size": 104557667
         },
         {
           "name": "InsightFlow-0.10.61-osx-arm64.dmg.sha256",
@@ -169,14 +203,19 @@
           "size": 100
         },
         {
-          "name": "InsightFlow-0.10.61-win-arm64-portable.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.61/InsightFlow-0.10.61-win-arm64-portable.zip",
-          "size": 104402503
+          "name": "InsightFlow-0.10.61-osx-arm64.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.61/InsightFlow-0.10.61-osx-arm64.dmg",
+          "size": 113652459
         },
         {
           "name": "InsightFlow-0.10.61-win-arm64-portable.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.61/InsightFlow-0.10.61-win-arm64-portable.zip.sha256",
           "size": 109
+        },
+        {
+          "name": "InsightFlow-0.10.61-win-arm64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.61/InsightFlow-0.10.61-win-arm64-portable.zip",
+          "size": 104402503
         },
         {
           "name": "InsightFlow-0.10.61-win-x64-portable.zip",
@@ -198,24 +237,24 @@
       "prerelease": false,
       "assets": [
         {
-          "name": "ScreenSlit-0.1.0-macos-arm64-app.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/screenslit-v0.1.0/ScreenSlit-0.1.0-macos-arm64-app.zip",
-          "size": 26727330
-        },
-        {
-          "name": "ScreenSlit-0.1.0-macos-arm64-app.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/screenslit-v0.1.0/ScreenSlit-0.1.0-macos-arm64-app.zip.sha256",
-          "size": 103
-        },
-        {
           "name": "ScreenSlit-0.1.0-macos-arm64.dmg",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/screenslit-v0.1.0/ScreenSlit-0.1.0-macos-arm64.dmg",
           "size": 29873680
         },
         {
+          "name": "ScreenSlit-0.1.0-macos-arm64-app.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/screenslit-v0.1.0/ScreenSlit-0.1.0-macos-arm64-app.zip",
+          "size": 26727330
+        },
+        {
           "name": "ScreenSlit-0.1.0-macos-arm64.dmg.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/screenslit-v0.1.0/ScreenSlit-0.1.0-macos-arm64.dmg.sha256",
           "size": 99
+        },
+        {
+          "name": "ScreenSlit-0.1.0-macos-arm64-app.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/screenslit-v0.1.0/ScreenSlit-0.1.0-macos-arm64-app.zip.sha256",
+          "size": 103
         }
       ]
     },
@@ -227,44 +266,14 @@
       "prerelease": false,
       "assets": [
         {
+          "name": "appcat-0.4.25-windows-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.25/appcat-0.4.25-windows-arm64.zip.sha256",
+          "size": 98
+        },
+        {
           "name": "appcat-0.4.25-darwin-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.25/appcat-0.4.25-darwin-amd64.zip",
           "size": 5486520
-        },
-        {
-          "name": "appcat-0.4.25-darwin-amd64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.25/appcat-0.4.25-darwin-amd64.zip.sha256",
-          "size": 97
-        },
-        {
-          "name": "appcat-0.4.25-darwin-arm64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.25/appcat-0.4.25-darwin-arm64.zip",
-          "size": 4867280
-        },
-        {
-          "name": "appcat-0.4.25-darwin-arm64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.25/appcat-0.4.25-darwin-arm64.zip.sha256",
-          "size": 97
-        },
-        {
-          "name": "AppCat-0.4.25-macos-amd64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.25/AppCat-0.4.25-macos-amd64.zip",
-          "size": 33345613
-        },
-        {
-          "name": "AppCat-0.4.25-macos-amd64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.25/AppCat-0.4.25-macos-amd64.zip.sha256",
-          "size": 96
-        },
-        {
-          "name": "AppCat-0.4.25-macos-arm64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.25/AppCat-0.4.25-macos-arm64.zip",
-          "size": 32131673
-        },
-        {
-          "name": "AppCat-0.4.25-macos-arm64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.25/AppCat-0.4.25-macos-arm64.zip.sha256",
-          "size": 96
         },
         {
           "name": "appcat-0.4.25-windows-amd64.zip",
@@ -282,9 +291,39 @@
           "size": 33467541
         },
         {
-          "name": "appcat-0.4.25-windows-arm64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.25/appcat-0.4.25-windows-arm64.zip.sha256",
-          "size": 98
+          "name": "appcat-0.4.25-darwin-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.25/appcat-0.4.25-darwin-arm64.zip",
+          "size": 4867280
+        },
+        {
+          "name": "appcat-0.4.25-darwin-amd64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.25/appcat-0.4.25-darwin-amd64.zip.sha256",
+          "size": 97
+        },
+        {
+          "name": "appcat-0.4.25-darwin-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.25/appcat-0.4.25-darwin-arm64.zip.sha256",
+          "size": 97
+        },
+        {
+          "name": "AppCat-0.4.25-macos-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.25/AppCat-0.4.25-macos-arm64.zip",
+          "size": 32131673
+        },
+        {
+          "name": "AppCat-0.4.25-macos-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.25/AppCat-0.4.25-macos-arm64.zip.sha256",
+          "size": 96
+        },
+        {
+          "name": "AppCat-0.4.25-macos-amd64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.25/AppCat-0.4.25-macos-amd64.zip",
+          "size": 33345613
+        },
+        {
+          "name": "AppCat-0.4.25-macos-amd64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.25/AppCat-0.4.25-macos-amd64.zip.sha256",
+          "size": 96
         }
       ]
     },
@@ -296,44 +335,9 @@
       "prerelease": false,
       "assets": [
         {
-          "name": "appcat-0.4.24-darwin-amd64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.24/appcat-0.4.24-darwin-amd64.zip",
-          "size": 4723927
-        },
-        {
-          "name": "appcat-0.4.24-darwin-amd64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.24/appcat-0.4.24-darwin-amd64.zip.sha256",
-          "size": 97
-        },
-        {
-          "name": "appcat-0.4.24-darwin-arm64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.24/appcat-0.4.24-darwin-arm64.zip",
-          "size": 4195624
-        },
-        {
-          "name": "appcat-0.4.24-darwin-arm64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.24/appcat-0.4.24-darwin-arm64.zip.sha256",
-          "size": 97
-        },
-        {
-          "name": "AppCat-0.4.24-macos-amd64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.24/AppCat-0.4.24-macos-amd64.zip",
-          "size": 32544791
-        },
-        {
-          "name": "AppCat-0.4.24-macos-amd64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.24/AppCat-0.4.24-macos-amd64.zip.sha256",
-          "size": 96
-        },
-        {
-          "name": "AppCat-0.4.24-macos-arm64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.24/AppCat-0.4.24-macos-arm64.zip",
-          "size": 31423931
-        },
-        {
-          "name": "AppCat-0.4.24-macos-arm64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.24/AppCat-0.4.24-macos-arm64.zip.sha256",
-          "size": 96
+          "name": "appcat-0.4.24-windows-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.24/appcat-0.4.24-windows-arm64.zip.sha256",
+          "size": 99
         },
         {
           "name": "appcat-0.4.24-windows-amd64.zip",
@@ -351,9 +355,44 @@
           "size": 32631593
         },
         {
-          "name": "appcat-0.4.24-windows-arm64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.24/appcat-0.4.24-windows-arm64.zip.sha256",
-          "size": 99
+          "name": "appcat-0.4.24-darwin-amd64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.24/appcat-0.4.24-darwin-amd64.zip.sha256",
+          "size": 97
+        },
+        {
+          "name": "appcat-0.4.24-darwin-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.24/appcat-0.4.24-darwin-arm64.zip.sha256",
+          "size": 97
+        },
+        {
+          "name": "AppCat-0.4.24-macos-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.24/AppCat-0.4.24-macos-arm64.zip",
+          "size": 31423931
+        },
+        {
+          "name": "appcat-0.4.24-darwin-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.24/appcat-0.4.24-darwin-arm64.zip",
+          "size": 4195624
+        },
+        {
+          "name": "appcat-0.4.24-darwin-amd64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.24/appcat-0.4.24-darwin-amd64.zip",
+          "size": 4723927
+        },
+        {
+          "name": "AppCat-0.4.24-macos-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.24/AppCat-0.4.24-macos-arm64.zip.sha256",
+          "size": 96
+        },
+        {
+          "name": "AppCat-0.4.24-macos-amd64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.24/AppCat-0.4.24-macos-amd64.zip",
+          "size": 32544791
+        },
+        {
+          "name": "AppCat-0.4.24-macos-amd64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.24/AppCat-0.4.24-macos-amd64.zip.sha256",
+          "size": 96
         }
       ]
     },
@@ -370,11 +409,6 @@
           "size": 33720901
         },
         {
-          "name": "appcat-0.4.23-windows-amd64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.23/appcat-0.4.23-windows-amd64.zip.sha256",
-          "size": 99
-        },
-        {
           "name": "appcat-0.4.23-windows-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.23/appcat-0.4.23-windows-arm64.zip",
           "size": 32600098
@@ -382,6 +416,11 @@
         {
           "name": "appcat-0.4.23-windows-arm64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.23/appcat-0.4.23-windows-arm64.zip.sha256",
+          "size": 99
+        },
+        {
+          "name": "appcat-0.4.23-windows-amd64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.23/appcat-0.4.23-windows-amd64.zip.sha256",
           "size": 99
         }
       ]
@@ -394,14 +433,14 @@
       "prerelease": true,
       "assets": [
         {
-          "name": "ScreenPort-0.2.5-macos-arm64-app.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/screenport-v0.2.5/ScreenPort-0.2.5-macos-arm64-app.zip",
-          "size": 1553252
-        },
-        {
           "name": "ScreenPort-0.2.5-macos-arm64-app.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/screenport-v0.2.5/ScreenPort-0.2.5-macos-arm64-app.zip.sha256",
           "size": 103
+        },
+        {
+          "name": "ScreenPort-0.2.5-macos-arm64-app.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/screenport-v0.2.5/ScreenPort-0.2.5-macos-arm64-app.zip",
+          "size": 1553252
         }
       ]
     },
@@ -413,24 +452,9 @@
       "prerelease": true,
       "assets": [
         {
-          "name": "RepoSyncTool-0.29.40-osx-arm64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.40/RepoSyncTool-0.29.40-osx-arm64.zip",
-          "size": 49676589
-        },
-        {
-          "name": "RepoSyncTool-0.29.40-osx-arm64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.40/RepoSyncTool-0.29.40-osx-arm64.zip.sha256",
-          "size": 101
-        },
-        {
-          "name": "RepoSyncTool-0.29.40-osx-x64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.40/RepoSyncTool-0.29.40-osx-x64.zip",
-          "size": 55393906
-        },
-        {
-          "name": "RepoSyncTool-0.29.40-osx-x64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.40/RepoSyncTool-0.29.40-osx-x64.zip.sha256",
-          "size": 99
+          "name": "RepoSyncTool-0.29.40-win-x64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.40/RepoSyncTool-0.29.40-win-x64-portable.zip.sha256",
+          "size": 108
         },
         {
           "name": "RepoSyncTool-0.29.40-win-arm64-portable.zip",
@@ -448,9 +472,24 @@
           "size": 53454342
         },
         {
-          "name": "RepoSyncTool-0.29.40-win-x64-portable.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.40/RepoSyncTool-0.29.40-win-x64-portable.zip.sha256",
-          "size": 108
+          "name": "RepoSyncTool-0.29.40-osx-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.40/RepoSyncTool-0.29.40-osx-arm64.zip",
+          "size": 49676589
+        },
+        {
+          "name": "RepoSyncTool-0.29.40-osx-x64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.40/RepoSyncTool-0.29.40-osx-x64.zip.sha256",
+          "size": 99
+        },
+        {
+          "name": "RepoSyncTool-0.29.40-osx-x64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.40/RepoSyncTool-0.29.40-osx-x64.zip",
+          "size": 55393906
+        },
+        {
+          "name": "RepoSyncTool-0.29.40-osx-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.40/RepoSyncTool-0.29.40-osx-arm64.zip.sha256",
+          "size": 101
         }
       ]
     },
@@ -462,16 +501,6 @@
       "prerelease": true,
       "assets": [
         {
-          "name": "RepoSyncTool-0.29.39-win-arm64-portable.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.39/RepoSyncTool-0.29.39-win-arm64-portable.zip",
-          "size": 49589186
-        },
-        {
-          "name": "RepoSyncTool-0.29.39-win-arm64-portable.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.39/RepoSyncTool-0.29.39-win-arm64-portable.zip.sha256",
-          "size": 110
-        },
-        {
           "name": "RepoSyncTool-0.29.39-win-x64-portable.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.39/RepoSyncTool-0.29.39-win-x64-portable.zip",
           "size": 51870304
@@ -480,6 +509,16 @@
           "name": "RepoSyncTool-0.29.39-win-x64-portable.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.39/RepoSyncTool-0.29.39-win-x64-portable.zip.sha256",
           "size": 108
+        },
+        {
+          "name": "RepoSyncTool-0.29.39-win-arm64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.39/RepoSyncTool-0.29.39-win-arm64-portable.zip.sha256",
+          "size": 110
+        },
+        {
+          "name": "RepoSyncTool-0.29.39-win-arm64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.39/RepoSyncTool-0.29.39-win-arm64-portable.zip",
+          "size": 49589186
         }
       ]
     },
@@ -491,11 +530,6 @@
       "prerelease": true,
       "assets": [
         {
-          "name": "RepoSyncTool-0.29.38-win-arm64-portable.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.38/RepoSyncTool-0.29.38-win-arm64-portable.zip",
-          "size": 51054907
-        },
-        {
           "name": "RepoSyncTool-0.29.38-win-arm64-portable.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.38/RepoSyncTool-0.29.38-win-arm64-portable.zip.sha256",
           "size": 110
@@ -504,6 +538,11 @@
           "name": "RepoSyncTool-0.29.38-win-x64-portable.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.38/RepoSyncTool-0.29.38-win-x64-portable.zip",
           "size": 53450722
+        },
+        {
+          "name": "RepoSyncTool-0.29.38-win-arm64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.38/RepoSyncTool-0.29.38-win-arm64-portable.zip",
+          "size": 51054907
         },
         {
           "name": "RepoSyncTool-0.29.38-win-x64-portable.zip.sha256",
@@ -520,11 +559,6 @@
       "prerelease": true,
       "assets": [
         {
-          "name": "RepoSyncTool-0.29.37-win-arm64-portable.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.37/RepoSyncTool-0.29.37-win-arm64-portable.zip",
-          "size": 51054568
-        },
-        {
           "name": "RepoSyncTool-0.29.37-win-arm64-portable.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.37/RepoSyncTool-0.29.37-win-arm64-portable.zip.sha256",
           "size": 110
@@ -538,6 +572,11 @@
           "name": "RepoSyncTool-0.29.37-win-x64-portable.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.37/RepoSyncTool-0.29.37-win-x64-portable.zip.sha256",
           "size": 108
+        },
+        {
+          "name": "RepoSyncTool-0.29.37-win-arm64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.37/RepoSyncTool-0.29.37-win-arm64-portable.zip",
+          "size": 51054568
         }
       ]
     },
@@ -549,24 +588,9 @@
       "prerelease": true,
       "assets": [
         {
-          "name": "manifest-arm64.json",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.78/manifest-arm64.json",
-          "size": 1463
-        },
-        {
           "name": "manifest-x64.json",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.78/manifest-x64.json",
           "size": 1419
-        },
-        {
-          "name": "oredit-0.1.78-macos-arm64.dmg",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.78/oredit-0.1.78-macos-arm64.dmg",
-          "size": 5002498
-        },
-        {
-          "name": "oredit-0.1.78-macos-arm64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.78/oredit-0.1.78-macos-arm64.zip",
-          "size": 4698350
         },
         {
           "name": "oredit-0.1.78-windows-arm64.zip",
@@ -574,19 +598,34 @@
           "size": 4972402
         },
         {
-          "name": "oredit-0.1.78-windows-arm64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.78/oredit-0.1.78-windows-arm64.zip.sha256",
-          "size": 99
-        },
-        {
           "name": "oredit-0.1.78-windows-x64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.78/oredit-0.1.78-windows-x64.zip",
           "size": 5639499
         },
         {
+          "name": "oredit-0.1.78-windows-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.78/oredit-0.1.78-windows-arm64.zip.sha256",
+          "size": 99
+        },
+        {
           "name": "oredit-0.1.78-windows-x64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.78/oredit-0.1.78-windows-x64.zip.sha256",
           "size": 97
+        },
+        {
+          "name": "manifest-arm64.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.78/manifest-arm64.json",
+          "size": 1463
+        },
+        {
+          "name": "oredit-0.1.78-macos-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.78/oredit-0.1.78-macos-arm64.zip",
+          "size": 4698350
+        },
+        {
+          "name": "oredit-0.1.78-macos-arm64.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.78/oredit-0.1.78-macos-arm64.dmg",
+          "size": 5002498
         }
       ]
     },
@@ -603,6 +642,11 @@
           "size": 28479161
         },
         {
+          "name": "DeckStudio-0.13.2-macos-arm64.dmg.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.13.2/DeckStudio-0.13.2-macos-arm64.dmg.sha256",
+          "size": 100
+        },
+        {
           "name": "DeckStudio-0.13.2-macos-arm64-app.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.13.2/DeckStudio-0.13.2-macos-arm64-app.zip.sha256",
           "size": 104
@@ -611,11 +655,6 @@
           "name": "DeckStudio-0.13.2-macos-arm64.dmg",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.13.2/DeckStudio-0.13.2-macos-arm64.dmg",
           "size": 31654099
-        },
-        {
-          "name": "DeckStudio-0.13.2-macos-arm64.dmg.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.13.2/DeckStudio-0.13.2-macos-arm64.dmg.sha256",
-          "size": 100
         }
       ]
     },
@@ -627,24 +666,24 @@
       "prerelease": true,
       "assets": [
         {
-          "name": "DeckStudio-0.13.1-macos-arm64-app.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.13.1/DeckStudio-0.13.1-macos-arm64-app.zip",
-          "size": 28422018
-        },
-        {
           "name": "DeckStudio-0.13.1-macos-arm64-app.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.13.1/DeckStudio-0.13.1-macos-arm64-app.zip.sha256",
           "size": 104
         },
         {
-          "name": "DeckStudio-0.13.1-macos-arm64.dmg",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.13.1/DeckStudio-0.13.1-macos-arm64.dmg",
-          "size": 31622985
-        },
-        {
           "name": "DeckStudio-0.13.1-macos-arm64.dmg.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.13.1/DeckStudio-0.13.1-macos-arm64.dmg.sha256",
           "size": 100
+        },
+        {
+          "name": "DeckStudio-0.13.1-macos-arm64-app.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.13.1/DeckStudio-0.13.1-macos-arm64-app.zip",
+          "size": 28422018
+        },
+        {
+          "name": "DeckStudio-0.13.1-macos-arm64.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.13.1/DeckStudio-0.13.1-macos-arm64.dmg",
+          "size": 31622985
         }
       ]
     },
@@ -656,11 +695,6 @@
       "prerelease": true,
       "assets": [
         {
-          "name": "DeckStudio-0.13.0-macos-arm64-app.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.13.0/DeckStudio-0.13.0-macos-arm64-app.zip",
-          "size": 28479102
-        },
-        {
           "name": "DeckStudio-0.13.0-macos-arm64-app.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.13.0/DeckStudio-0.13.0-macos-arm64-app.zip.sha256",
           "size": 104
@@ -671,14 +705,19 @@
           "size": 31653913
         },
         {
-          "name": "DeckStudio-0.13.0-macos-arm64.dmg.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.13.0/DeckStudio-0.13.0-macos-arm64.dmg.sha256",
-          "size": 100
-        },
-        {
           "name": "DeckStudio-0.13.0-win-arm64-portable.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.13.0/DeckStudio-0.13.0-win-arm64-portable.zip",
           "size": 23661475
+        },
+        {
+          "name": "DeckStudio-0.13.0-macos-arm64-app.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.13.0/DeckStudio-0.13.0-macos-arm64-app.zip",
+          "size": 28479102
+        },
+        {
+          "name": "DeckStudio-0.13.0-macos-arm64.dmg.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.13.0/DeckStudio-0.13.0-macos-arm64.dmg.sha256",
+          "size": 100
         },
         {
           "name": "DeckStudio-0.13.0-win-arm64-portable.zip.sha256",
@@ -705,11 +744,6 @@
       "prerelease": true,
       "assets": [
         {
-          "name": "DeckStudio-0.12.1-win-arm64-portable.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.12.1/DeckStudio-0.12.1-win-arm64-portable.zip",
-          "size": 23640358
-        },
-        {
           "name": "DeckStudio-0.12.1-win-arm64-portable.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.12.1/DeckStudio-0.12.1-win-arm64-portable.zip.sha256",
           "size": 108
@@ -723,6 +757,11 @@
           "name": "DeckStudio-0.12.1-win-x64-portable.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.12.1/DeckStudio-0.12.1-win-x64-portable.zip.sha256",
           "size": 106
+        },
+        {
+          "name": "DeckStudio-0.12.1-win-arm64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.12.1/DeckStudio-0.12.1-win-arm64-portable.zip",
+          "size": 23640358
         }
       ]
     },
@@ -734,24 +773,14 @@
       "prerelease": true,
       "assets": [
         {
-          "name": "AIWorkView-0.1.3-macos-arm64-app.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.3/AIWorkView-0.1.3-macos-arm64-app.zip",
-          "size": 29775080
-        },
-        {
           "name": "AIWorkView-0.1.3-macos-arm64-app.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.3/AIWorkView-0.1.3-macos-arm64-app.zip.sha256",
           "size": 103
         },
         {
-          "name": "AIWorkView-0.1.3-macos-arm64.dmg",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.3/AIWorkView-0.1.3-macos-arm64.dmg",
-          "size": 33887501
-        },
-        {
-          "name": "AIWorkView-0.1.3-macos-arm64.dmg.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.3/AIWorkView-0.1.3-macos-arm64.dmg.sha256",
-          "size": 99
+          "name": "AIWorkView-0.1.3-macos-arm64-app.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.3/AIWorkView-0.1.3-macos-arm64-app.zip",
+          "size": 29775080
         },
         {
           "name": "AIWorkView-0.1.3-windows-x64.zip",
@@ -761,6 +790,16 @@
         {
           "name": "AIWorkView-0.1.3-windows-x64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.3/AIWorkView-0.1.3-windows-x64.zip.sha256",
+          "size": 99
+        },
+        {
+          "name": "AIWorkView-0.1.3-macos-arm64.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.3/AIWorkView-0.1.3-macos-arm64.dmg",
+          "size": 33887501
+        },
+        {
+          "name": "AIWorkView-0.1.3-macos-arm64.dmg.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.3/AIWorkView-0.1.3-macos-arm64.dmg.sha256",
           "size": 99
         }
       ]
@@ -773,9 +812,9 @@
       "prerelease": false,
       "assets": [
         {
-          "name": "appcat.json",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/windbg-local-vscode-v0.1.1/appcat.json",
-          "size": 160
+          "name": "windbg-local-0.1.1-windows-vscode.vsix.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/windbg-local-vscode-v0.1.1/windbg-local-0.1.1-windows-vscode.vsix.sha256",
+          "size": 105
         },
         {
           "name": "windbg-local-0.1.1-windows-vscode.vsix",
@@ -783,9 +822,9 @@
           "size": 368859
         },
         {
-          "name": "windbg-local-0.1.1-windows-vscode.vsix.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/windbg-local-vscode-v0.1.1/windbg-local-0.1.1-windows-vscode.vsix.sha256",
-          "size": 105
+          "name": "appcat.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/windbg-local-vscode-v0.1.1/appcat.json",
+          "size": 160
         }
       ]
     },
@@ -797,11 +836,6 @@
       "prerelease": false,
       "assets": [
         {
-          "name": "appcat.json",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/windbg-local-vscode-v0.1.0/appcat.json",
-          "size": 160
-        },
-        {
           "name": "windbg-local-0.1.0-windows-vscode.vsix",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/windbg-local-vscode-v0.1.0/windbg-local-0.1.0-windows-vscode.vsix",
           "size": 364502
@@ -810,6 +844,11 @@
           "name": "windbg-local-0.1.0-windows-vscode.vsix.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/windbg-local-vscode-v0.1.0/windbg-local-0.1.0-windows-vscode.vsix.sha256",
           "size": 105
+        },
+        {
+          "name": "appcat.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/windbg-local-vscode-v0.1.0/appcat.json",
+          "size": 160
         }
       ]
     },
@@ -845,11 +884,6 @@
       "prerelease": false,
       "assets": [
         {
-          "name": "appcat.json",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/wdbg-v0.1.0/appcat.json",
-          "size": 139
-        },
-        {
           "name": "windbg-cli-0.1.0-win-x64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/wdbg-v0.1.0/windbg-cli-0.1.0-win-x64.zip",
           "size": 365062
@@ -858,6 +892,11 @@
           "name": "windbg-cli-0.1.0-win-x64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/wdbg-v0.1.0/windbg-cli-0.1.0-win-x64.zip.sha256",
           "size": 95
+        },
+        {
+          "name": "appcat.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/wdbg-v0.1.0/appcat.json",
+          "size": 139
         }
       ]
     },
@@ -869,9 +908,9 @@
       "prerelease": false,
       "assets": [
         {
-          "name": "Stask-1.38.0-android-arm64.apk",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v1.38.0/Stask-1.38.0-android-arm64.apk",
-          "size": 31099168
+          "name": "Stask-1.38.0-android.aab",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v1.38.0/Stask-1.38.0-android.aab",
+          "size": 76272101
         },
         {
           "name": "Stask-1.38.0-android-arm64.apk.sha256",
@@ -879,9 +918,9 @@
           "size": 97
         },
         {
-          "name": "Stask-1.38.0-android.aab",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v1.38.0/Stask-1.38.0-android.aab",
-          "size": 76272101
+          "name": "Stask-1.38.0-android-arm64.apk",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v1.38.0/Stask-1.38.0-android-arm64.apk",
+          "size": 31099168
         },
         {
           "name": "Stask-1.38.0-android.aab.sha256",
@@ -898,24 +937,24 @@
       "prerelease": true,
       "assets": [
         {
-          "name": "RepoSyncTool-0.29.36-win-arm64-portable.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.36/RepoSyncTool-0.29.36-win-arm64-portable.zip",
-          "size": 51044543
-        },
-        {
-          "name": "RepoSyncTool-0.29.36-win-arm64-portable.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.36/RepoSyncTool-0.29.36-win-arm64-portable.zip.sha256",
-          "size": 110
-        },
-        {
           "name": "RepoSyncTool-0.29.36-win-x64-portable.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.36/RepoSyncTool-0.29.36-win-x64-portable.zip",
           "size": 53440321
         },
         {
+          "name": "RepoSyncTool-0.29.36-win-arm64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.36/RepoSyncTool-0.29.36-win-arm64-portable.zip",
+          "size": 51044543
+        },
+        {
           "name": "RepoSyncTool-0.29.36-win-x64-portable.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.36/RepoSyncTool-0.29.36-win-x64-portable.zip.sha256",
           "size": 108
+        },
+        {
+          "name": "RepoSyncTool-0.29.36-win-arm64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.36/RepoSyncTool-0.29.36-win-arm64-portable.zip.sha256",
+          "size": 110
         }
       ]
     },
@@ -951,6 +990,11 @@
           "size": 23638777
         },
         {
+          "name": "DeckStudio-0.12.0-win-x64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.12.0/DeckStudio-0.12.0-win-x64-portable.zip.sha256",
+          "size": 106
+        },
+        {
           "name": "DeckStudio-0.12.0-win-arm64-portable.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.12.0/DeckStudio-0.12.0-win-arm64-portable.zip.sha256",
           "size": 108
@@ -959,11 +1003,6 @@
           "name": "DeckStudio-0.12.0-win-x64-portable.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.12.0/DeckStudio-0.12.0-win-x64-portable.zip",
           "size": 23611011
-        },
-        {
-          "name": "DeckStudio-0.12.0-win-x64-portable.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.12.0/DeckStudio-0.12.0-win-x64-portable.zip.sha256",
-          "size": 106
         }
       ]
     },
@@ -975,9 +1014,9 @@
       "prerelease": true,
       "assets": [
         {
-          "name": "DeckStudio-0.11.2-win-arm64-portable.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.11.2/DeckStudio-0.11.2-win-arm64-portable.zip",
-          "size": 23633771
+          "name": "DeckStudio-0.11.2-win-x64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.11.2/DeckStudio-0.11.2-win-x64-portable.zip",
+          "size": 23603647
         },
         {
           "name": "DeckStudio-0.11.2-win-arm64-portable.zip.sha256",
@@ -985,9 +1024,9 @@
           "size": 108
         },
         {
-          "name": "DeckStudio-0.11.2-win-x64-portable.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.11.2/DeckStudio-0.11.2-win-x64-portable.zip",
-          "size": 23603647
+          "name": "DeckStudio-0.11.2-win-arm64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.11.2/DeckStudio-0.11.2-win-arm64-portable.zip",
+          "size": 23633771
         },
         {
           "name": "DeckStudio-0.11.2-win-x64-portable.zip.sha256",
@@ -1004,11 +1043,6 @@
       "prerelease": false,
       "assets": [
         {
-          "name": "appcat.json",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/codemap-v0.1.45/appcat.json",
-          "size": 382
-        },
-        {
           "name": "codemap-0.1.45.vsix",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/codemap-v0.1.45/codemap-0.1.45.vsix",
           "size": 1855513
@@ -1017,6 +1051,11 @@
           "name": "codemap-0.1.45.vsix.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/codemap-v0.1.45/codemap-0.1.45.vsix.sha256",
           "size": 86
+        },
+        {
+          "name": "appcat.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/codemap-v0.1.45/appcat.json",
+          "size": 382
         }
       ]
     },
@@ -1028,9 +1067,9 @@
       "prerelease": false,
       "assets": [
         {
-          "name": "appcat-0.4.22-windows-amd64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.22/appcat-0.4.22-windows-amd64.zip",
-          "size": 31283673
+          "name": "appcat-0.4.22-windows-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.22/appcat-0.4.22-windows-arm64.zip",
+          "size": 30394227
         },
         {
           "name": "appcat-0.4.22-windows-amd64.zip.sha256",
@@ -1038,9 +1077,9 @@
           "size": 99
         },
         {
-          "name": "appcat-0.4.22-windows-arm64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.22/appcat-0.4.22-windows-arm64.zip",
-          "size": 30394227
+          "name": "appcat-0.4.22-windows-amd64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.22/appcat-0.4.22-windows-amd64.zip",
+          "size": 31283673
         },
         {
           "name": "appcat-0.4.22-windows-arm64.zip.sha256",
@@ -1057,9 +1096,29 @@
       "prerelease": false,
       "assets": [
         {
+          "name": "appcat-0.4.21-windows-amd64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.21/appcat-0.4.21-windows-amd64.zip",
+          "size": 31279378
+        },
+        {
           "name": "appcat-0.4.21-darwin-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.21/appcat-0.4.21-darwin-amd64.zip",
           "size": 3867545
+        },
+        {
+          "name": "appcat-0.4.21-windows-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.21/appcat-0.4.21-windows-arm64.zip.sha256",
+          "size": 98
+        },
+        {
+          "name": "appcat-0.4.21-windows-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.21/appcat-0.4.21-windows-arm64.zip",
+          "size": 30389630
+        },
+        {
+          "name": "appcat-0.4.21-windows-amd64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.21/appcat-0.4.21-windows-amd64.zip.sha256",
+          "size": 98
         },
         {
           "name": "appcat-0.4.21-darwin-amd64.zip.sha256",
@@ -1077,16 +1136,6 @@
           "size": 97
         },
         {
-          "name": "AppCat-0.4.21-macos-amd64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.21/AppCat-0.4.21-macos-amd64.zip",
-          "size": 31681134
-        },
-        {
-          "name": "AppCat-0.4.21-macos-amd64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.21/AppCat-0.4.21-macos-amd64.zip.sha256",
-          "size": 96
-        },
-        {
           "name": "AppCat-0.4.21-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.21/AppCat-0.4.21-macos-arm64.zip",
           "size": 30657527
@@ -1097,24 +1146,14 @@
           "size": 96
         },
         {
-          "name": "appcat-0.4.21-windows-amd64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.21/appcat-0.4.21-windows-amd64.zip",
-          "size": 31279378
+          "name": "AppCat-0.4.21-macos-amd64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.21/AppCat-0.4.21-macos-amd64.zip",
+          "size": 31681134
         },
         {
-          "name": "appcat-0.4.21-windows-amd64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.21/appcat-0.4.21-windows-amd64.zip.sha256",
-          "size": 98
-        },
-        {
-          "name": "appcat-0.4.21-windows-arm64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.21/appcat-0.4.21-windows-arm64.zip",
-          "size": 30389630
-        },
-        {
-          "name": "appcat-0.4.21-windows-arm64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.21/appcat-0.4.21-windows-arm64.zip.sha256",
-          "size": 98
+          "name": "AppCat-0.4.21-macos-amd64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.21/AppCat-0.4.21-macos-amd64.zip.sha256",
+          "size": 96
         }
       ]
     },
@@ -1131,11 +1170,6 @@
           "size": 23633210
         },
         {
-          "name": "DeckStudio-0.11.1-win-arm64-portable.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.11.1/DeckStudio-0.11.1-win-arm64-portable.zip.sha256",
-          "size": 108
-        },
-        {
           "name": "DeckStudio-0.11.1-win-x64-portable.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.11.1/DeckStudio-0.11.1-win-x64-portable.zip",
           "size": 23602639
@@ -1144,6 +1178,11 @@
           "name": "DeckStudio-0.11.1-win-x64-portable.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.11.1/DeckStudio-0.11.1-win-x64-portable.zip.sha256",
           "size": 106
+        },
+        {
+          "name": "DeckStudio-0.11.1-win-arm64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.11.1/DeckStudio-0.11.1-win-arm64-portable.zip.sha256",
+          "size": 108
         }
       ]
     },
@@ -1155,14 +1194,14 @@
       "prerelease": true,
       "assets": [
         {
+          "name": "DeckStudio-0.11.0-win-x64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.11.0/DeckStudio-0.11.0-win-x64-portable.zip.sha256",
+          "size": 106
+        },
+        {
           "name": "DeckStudio-0.11.0-win-arm64-portable.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.11.0/DeckStudio-0.11.0-win-arm64-portable.zip",
           "size": 23419749
-        },
-        {
-          "name": "DeckStudio-0.11.0-win-arm64-portable.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.11.0/DeckStudio-0.11.0-win-arm64-portable.zip.sha256",
-          "size": 108
         },
         {
           "name": "DeckStudio-0.11.0-win-x64-portable.zip",
@@ -1170,9 +1209,9 @@
           "size": 23392640
         },
         {
-          "name": "DeckStudio-0.11.0-win-x64-portable.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.11.0/DeckStudio-0.11.0-win-x64-portable.zip.sha256",
-          "size": 106
+          "name": "DeckStudio-0.11.0-win-arm64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.11.0/DeckStudio-0.11.0-win-arm64-portable.zip.sha256",
+          "size": 108
         }
       ]
     },
@@ -1189,11 +1228,6 @@
           "size": 23414892
         },
         {
-          "name": "DeckStudio-0.10.0-win-arm64-portable.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.10.0/DeckStudio-0.10.0-win-arm64-portable.zip.sha256",
-          "size": 108
-        },
-        {
           "name": "DeckStudio-0.10.0-win-x64-portable.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.10.0/DeckStudio-0.10.0-win-x64-portable.zip",
           "size": 23389083
@@ -1202,6 +1236,11 @@
           "name": "DeckStudio-0.10.0-win-x64-portable.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.10.0/DeckStudio-0.10.0-win-x64-portable.zip.sha256",
           "size": 106
+        },
+        {
+          "name": "DeckStudio-0.10.0-win-arm64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.10.0/DeckStudio-0.10.0-win-arm64-portable.zip.sha256",
+          "size": 108
         }
       ]
     },
@@ -1218,9 +1257,9 @@
           "size": 29763503
         },
         {
-          "name": "AIWorkView-0.1.2-macos-arm64-app.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.2/AIWorkView-0.1.2-macos-arm64-app.zip.sha256",
-          "size": 103
+          "name": "AIWorkView-0.1.2-macos-arm64.dmg.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.2/AIWorkView-0.1.2-macos-arm64.dmg.sha256",
+          "size": 99
         },
         {
           "name": "AIWorkView-0.1.2-macos-arm64.dmg",
@@ -1228,9 +1267,9 @@
           "size": 33870826
         },
         {
-          "name": "AIWorkView-0.1.2-macos-arm64.dmg.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.2/AIWorkView-0.1.2-macos-arm64.dmg.sha256",
-          "size": 99
+          "name": "AIWorkView-0.1.2-macos-arm64-app.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.2/AIWorkView-0.1.2-macos-arm64-app.zip.sha256",
+          "size": 103
         }
       ]
     },
@@ -1242,9 +1281,9 @@
       "prerelease": false,
       "assets": [
         {
-          "name": "appcat.json",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vscode-v0.0.47/appcat.json",
-          "size": 634
+          "name": "sgrep-vscode-0.0.47-win32-arm64.vsix.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vscode-v0.0.47/sgrep-vscode-0.0.47-win32-arm64.vsix.sha256",
+          "size": 104
         },
         {
           "name": "sgrep-vscode-0.0.47-win32-arm64.vsix",
@@ -1252,19 +1291,14 @@
           "size": 13825272
         },
         {
-          "name": "sgrep-vscode-0.0.47-win32-arm64.vsix.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vscode-v0.0.47/sgrep-vscode-0.0.47-win32-arm64.vsix.sha256",
-          "size": 104
+          "name": "sgrep-vscode-0.0.47-win32-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vscode-v0.0.47/sgrep-vscode-0.0.47-win32-arm64.zip.sha256",
+          "size": 103
         },
         {
           "name": "sgrep-vscode-0.0.47-win32-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vscode-v0.0.47/sgrep-vscode-0.0.47-win32-arm64.zip",
           "size": 13809357
-        },
-        {
-          "name": "sgrep-vscode-0.0.47-win32-arm64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vscode-v0.0.47/sgrep-vscode-0.0.47-win32-arm64.zip.sha256",
-          "size": 103
         },
         {
           "name": "sgrep-vscode-0.0.47-win32-x64.vsix",
@@ -1285,6 +1319,11 @@
           "name": "sgrep-vscode-0.0.47-win32-x64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vscode-v0.0.47/sgrep-vscode-0.0.47-win32-x64.zip.sha256",
           "size": 101
+        },
+        {
+          "name": "appcat.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vscode-v0.0.47/appcat.json",
+          "size": 634
         }
       ]
     },
@@ -1296,14 +1335,14 @@
       "prerelease": false,
       "assets": [
         {
-          "name": "QuickNav-Release-arm64-v1.0.20261208.1246.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/quicknav-vs-v1.0.20261208.1246/QuickNav-Release-arm64-v1.0.20261208.1246.zip",
-          "size": 2630515
-        },
-        {
           "name": "QuickNav-Release-x64-v1.0.20261208.1246.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/quicknav-vs-v1.0.20261208.1246/QuickNav-Release-x64-v1.0.20261208.1246.zip",
           "size": 2629767
+        },
+        {
+          "name": "QuickNav-Release-arm64-v1.0.20261208.1246.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/quicknav-vs-v1.0.20261208.1246/QuickNav-Release-arm64-v1.0.20261208.1246.zip",
+          "size": 2630515
         }
       ]
     },
@@ -1315,6 +1354,11 @@
       "prerelease": false,
       "assets": [
         {
+          "name": "icon.png",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/coffeelog-v1.0.2/icon.png",
+          "size": 5276
+        },
+        {
           "name": "CoffeeLog-1.0.2-android-universal.apk",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/coffeelog-v1.0.2/CoffeeLog-1.0.2-android-universal.apk",
           "size": 68578190
@@ -1323,11 +1367,6 @@
           "name": "CoffeeLog-1.0.2-android-universal.apk.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/coffeelog-v1.0.2/CoffeeLog-1.0.2-android-universal.apk.sha256",
           "size": 104
-        },
-        {
-          "name": "icon.png",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/coffeelog-v1.0.2/icon.png",
-          "size": 5276
         }
       ]
     },
@@ -1358,11 +1397,6 @@
       "prerelease": false,
       "assets": [
         {
-          "name": "appcat.json",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/codemap-v0.1.44/appcat.json",
-          "size": 382
-        },
-        {
           "name": "codemap-0.1.44.vsix",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/codemap-v0.1.44/codemap-0.1.44.vsix",
           "size": 1862395
@@ -1371,6 +1405,11 @@
           "name": "codemap-0.1.44.vsix.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/codemap-v0.1.44/codemap-0.1.44.vsix.sha256",
           "size": 86
+        },
+        {
+          "name": "appcat.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/codemap-v0.1.44/appcat.json",
+          "size": 382
         }
       ]
     },
@@ -1382,13 +1421,8 @@
       "prerelease": false,
       "assets": [
         {
-          "name": "appcat-0.4.19-windows-amd64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.19/appcat-0.4.19-windows-amd64.zip",
-          "size": 31232131
-        },
-        {
-          "name": "appcat-0.4.19-windows-amd64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.19/appcat-0.4.19-windows-amd64.zip.sha256",
+          "name": "appcat-0.4.19-windows-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.19/appcat-0.4.19-windows-arm64.zip.sha256",
           "size": 99
         },
         {
@@ -1397,8 +1431,13 @@
           "size": 30353956
         },
         {
-          "name": "appcat-0.4.19-windows-arm64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.19/appcat-0.4.19-windows-arm64.zip.sha256",
+          "name": "appcat-0.4.19-windows-amd64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.19/appcat-0.4.19-windows-amd64.zip",
+          "size": 31232131
+        },
+        {
+          "name": "appcat-0.4.19-windows-amd64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.19/appcat-0.4.19-windows-amd64.zip.sha256",
           "size": 99
         }
       ]
@@ -1410,6 +1449,11 @@
       "draft": false,
       "prerelease": false,
       "assets": [
+        {
+          "name": "appcat-0.4.18-windows-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.18/appcat-0.4.18-windows-arm64.zip.sha256",
+          "size": 99
+        },
         {
           "name": "appcat-0.4.18-windows-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.18/appcat-0.4.18-windows-amd64.zip",
@@ -1424,11 +1468,6 @@
           "name": "appcat-0.4.18-windows-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.18/appcat-0.4.18-windows-arm64.zip",
           "size": 30353849
-        },
-        {
-          "name": "appcat-0.4.18-windows-arm64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.18/appcat-0.4.18-windows-arm64.zip.sha256",
-          "size": 99
         }
       ]
     },
@@ -1440,6 +1479,11 @@
       "prerelease": false,
       "assets": [
         {
+          "name": "appcat-0.4.17-windows-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.17/appcat-0.4.17-windows-arm64.zip",
+          "size": 30353898
+        },
+        {
           "name": "appcat-0.4.17-windows-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.17/appcat-0.4.17-windows-amd64.zip",
           "size": 31231779
@@ -1448,11 +1492,6 @@
           "name": "appcat-0.4.17-windows-amd64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.17/appcat-0.4.17-windows-amd64.zip.sha256",
           "size": 99
-        },
-        {
-          "name": "appcat-0.4.17-windows-arm64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.17/appcat-0.4.17-windows-arm64.zip",
-          "size": 30353898
         },
         {
           "name": "appcat-0.4.17-windows-arm64.zip.sha256",
@@ -1474,6 +1513,11 @@
           "size": 51041681
         },
         {
+          "name": "RepoSyncTool-0.29.35-win-x64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.35/RepoSyncTool-0.29.35-win-x64-portable.zip.sha256",
+          "size": 108
+        },
+        {
           "name": "RepoSyncTool-0.29.35-win-arm64-portable.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.35/RepoSyncTool-0.29.35-win-arm64-portable.zip.sha256",
           "size": 110
@@ -1482,11 +1526,6 @@
           "name": "RepoSyncTool-0.29.35-win-x64-portable.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.35/RepoSyncTool-0.29.35-win-x64-portable.zip",
           "size": 53437482
-        },
-        {
-          "name": "RepoSyncTool-0.29.35-win-x64-portable.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.35/RepoSyncTool-0.29.35-win-x64-portable.zip.sha256",
-          "size": 108
         }
       ]
     },
@@ -1498,24 +1537,14 @@
       "prerelease": true,
       "assets": [
         {
-          "name": "manifest-arm64.json",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.77/manifest-arm64.json",
-          "size": 1476
+          "name": "oredit-0.1.77-windows-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.77/oredit-0.1.77-windows-arm64.zip.sha256",
+          "size": 99
         },
         {
           "name": "manifest-x64.json",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.77/manifest-x64.json",
           "size": 1432
-        },
-        {
-          "name": "oredit-0.1.77-windows-arm64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.77/oredit-0.1.77-windows-arm64.zip",
-          "size": 4971699
-        },
-        {
-          "name": "oredit-0.1.77-windows-arm64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.77/oredit-0.1.77-windows-arm64.zip.sha256",
-          "size": 99
         },
         {
           "name": "oredit-0.1.77-windows-x64.zip",
@@ -1526,6 +1555,16 @@
           "name": "oredit-0.1.77-windows-x64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.77/oredit-0.1.77-windows-x64.zip.sha256",
           "size": 97
+        },
+        {
+          "name": "oredit-0.1.77-windows-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.77/oredit-0.1.77-windows-arm64.zip",
+          "size": 4971699
+        },
+        {
+          "name": "manifest-arm64.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.77/manifest-arm64.json",
+          "size": 1476
         }
       ]
     },
@@ -1537,14 +1576,14 @@
       "prerelease": true,
       "assets": [
         {
-          "name": "LogMonitor-0.23.0-x64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/logmonitor-v0.23.0/LogMonitor-0.23.0-x64.zip",
-          "size": 1271465
-        },
-        {
           "name": "LogMonitor-0.23.0-x64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/logmonitor-v0.23.0/LogMonitor-0.23.0-x64.zip.sha256",
           "size": 93
+        },
+        {
+          "name": "LogMonitor-0.23.0-x64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/logmonitor-v0.23.0/LogMonitor-0.23.0-x64.zip",
+          "size": 1271465
         }
       ]
     },
@@ -1556,14 +1595,14 @@
       "prerelease": true,
       "assets": [
         {
+          "name": "InsightFlow-0.10.60-win-x64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.60/InsightFlow-0.10.60-win-x64-portable.zip.sha256",
+          "size": 108
+        },
+        {
           "name": "InsightFlow-0.10.60-win-arm64-portable.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.60/InsightFlow-0.10.60-win-arm64-portable.zip",
           "size": 107519398
-        },
-        {
-          "name": "InsightFlow-0.10.60-win-arm64-portable.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.60/InsightFlow-0.10.60-win-arm64-portable.zip.sha256",
-          "size": 110
         },
         {
           "name": "InsightFlow-0.10.60-win-x64-portable.zip",
@@ -1571,9 +1610,9 @@
           "size": 111172087
         },
         {
-          "name": "InsightFlow-0.10.60-win-x64-portable.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.60/InsightFlow-0.10.60-win-x64-portable.zip.sha256",
-          "size": 108
+          "name": "InsightFlow-0.10.60-win-arm64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.60/InsightFlow-0.10.60-win-arm64-portable.zip.sha256",
+          "size": 110
         }
       ]
     },
@@ -1585,16 +1624,6 @@
       "prerelease": true,
       "assets": [
         {
-          "name": "DeckStudio-0.9.0-win-arm64-portable.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.9.0/DeckStudio-0.9.0-win-arm64-portable.zip",
-          "size": 23174457
-        },
-        {
-          "name": "DeckStudio-0.9.0-win-arm64-portable.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.9.0/DeckStudio-0.9.0-win-arm64-portable.zip.sha256",
-          "size": 107
-        },
-        {
           "name": "DeckStudio-0.9.0-win-x64-portable.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.9.0/DeckStudio-0.9.0-win-x64-portable.zip",
           "size": 23146827
@@ -1603,6 +1632,16 @@
           "name": "DeckStudio-0.9.0-win-x64-portable.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.9.0/DeckStudio-0.9.0-win-x64-portable.zip.sha256",
           "size": 105
+        },
+        {
+          "name": "DeckStudio-0.9.0-win-arm64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.9.0/DeckStudio-0.9.0-win-arm64-portable.zip.sha256",
+          "size": 107
+        },
+        {
+          "name": "DeckStudio-0.9.0-win-arm64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.9.0/DeckStudio-0.9.0-win-arm64-portable.zip",
+          "size": 23174457
         }
       ]
     },
@@ -1614,14 +1653,14 @@
       "prerelease": true,
       "assets": [
         {
-          "name": "DeckStudio-0.8.1-win-arm64-portable.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.8.1/DeckStudio-0.8.1-win-arm64-portable.zip",
-          "size": 23062156
-        },
-        {
           "name": "DeckStudio-0.8.1-win-arm64-portable.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.8.1/DeckStudio-0.8.1-win-arm64-portable.zip.sha256",
           "size": 107
+        },
+        {
+          "name": "DeckStudio-0.8.1-win-arm64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.8.1/DeckStudio-0.8.1-win-arm64-portable.zip",
+          "size": 23062156
         },
         {
           "name": "DeckStudio-0.8.1-win-x64-portable.zip",
@@ -1648,14 +1687,14 @@
           "size": 23057194
         },
         {
-          "name": "DeckStudio-0.8.0-win-arm64-portable.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.8.0/DeckStudio-0.8.0-win-arm64-portable.zip.sha256",
-          "size": 107
-        },
-        {
           "name": "DeckStudio-0.8.0-win-x64-portable.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.8.0/DeckStudio-0.8.0-win-x64-portable.zip",
           "size": 23023339
+        },
+        {
+          "name": "DeckStudio-0.8.0-win-arm64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.8.0/DeckStudio-0.8.0-win-arm64-portable.zip.sha256",
+          "size": 107
         },
         {
           "name": "DeckStudio-0.8.0-win-x64-portable.zip.sha256",
@@ -1714,6 +1753,26 @@
       "prerelease": false,
       "assets": [
         {
+          "name": "appcat-0.4.16-windows-amd64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.16/appcat-0.4.16-windows-amd64.zip.sha256",
+          "size": 98
+        },
+        {
+          "name": "appcat-0.4.16-windows-amd64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.16/appcat-0.4.16-windows-amd64.zip",
+          "size": 31223675
+        },
+        {
+          "name": "appcat-0.4.16-windows-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.16/appcat-0.4.16-windows-arm64.zip.sha256",
+          "size": 98
+        },
+        {
+          "name": "appcat-0.4.16-windows-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.16/appcat-0.4.16-windows-arm64.zip",
+          "size": 30347777
+        },
+        {
           "name": "appcat-0.4.16-darwin-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.16/appcat-0.4.16-darwin-amd64.zip",
           "size": 3842898
@@ -1734,16 +1793,6 @@
           "size": 97
         },
         {
-          "name": "AppCat-0.4.16-macos-amd64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.16/AppCat-0.4.16-macos-amd64.zip",
-          "size": 31648186
-        },
-        {
-          "name": "AppCat-0.4.16-macos-amd64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.16/AppCat-0.4.16-macos-amd64.zip.sha256",
-          "size": 96
-        },
-        {
           "name": "AppCat-0.4.16-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.16/AppCat-0.4.16-macos-arm64.zip",
           "size": 30630447
@@ -1754,24 +1803,14 @@
           "size": 96
         },
         {
-          "name": "appcat-0.4.16-windows-amd64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.16/appcat-0.4.16-windows-amd64.zip",
-          "size": 31223675
+          "name": "AppCat-0.4.16-macos-amd64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.16/AppCat-0.4.16-macos-amd64.zip",
+          "size": 31648186
         },
         {
-          "name": "appcat-0.4.16-windows-amd64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.16/appcat-0.4.16-windows-amd64.zip.sha256",
-          "size": 98
-        },
-        {
-          "name": "appcat-0.4.16-windows-arm64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.16/appcat-0.4.16-windows-arm64.zip",
-          "size": 30347777
-        },
-        {
-          "name": "appcat-0.4.16-windows-arm64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.16/appcat-0.4.16-windows-arm64.zip.sha256",
-          "size": 98
+          "name": "AppCat-0.4.16-macos-amd64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.16/AppCat-0.4.16-macos-amd64.zip.sha256",
+          "size": 96
         }
       ]
     },
@@ -1783,24 +1822,24 @@
       "prerelease": true,
       "assets": [
         {
-          "name": "RepoSyncTool-0.29.34-win-arm64-portable.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.34/RepoSyncTool-0.29.34-win-arm64-portable.zip",
-          "size": 51040735
-        },
-        {
-          "name": "RepoSyncTool-0.29.34-win-arm64-portable.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.34/RepoSyncTool-0.29.34-win-arm64-portable.zip.sha256",
-          "size": 110
-        },
-        {
           "name": "RepoSyncTool-0.29.34-win-x64-portable.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.34/RepoSyncTool-0.29.34-win-x64-portable.zip",
           "size": 53436570
         },
         {
+          "name": "RepoSyncTool-0.29.34-win-arm64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.34/RepoSyncTool-0.29.34-win-arm64-portable.zip",
+          "size": 51040735
+        },
+        {
           "name": "RepoSyncTool-0.29.34-win-x64-portable.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.34/RepoSyncTool-0.29.34-win-x64-portable.zip.sha256",
           "size": 108
+        },
+        {
+          "name": "RepoSyncTool-0.29.34-win-arm64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.34/RepoSyncTool-0.29.34-win-arm64-portable.zip.sha256",
+          "size": 110
         }
       ]
     },
@@ -1812,14 +1851,14 @@
       "prerelease": true,
       "assets": [
         {
+          "name": "RepoSyncTool-0.29.33-win-x64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.33/RepoSyncTool-0.29.33-win-x64-portable.zip.sha256",
+          "size": 108
+        },
+        {
           "name": "RepoSyncTool-0.29.33-win-arm64-portable.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.33/RepoSyncTool-0.29.33-win-arm64-portable.zip",
           "size": 51040949
-        },
-        {
-          "name": "RepoSyncTool-0.29.33-win-arm64-portable.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.33/RepoSyncTool-0.29.33-win-arm64-portable.zip.sha256",
-          "size": 110
         },
         {
           "name": "RepoSyncTool-0.29.33-win-x64-portable.zip",
@@ -1827,9 +1866,9 @@
           "size": 53436785
         },
         {
-          "name": "RepoSyncTool-0.29.33-win-x64-portable.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.33/RepoSyncTool-0.29.33-win-x64-portable.zip.sha256",
-          "size": 108
+          "name": "RepoSyncTool-0.29.33-win-arm64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.33/RepoSyncTool-0.29.33-win-arm64-portable.zip.sha256",
+          "size": 110
         }
       ]
     },
@@ -1841,16 +1880,6 @@
       "prerelease": true,
       "assets": [
         {
-          "name": "DeckStudio-0.7.3-win-arm64-portable.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.7.3/DeckStudio-0.7.3-win-arm64-portable.zip",
-          "size": 22881126
-        },
-        {
-          "name": "DeckStudio-0.7.3-win-arm64-portable.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.7.3/DeckStudio-0.7.3-win-arm64-portable.zip.sha256",
-          "size": 107
-        },
-        {
           "name": "DeckStudio-0.7.3-win-x64-portable.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.7.3/DeckStudio-0.7.3-win-x64-portable.zip",
           "size": 22841557
@@ -1859,6 +1888,16 @@
           "name": "DeckStudio-0.7.3-win-x64-portable.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.7.3/DeckStudio-0.7.3-win-x64-portable.zip.sha256",
           "size": 105
+        },
+        {
+          "name": "DeckStudio-0.7.3-win-arm64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.7.3/DeckStudio-0.7.3-win-arm64-portable.zip",
+          "size": 22881126
+        },
+        {
+          "name": "DeckStudio-0.7.3-win-arm64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.7.3/DeckStudio-0.7.3-win-arm64-portable.zip.sha256",
+          "size": 107
         }
       ]
     },
@@ -1982,14 +2021,29 @@
       "prerelease": false,
       "assets": [
         {
+          "name": "appcat-0.4.15-windows-amd64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.15/appcat-0.4.15-windows-amd64.zip.sha256",
+          "size": 98
+        },
+        {
+          "name": "appcat-0.4.15-windows-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.15/appcat-0.4.15-windows-arm64.zip.sha256",
+          "size": 98
+        },
+        {
           "name": "appcat-0.4.15-darwin-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.15/appcat-0.4.15-darwin-amd64.zip",
           "size": 3842234
         },
         {
-          "name": "appcat-0.4.15-darwin-amd64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.15/appcat-0.4.15-darwin-amd64.zip.sha256",
-          "size": 97
+          "name": "appcat-0.4.15-windows-amd64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.15/appcat-0.4.15-windows-amd64.zip",
+          "size": 31222292
+        },
+        {
+          "name": "appcat-0.4.15-windows-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.15/appcat-0.4.15-windows-arm64.zip",
+          "size": 30347177
         },
         {
           "name": "appcat-0.4.15-darwin-arm64.zip",
@@ -1997,19 +2051,14 @@
           "size": 3414150
         },
         {
-          "name": "appcat-0.4.15-darwin-arm64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.15/appcat-0.4.15-darwin-arm64.zip.sha256",
+          "name": "appcat-0.4.15-darwin-amd64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.15/appcat-0.4.15-darwin-amd64.zip.sha256",
           "size": 97
         },
         {
-          "name": "AppCat-0.4.15-macos-amd64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.15/AppCat-0.4.15-macos-amd64.zip",
-          "size": 31647558
-        },
-        {
-          "name": "AppCat-0.4.15-macos-amd64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.15/AppCat-0.4.15-macos-amd64.zip.sha256",
-          "size": 96
+          "name": "appcat-0.4.15-darwin-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.15/appcat-0.4.15-darwin-arm64.zip.sha256",
+          "size": 97
         },
         {
           "name": "AppCat-0.4.15-macos-arm64.zip",
@@ -2022,24 +2071,14 @@
           "size": 96
         },
         {
-          "name": "appcat-0.4.15-windows-amd64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.15/appcat-0.4.15-windows-amd64.zip",
-          "size": 31222292
+          "name": "AppCat-0.4.15-macos-amd64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.15/AppCat-0.4.15-macos-amd64.zip",
+          "size": 31647558
         },
         {
-          "name": "appcat-0.4.15-windows-amd64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.15/appcat-0.4.15-windows-amd64.zip.sha256",
-          "size": 98
-        },
-        {
-          "name": "appcat-0.4.15-windows-arm64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.15/appcat-0.4.15-windows-arm64.zip",
-          "size": 30347177
-        },
-        {
-          "name": "appcat-0.4.15-windows-arm64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.15/appcat-0.4.15-windows-arm64.zip.sha256",
-          "size": 98
+          "name": "AppCat-0.4.15-macos-amd64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.15/AppCat-0.4.15-macos-amd64.zip.sha256",
+          "size": 96
         }
       ]
     },
@@ -2054,6 +2093,26 @@
           "name": "appcat-0.4.14-darwin-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.14/appcat-0.4.14-darwin-amd64.zip",
           "size": 3842322
+        },
+        {
+          "name": "appcat-0.4.14-windows-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.14/appcat-0.4.14-windows-arm64.zip",
+          "size": 30324008
+        },
+        {
+          "name": "appcat-0.4.14-windows-amd64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.14/appcat-0.4.14-windows-amd64.zip.sha256",
+          "size": 98
+        },
+        {
+          "name": "appcat-0.4.14-windows-amd64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.14/appcat-0.4.14-windows-amd64.zip",
+          "size": 31199449
+        },
+        {
+          "name": "appcat-0.4.14-windows-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.14/appcat-0.4.14-windows-arm64.zip.sha256",
+          "size": 98
         },
         {
           "name": "appcat-0.4.14-darwin-amd64.zip.sha256",
@@ -2071,13 +2130,8 @@
           "size": 97
         },
         {
-          "name": "AppCat-0.4.14-macos-amd64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.14/AppCat-0.4.14-macos-amd64.zip",
-          "size": 31619817
-        },
-        {
-          "name": "AppCat-0.4.14-macos-amd64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.14/AppCat-0.4.14-macos-amd64.zip.sha256",
+          "name": "AppCat-0.4.14-macos-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.14/AppCat-0.4.14-macos-arm64.zip.sha256",
           "size": 96
         },
         {
@@ -2086,29 +2140,14 @@
           "size": 30603014
         },
         {
-          "name": "AppCat-0.4.14-macos-arm64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.14/AppCat-0.4.14-macos-arm64.zip.sha256",
+          "name": "AppCat-0.4.14-macos-amd64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.14/AppCat-0.4.14-macos-amd64.zip",
+          "size": 31619817
+        },
+        {
+          "name": "AppCat-0.4.14-macos-amd64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.14/AppCat-0.4.14-macos-amd64.zip.sha256",
           "size": 96
-        },
-        {
-          "name": "appcat-0.4.14-windows-amd64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.14/appcat-0.4.14-windows-amd64.zip",
-          "size": 31199449
-        },
-        {
-          "name": "appcat-0.4.14-windows-amd64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.14/appcat-0.4.14-windows-amd64.zip.sha256",
-          "size": 98
-        },
-        {
-          "name": "appcat-0.4.14-windows-arm64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.14/appcat-0.4.14-windows-arm64.zip",
-          "size": 30324008
-        },
-        {
-          "name": "appcat-0.4.14-windows-arm64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.14/appcat-0.4.14-windows-arm64.zip.sha256",
-          "size": 98
         }
       ]
     },
@@ -2177,16 +2216,6 @@
       "prerelease": false,
       "assets": [
         {
-          "name": "appcat-0.4.13-darwin-amd64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.13/appcat-0.4.13-darwin-amd64.zip",
-          "size": 3838532
-        },
-        {
-          "name": "appcat-0.4.13-darwin-amd64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.13/appcat-0.4.13-darwin-amd64.zip.sha256",
-          "size": 97
-        },
-        {
           "name": "appcat-0.4.13-darwin-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.13/appcat-0.4.13-darwin-arm64.zip",
           "size": 3411946
@@ -2197,6 +2226,26 @@
           "size": 97
         },
         {
+          "name": "AppCat-0.4.13-macos-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.13/AppCat-0.4.13-macos-arm64.zip",
+          "size": 30597810
+        },
+        {
+          "name": "appcat-0.4.13-darwin-amd64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.13/appcat-0.4.13-darwin-amd64.zip.sha256",
+          "size": 97
+        },
+        {
+          "name": "appcat-0.4.13-darwin-amd64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.13/appcat-0.4.13-darwin-amd64.zip",
+          "size": 3838532
+        },
+        {
+          "name": "AppCat-0.4.13-macos-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.13/AppCat-0.4.13-macos-arm64.zip.sha256",
+          "size": 96
+        },
+        {
           "name": "AppCat-0.4.13-macos-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.13/AppCat-0.4.13-macos-amd64.zip",
           "size": 31613175
@@ -2204,16 +2253,6 @@
         {
           "name": "AppCat-0.4.13-macos-amd64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.13/AppCat-0.4.13-macos-amd64.zip.sha256",
-          "size": 96
-        },
-        {
-          "name": "AppCat-0.4.13-macos-arm64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.13/AppCat-0.4.13-macos-arm64.zip",
-          "size": 30597810
-        },
-        {
-          "name": "AppCat-0.4.13-macos-arm64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.13/AppCat-0.4.13-macos-arm64.zip.sha256",
           "size": 96
         }
       ]
@@ -2250,11 +2289,6 @@
           "size": 49658182
         },
         {
-          "name": "RepoSyncTool-0.29.32-osx-arm64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.32/RepoSyncTool-0.29.32-osx-arm64.zip.sha256",
-          "size": 101
-        },
-        {
           "name": "RepoSyncTool-0.29.32-osx-x64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.32/RepoSyncTool-0.29.32-osx-x64.zip",
           "size": 55375552
@@ -2265,9 +2299,9 @@
           "size": 99
         },
         {
-          "name": "RepoSyncTool-0.29.32-win-arm64-portable.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.32/RepoSyncTool-0.29.32-win-arm64-portable.zip",
-          "size": 51040104
+          "name": "RepoSyncTool-0.29.32-osx-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.32/RepoSyncTool-0.29.32-osx-arm64.zip.sha256",
+          "size": 101
         },
         {
           "name": "RepoSyncTool-0.29.32-win-arm64-portable.zip.sha256",
@@ -2275,14 +2309,19 @@
           "size": 110
         },
         {
-          "name": "RepoSyncTool-0.29.32-win-x64-portable.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.32/RepoSyncTool-0.29.32-win-x64-portable.zip",
-          "size": 53435930
+          "name": "RepoSyncTool-0.29.32-win-arm64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.32/RepoSyncTool-0.29.32-win-arm64-portable.zip",
+          "size": 51040104
         },
         {
           "name": "RepoSyncTool-0.29.32-win-x64-portable.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.32/RepoSyncTool-0.29.32-win-x64-portable.zip.sha256",
           "size": 108
+        },
+        {
+          "name": "RepoSyncTool-0.29.32-win-x64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.32/RepoSyncTool-0.29.32-win-x64-portable.zip",
+          "size": 53435930
         }
       ]
     },
@@ -2294,14 +2333,14 @@
       "prerelease": true,
       "assets": [
         {
-          "name": "oredit-0.1.76-macos-arm64.dmg",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.76/oredit-0.1.76-macos-arm64.dmg",
-          "size": 5005025
-        },
-        {
           "name": "oredit-0.1.76-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.76/oredit-0.1.76-macos-arm64.zip",
           "size": 4696456
+        },
+        {
+          "name": "oredit-0.1.76-macos-arm64.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.76/oredit-0.1.76-macos-arm64.dmg",
+          "size": 5005025
         }
       ]
     },
@@ -2313,14 +2352,14 @@
       "prerelease": true,
       "assets": [
         {
-          "name": "oredit-0.1.75-macos-arm64.dmg",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.75/oredit-0.1.75-macos-arm64.dmg",
-          "size": 5005010
-        },
-        {
           "name": "oredit-0.1.75-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.75/oredit-0.1.75-macos-arm64.zip",
           "size": 4695825
+        },
+        {
+          "name": "oredit-0.1.75-macos-arm64.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.75/oredit-0.1.75-macos-arm64.dmg",
+          "size": 5005010
         }
       ]
     },
@@ -2332,14 +2371,14 @@
       "prerelease": true,
       "assets": [
         {
-          "name": "oredit-0.1.74-macos-arm64.dmg",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.74/oredit-0.1.74-macos-arm64.dmg",
-          "size": 4968508
-        },
-        {
           "name": "oredit-0.1.74-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.74/oredit-0.1.74-macos-arm64.zip",
           "size": 4657268
+        },
+        {
+          "name": "oredit-0.1.74-macos-arm64.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.74/oredit-0.1.74-macos-arm64.dmg",
+          "size": 4968508
         }
       ]
     },
@@ -2351,9 +2390,9 @@
       "prerelease": true,
       "assets": [
         {
-          "name": "DeckStudio-0.7.2-macos-arm64-app.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.7.2/DeckStudio-0.7.2-macos-arm64-app.zip",
-          "size": 27530121
+          "name": "DeckStudio-0.7.2-macos-arm64.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.7.2/DeckStudio-0.7.2-macos-arm64.dmg",
+          "size": 30639279
         },
         {
           "name": "DeckStudio-0.7.2-macos-arm64-app.zip.sha256",
@@ -2361,14 +2400,14 @@
           "size": 103
         },
         {
-          "name": "DeckStudio-0.7.2-macos-arm64.dmg",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.7.2/DeckStudio-0.7.2-macos-arm64.dmg",
-          "size": 30639279
-        },
-        {
           "name": "DeckStudio-0.7.2-macos-arm64.dmg.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.7.2/DeckStudio-0.7.2-macos-arm64.dmg.sha256",
           "size": 99
+        },
+        {
+          "name": "DeckStudio-0.7.2-macos-arm64-app.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.7.2/DeckStudio-0.7.2-macos-arm64-app.zip",
+          "size": 27530121
         }
       ]
     },
@@ -2380,9 +2419,9 @@
       "prerelease": true,
       "assets": [
         {
-          "name": "DeckStudio-0.7.1-macos-arm64-app.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.7.1/DeckStudio-0.7.1-macos-arm64-app.zip",
-          "size": 27522710
+          "name": "DeckStudio-0.7.1-macos-arm64.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.7.1/DeckStudio-0.7.1-macos-arm64.dmg",
+          "size": 30621816
         },
         {
           "name": "DeckStudio-0.7.1-macos-arm64-app.zip.sha256",
@@ -2390,9 +2429,9 @@
           "size": 103
         },
         {
-          "name": "DeckStudio-0.7.1-macos-arm64.dmg",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.7.1/DeckStudio-0.7.1-macos-arm64.dmg",
-          "size": 30621816
+          "name": "DeckStudio-0.7.1-macos-arm64-app.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.7.1/DeckStudio-0.7.1-macos-arm64-app.zip",
+          "size": 27522710
         },
         {
           "name": "DeckStudio-0.7.1-macos-arm64.dmg.sha256",
@@ -2414,6 +2453,16 @@
           "size": 3837502
         },
         {
+          "name": "AppCat-0.4.9-macos-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.9/AppCat-0.4.9-macos-arm64.zip",
+          "size": 30595968
+        },
+        {
+          "name": "appcat-0.4.9-darwin-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.9/appcat-0.4.9-darwin-arm64.zip.sha256",
+          "size": 96
+        },
+        {
           "name": "appcat-0.4.9-darwin-amd64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.9/appcat-0.4.9-darwin-amd64.zip.sha256",
           "size": 96
@@ -2424,9 +2473,9 @@
           "size": 3411551
         },
         {
-          "name": "appcat-0.4.9-darwin-arm64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.9/appcat-0.4.9-darwin-arm64.zip.sha256",
-          "size": 96
+          "name": "AppCat-0.4.9-macos-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.9/AppCat-0.4.9-macos-arm64.zip.sha256",
+          "size": 95
         },
         {
           "name": "AppCat-0.4.9-macos-amd64.zip",
@@ -2436,16 +2485,6 @@
         {
           "name": "AppCat-0.4.9-macos-amd64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.9/AppCat-0.4.9-macos-amd64.zip.sha256",
-          "size": 95
-        },
-        {
-          "name": "AppCat-0.4.9-macos-arm64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.9/AppCat-0.4.9-macos-arm64.zip",
-          "size": 30595968
-        },
-        {
-          "name": "AppCat-0.4.9-macos-arm64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.9/AppCat-0.4.9-macos-arm64.zip.sha256",
           "size": 95
         }
       ]
@@ -2458,16 +2497,6 @@
       "prerelease": false,
       "assets": [
         {
-          "name": "appcat-0.4.8-darwin-amd64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.8/appcat-0.4.8-darwin-amd64.zip",
-          "size": 3837506
-        },
-        {
-          "name": "appcat-0.4.8-darwin-amd64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.8/appcat-0.4.8-darwin-amd64.zip.sha256",
-          "size": 96
-        },
-        {
           "name": "appcat-0.4.8-darwin-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.8/appcat-0.4.8-darwin-arm64.zip",
           "size": 3411554
@@ -2478,23 +2507,33 @@
           "size": 96
         },
         {
-          "name": "AppCat-0.4.8-macos-amd64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.8/AppCat-0.4.8-macos-amd64.zip",
-          "size": 31595048
-        },
-        {
-          "name": "AppCat-0.4.8-macos-amd64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.8/AppCat-0.4.8-macos-amd64.zip.sha256",
-          "size": 95
-        },
-        {
           "name": "AppCat-0.4.8-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.8/AppCat-0.4.8-macos-arm64.zip",
           "size": 30581641
         },
         {
+          "name": "appcat-0.4.8-darwin-amd64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.8/appcat-0.4.8-darwin-amd64.zip",
+          "size": 3837506
+        },
+        {
+          "name": "appcat-0.4.8-darwin-amd64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.8/appcat-0.4.8-darwin-amd64.zip.sha256",
+          "size": 96
+        },
+        {
+          "name": "AppCat-0.4.8-macos-amd64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.8/AppCat-0.4.8-macos-amd64.zip",
+          "size": 31595048
+        },
+        {
           "name": "AppCat-0.4.8-macos-arm64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.8/AppCat-0.4.8-macos-arm64.zip.sha256",
+          "size": 95
+        },
+        {
+          "name": "AppCat-0.4.8-macos-amd64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.8/AppCat-0.4.8-macos-amd64.zip.sha256",
           "size": 95
         }
       ]
@@ -2507,46 +2546,6 @@
       "prerelease": false,
       "assets": [
         {
-          "name": "appcat-0.4.7-darwin-amd64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.7/appcat-0.4.7-darwin-amd64.zip",
-          "size": 3845457
-        },
-        {
-          "name": "appcat-0.4.7-darwin-amd64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.7/appcat-0.4.7-darwin-amd64.zip.sha256",
-          "size": 96
-        },
-        {
-          "name": "appcat-0.4.7-darwin-arm64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.7/appcat-0.4.7-darwin-arm64.zip",
-          "size": 3418193
-        },
-        {
-          "name": "appcat-0.4.7-darwin-arm64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.7/appcat-0.4.7-darwin-arm64.zip.sha256",
-          "size": 96
-        },
-        {
-          "name": "AppCat-0.4.7-macos-amd64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.7/AppCat-0.4.7-macos-amd64.zip",
-          "size": 31595056
-        },
-        {
-          "name": "AppCat-0.4.7-macos-amd64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.7/AppCat-0.4.7-macos-amd64.zip.sha256",
-          "size": 95
-        },
-        {
-          "name": "AppCat-0.4.7-macos-arm64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.7/AppCat-0.4.7-macos-arm64.zip",
-          "size": 30581642
-        },
-        {
-          "name": "AppCat-0.4.7-macos-arm64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.7/AppCat-0.4.7-macos-arm64.zip.sha256",
-          "size": 95
-        },
-        {
           "name": "appcat-0.4.7-windows-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.7/appcat-0.4.7-windows-amd64.zip",
           "size": 31179995
@@ -2557,14 +2556,54 @@
           "size": 98
         },
         {
+          "name": "appcat-0.4.7-windows-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.7/appcat-0.4.7-windows-arm64.zip.sha256",
+          "size": 98
+        },
+        {
           "name": "appcat-0.4.7-windows-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.7/appcat-0.4.7-windows-arm64.zip",
           "size": 30305632
         },
         {
-          "name": "appcat-0.4.7-windows-arm64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.7/appcat-0.4.7-windows-arm64.zip.sha256",
-          "size": 98
+          "name": "AppCat-0.4.7-macos-amd64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.7/AppCat-0.4.7-macos-amd64.zip.sha256",
+          "size": 95
+        },
+        {
+          "name": "appcat-0.4.7-darwin-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.7/appcat-0.4.7-darwin-arm64.zip",
+          "size": 3418193
+        },
+        {
+          "name": "AppCat-0.4.7-macos-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.7/AppCat-0.4.7-macos-arm64.zip",
+          "size": 30581642
+        },
+        {
+          "name": "AppCat-0.4.7-macos-amd64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.7/AppCat-0.4.7-macos-amd64.zip",
+          "size": 31595056
+        },
+        {
+          "name": "appcat-0.4.7-darwin-amd64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.7/appcat-0.4.7-darwin-amd64.zip",
+          "size": 3845457
+        },
+        {
+          "name": "AppCat-0.4.7-macos-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.7/AppCat-0.4.7-macos-arm64.zip.sha256",
+          "size": 95
+        },
+        {
+          "name": "appcat-0.4.7-darwin-amd64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.7/appcat-0.4.7-darwin-amd64.zip.sha256",
+          "size": 96
+        },
+        {
+          "name": "appcat-0.4.7-darwin-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.7/appcat-0.4.7-darwin-arm64.zip.sha256",
+          "size": 96
         }
       ]
     },
@@ -2576,23 +2615,23 @@
       "prerelease": false,
       "assets": [
         {
-          "name": "appcat-0.4.6-windows-amd64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.6/appcat-0.4.6-windows-amd64.zip",
-          "size": 31170832
-        },
-        {
-          "name": "appcat-0.4.6-windows-amd64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.6/appcat-0.4.6-windows-amd64.zip.sha256",
-          "size": 98
-        },
-        {
           "name": "appcat-0.4.6-windows-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.6/appcat-0.4.6-windows-arm64.zip",
           "size": 30297489
         },
         {
+          "name": "appcat-0.4.6-windows-amd64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.6/appcat-0.4.6-windows-amd64.zip",
+          "size": 31170832
+        },
+        {
           "name": "appcat-0.4.6-windows-arm64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.6/appcat-0.4.6-windows-arm64.zip.sha256",
+          "size": 98
+        },
+        {
+          "name": "appcat-0.4.6-windows-amd64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.6/appcat-0.4.6-windows-amd64.zip.sha256",
           "size": 98
         }
       ]
@@ -2615,14 +2654,24 @@
           "size": 97
         },
         {
+          "name": "appcat-0.4.12-darwin-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.12/appcat-0.4.12-darwin-arm64.zip.sha256",
+          "size": 97
+        },
+        {
+          "name": "AppCat-0.4.12-macos-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.12/AppCat-0.4.12-macos-arm64.zip",
+          "size": 30597022
+        },
+        {
           "name": "appcat-0.4.12-darwin-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.12/appcat-0.4.12-darwin-arm64.zip",
           "size": 3412012
         },
         {
-          "name": "appcat-0.4.12-darwin-arm64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.12/appcat-0.4.12-darwin-arm64.zip.sha256",
-          "size": 97
+          "name": "AppCat-0.4.12-macos-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.12/AppCat-0.4.12-macos-arm64.zip.sha256",
+          "size": 96
         },
         {
           "name": "AppCat-0.4.12-macos-amd64.zip",
@@ -2632,16 +2681,6 @@
         {
           "name": "AppCat-0.4.12-macos-amd64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.12/AppCat-0.4.12-macos-amd64.zip.sha256",
-          "size": 96
-        },
-        {
-          "name": "AppCat-0.4.12-macos-arm64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.12/AppCat-0.4.12-macos-arm64.zip",
-          "size": 30597022
-        },
-        {
-          "name": "AppCat-0.4.12-macos-arm64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.12/AppCat-0.4.12-macos-arm64.zip.sha256",
           "size": 96
         }
       ]
@@ -2659,9 +2698,9 @@
           "size": 3838245
         },
         {
-          "name": "appcat-0.4.11-darwin-amd64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.11/appcat-0.4.11-darwin-amd64.zip.sha256",
-          "size": 97
+          "name": "AppCat-0.4.11-macos-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.11/AppCat-0.4.11-macos-arm64.zip",
+          "size": 30596100
         },
         {
           "name": "appcat-0.4.11-darwin-arm64.zip",
@@ -2674,6 +2713,16 @@
           "size": 97
         },
         {
+          "name": "appcat-0.4.11-darwin-amd64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.11/appcat-0.4.11-darwin-amd64.zip.sha256",
+          "size": 97
+        },
+        {
+          "name": "AppCat-0.4.11-macos-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.11/AppCat-0.4.11-macos-arm64.zip.sha256",
+          "size": 96
+        },
+        {
           "name": "AppCat-0.4.11-macos-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.11/AppCat-0.4.11-macos-amd64.zip",
           "size": 31611992
@@ -2681,16 +2730,6 @@
         {
           "name": "AppCat-0.4.11-macos-amd64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.11/AppCat-0.4.11-macos-amd64.zip.sha256",
-          "size": 96
-        },
-        {
-          "name": "AppCat-0.4.11-macos-arm64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.11/AppCat-0.4.11-macos-arm64.zip",
-          "size": 30596100
-        },
-        {
-          "name": "AppCat-0.4.11-macos-arm64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.11/AppCat-0.4.11-macos-arm64.zip.sha256",
           "size": 96
         }
       ]
@@ -2703,6 +2742,21 @@
       "prerelease": false,
       "assets": [
         {
+          "name": "appcat-0.4.10-darwin-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.10/appcat-0.4.10-darwin-arm64.zip",
+          "size": 3411953
+        },
+        {
+          "name": "AppCat-0.4.10-macos-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.10/AppCat-0.4.10-macos-arm64.zip",
+          "size": 30596103
+        },
+        {
+          "name": "appcat-0.4.10-darwin-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.10/appcat-0.4.10-darwin-arm64.zip.sha256",
+          "size": 97
+        },
+        {
           "name": "appcat-0.4.10-darwin-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.10/appcat-0.4.10-darwin-amd64.zip",
           "size": 3837834
@@ -2713,14 +2767,9 @@
           "size": 97
         },
         {
-          "name": "appcat-0.4.10-darwin-arm64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.10/appcat-0.4.10-darwin-arm64.zip",
-          "size": 3411953
-        },
-        {
-          "name": "appcat-0.4.10-darwin-arm64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.10/appcat-0.4.10-darwin-arm64.zip.sha256",
-          "size": 97
+          "name": "AppCat-0.4.10-macos-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.10/AppCat-0.4.10-macos-arm64.zip.sha256",
+          "size": 96
         },
         {
           "name": "AppCat-0.4.10-macos-amd64.zip",
@@ -2730,16 +2779,6 @@
         {
           "name": "AppCat-0.4.10-macos-amd64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.10/AppCat-0.4.10-macos-amd64.zip.sha256",
-          "size": 96
-        },
-        {
-          "name": "AppCat-0.4.10-macos-arm64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.10/AppCat-0.4.10-macos-arm64.zip",
-          "size": 30596103
-        },
-        {
-          "name": "AppCat-0.4.10-macos-arm64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.10/AppCat-0.4.10-macos-arm64.zip.sha256",
           "size": 96
         }
       ]
@@ -2752,14 +2791,14 @@
       "prerelease": true,
       "assets": [
         {
-          "name": "RepoSyncTool-0.29.31-win-arm64-portable.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.31/RepoSyncTool-0.29.31-win-arm64-portable.zip",
-          "size": 49570468
-        },
-        {
           "name": "RepoSyncTool-0.29.31-win-arm64-portable.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.31/RepoSyncTool-0.29.31-win-arm64-portable.zip.sha256",
           "size": 110
+        },
+        {
+          "name": "RepoSyncTool-0.29.31-win-arm64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.31/RepoSyncTool-0.29.31-win-arm64-portable.zip",
+          "size": 49570468
         },
         {
           "name": "RepoSyncTool-0.29.31-win-x64-portable.zip",
@@ -2781,16 +2820,6 @@
       "prerelease": true,
       "assets": [
         {
-          "name": "RepoSyncTool-0.29.30-win-arm64-portable.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.30/RepoSyncTool-0.29.30-win-arm64-portable.zip",
-          "size": 51009562
-        },
-        {
-          "name": "RepoSyncTool-0.29.30-win-arm64-portable.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.30/RepoSyncTool-0.29.30-win-arm64-portable.zip.sha256",
-          "size": 110
-        },
-        {
           "name": "RepoSyncTool-0.29.30-win-x64-portable.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.30/RepoSyncTool-0.29.30-win-x64-portable.zip",
           "size": 53405361
@@ -2799,6 +2828,16 @@
           "name": "RepoSyncTool-0.29.30-win-x64-portable.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.30/RepoSyncTool-0.29.30-win-x64-portable.zip.sha256",
           "size": 108
+        },
+        {
+          "name": "RepoSyncTool-0.29.30-win-arm64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.30/RepoSyncTool-0.29.30-win-arm64-portable.zip",
+          "size": 51009562
+        },
+        {
+          "name": "RepoSyncTool-0.29.30-win-arm64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.30/RepoSyncTool-0.29.30-win-arm64-portable.zip.sha256",
+          "size": 110
         }
       ]
     },
@@ -2815,6 +2854,11 @@
           "size": 51005322
         },
         {
+          "name": "RepoSyncTool-0.29.29-win-x64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.29/RepoSyncTool-0.29.29-win-x64-portable.zip.sha256",
+          "size": 108
+        },
+        {
           "name": "RepoSyncTool-0.29.29-win-arm64-portable.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.29/RepoSyncTool-0.29.29-win-arm64-portable.zip.sha256",
           "size": 110
@@ -2823,11 +2867,6 @@
           "name": "RepoSyncTool-0.29.29-win-x64-portable.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.29/RepoSyncTool-0.29.29-win-x64-portable.zip",
           "size": 53401117
-        },
-        {
-          "name": "RepoSyncTool-0.29.29-win-x64-portable.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.29/RepoSyncTool-0.29.29-win-x64-portable.zip.sha256",
-          "size": 108
         }
       ]
     },
@@ -2839,14 +2878,14 @@
       "prerelease": true,
       "assets": [
         {
-          "name": "oremerge-0.1.1-macos-arm64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oremerge-v0.1.1/oremerge-0.1.1-macos-arm64.zip",
-          "size": 21906185
-        },
-        {
           "name": "oremerge-0.1.1-macos-arm64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/oremerge-v0.1.1/oremerge-0.1.1-macos-arm64.zip.sha256",
           "size": 97
+        },
+        {
+          "name": "oremerge-0.1.1-macos-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oremerge-v0.1.1/oremerge-0.1.1-macos-arm64.zip",
+          "size": 21906185
         }
       ]
     },
@@ -2858,14 +2897,14 @@
       "prerelease": true,
       "assets": [
         {
-          "name": "oremerge-0.1.0-windows-x64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oremerge-v0.1.0/oremerge-0.1.0-windows-x64.zip",
-          "size": 16746549
-        },
-        {
           "name": "oremerge-0.1.0-windows-x64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/oremerge-v0.1.0/oremerge-0.1.0-windows-x64.zip.sha256",
           "size": 97
+        },
+        {
+          "name": "oremerge-0.1.0-windows-x64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oremerge-v0.1.0/oremerge-0.1.0-windows-x64.zip",
+          "size": 16746549
         }
       ]
     },
@@ -2877,14 +2916,9 @@
       "prerelease": true,
       "assets": [
         {
-          "name": "manifest-arm64.json",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.72/manifest-arm64.json",
-          "size": 1495
-        },
-        {
-          "name": "manifest-x64.json",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.72/manifest-x64.json",
-          "size": 1451
+          "name": "oredit-0.1.72-windows-x64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.72/oredit-0.1.72-windows-x64.zip.sha256",
+          "size": 97
         },
         {
           "name": "oredit-0.1.72-windows-arm64.zip",
@@ -2902,9 +2936,14 @@
           "size": 5637957
         },
         {
-          "name": "oredit-0.1.72-windows-x64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.72/oredit-0.1.72-windows-x64.zip.sha256",
-          "size": 97
+          "name": "manifest-x64.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.72/manifest-x64.json",
+          "size": 1451
+        },
+        {
+          "name": "manifest-arm64.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.72/manifest-arm64.json",
+          "size": 1495
         }
       ]
     },
@@ -2916,14 +2955,14 @@
       "prerelease": true,
       "assets": [
         {
-          "name": "LogMonitor-0.22.0-x64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/logmonitor-v0.22.0/LogMonitor-0.22.0-x64.zip",
-          "size": 1268646
-        },
-        {
           "name": "LogMonitor-0.22.0-x64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/logmonitor-v0.22.0/LogMonitor-0.22.0-x64.zip.sha256",
           "size": 93
+        },
+        {
+          "name": "LogMonitor-0.22.0-x64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/logmonitor-v0.22.0/LogMonitor-0.22.0-x64.zip",
+          "size": 1268646
         }
       ]
     },
@@ -2954,6 +2993,11 @@
       "prerelease": true,
       "assets": [
         {
+          "name": "InsightFlow-0.10.59-win-x64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.59/InsightFlow-0.10.59-win-x64-portable.zip",
+          "size": 111170369
+        },
+        {
           "name": "InsightFlow-0.10.59-win-arm64-portable.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.59/InsightFlow-0.10.59-win-arm64-portable.zip",
           "size": 107517686
@@ -2962,11 +3006,6 @@
           "name": "InsightFlow-0.10.59-win-arm64-portable.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.59/InsightFlow-0.10.59-win-arm64-portable.zip.sha256",
           "size": 110
-        },
-        {
-          "name": "InsightFlow-0.10.59-win-x64-portable.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.59/InsightFlow-0.10.59-win-x64-portable.zip",
-          "size": 111170369
         },
         {
           "name": "InsightFlow-0.10.59-win-x64-portable.zip.sha256",
@@ -2983,11 +3022,6 @@
       "prerelease": true,
       "assets": [
         {
-          "name": "DeckStudio-0.7.0-macos-arm64-app.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.7.0/DeckStudio-0.7.0-macos-arm64-app.zip",
-          "size": 27519724
-        },
-        {
           "name": "DeckStudio-0.7.0-macos-arm64-app.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.7.0/DeckStudio-0.7.0-macos-arm64-app.zip.sha256",
           "size": 103
@@ -2996,6 +3030,11 @@
           "name": "DeckStudio-0.7.0-macos-arm64.dmg",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.7.0/DeckStudio-0.7.0-macos-arm64.dmg",
           "size": 30619800
+        },
+        {
+          "name": "DeckStudio-0.7.0-macos-arm64-app.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.7.0/DeckStudio-0.7.0-macos-arm64-app.zip",
+          "size": 27519724
         },
         {
           "name": "DeckStudio-0.7.0-macos-arm64.dmg.sha256",
@@ -3026,9 +3065,9 @@
       "prerelease": false,
       "assets": [
         {
-          "name": "appcat-0.4.5-windows-amd64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.5/appcat-0.4.5-windows-amd64.zip",
-          "size": 30616056
+          "name": "appcat-0.4.5-windows-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.5/appcat-0.4.5-windows-arm64.zip",
+          "size": 29792252
         },
         {
           "name": "appcat-0.4.5-windows-amd64.zip.sha256",
@@ -3036,14 +3075,14 @@
           "size": 98
         },
         {
-          "name": "appcat-0.4.5-windows-arm64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.5/appcat-0.4.5-windows-arm64.zip",
-          "size": 29792252
-        },
-        {
           "name": "appcat-0.4.5-windows-arm64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.5/appcat-0.4.5-windows-arm64.zip.sha256",
           "size": 98
+        },
+        {
+          "name": "appcat-0.4.5-windows-amd64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.5/appcat-0.4.5-windows-amd64.zip",
+          "size": 30616056
         }
       ]
     },
@@ -3055,9 +3094,9 @@
       "prerelease": false,
       "assets": [
         {
-          "name": "appcat-0.4.4-windows-amd64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.4/appcat-0.4.4-windows-amd64.zip",
-          "size": 30615989
+          "name": "appcat-0.4.4-windows-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.4/appcat-0.4.4-windows-arm64.zip.sha256",
+          "size": 98
         },
         {
           "name": "appcat-0.4.4-windows-amd64.zip.sha256",
@@ -3065,14 +3104,14 @@
           "size": 98
         },
         {
+          "name": "appcat-0.4.4-windows-amd64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.4/appcat-0.4.4-windows-amd64.zip",
+          "size": 30615989
+        },
+        {
           "name": "appcat-0.4.4-windows-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.4/appcat-0.4.4-windows-arm64.zip",
           "size": 29792154
-        },
-        {
-          "name": "appcat-0.4.4-windows-arm64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.4/appcat-0.4.4-windows-arm64.zip.sha256",
-          "size": 98
         }
       ]
     },
