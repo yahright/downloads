@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-12T22:40:14.486Z",
+  "generated_at": "2026-12-12T22:49:08.253Z",
   "releases": [
     {
       "tag_name": "win-keymap-v0.1.1",
@@ -102,6 +102,35 @@
           "name": "MyTimerApp-1.2.0-android-universal.apk.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/mytimerapp-v1.2.0/MyTimerApp-1.2.0-android-universal.apk.sha256",
           "size": 105
+        }
+      ]
+    },
+    {
+      "tag_name": "appcat-v0.4.32",
+      "name": "AppCat 0.4.32 (Windows)",
+      "published_at": "2026-12-12T22:48:42Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "appcat-0.4.32-windows-amd64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.32/appcat-0.4.32-windows-amd64.zip",
+          "size": 35589165
+        },
+        {
+          "name": "appcat-0.4.32-windows-amd64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.32/appcat-0.4.32-windows-amd64.zip.sha256",
+          "size": 99
+        },
+        {
+          "name": "appcat-0.4.32-windows-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.32/appcat-0.4.32-windows-arm64.zip",
+          "size": 34267054
+        },
+        {
+          "name": "appcat-0.4.32-windows-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.32/appcat-0.4.32-windows-arm64.zip.sha256",
+          "size": 99
         }
       ]
     },
