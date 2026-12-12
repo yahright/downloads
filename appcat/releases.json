@@ -1,8 +1,52 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-12T22:08:01.319Z",
+  "generated_at": "2026-12-12T22:24:06.717Z",
   "releases": [
+    {
+      "tag_name": "vaydeer-configurator-v0.2.0",
+      "name": "Vaydeer Configurator 0.2.0",
+      "published_at": "2026-12-12T22:23:40Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "icon.png",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/vaydeer-configurator-v0.2.0/icon.png",
+          "size": 23705
+        },
+        {
+          "name": "VaydeerConfigurator-0.2.0-macos-arm64-app.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/vaydeer-configurator-v0.2.0/VaydeerConfigurator-0.2.0-macos-arm64-app.zip",
+          "size": 41596481
+        },
+        {
+          "name": "VaydeerConfigurator-0.2.0-macos-arm64-app.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/vaydeer-configurator-v0.2.0/VaydeerConfigurator-0.2.0-macos-arm64-app.zip.sha256",
+          "size": 112
+        },
+        {
+          "name": "VaydeerConfigurator-0.2.0-macos-arm64.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/vaydeer-configurator-v0.2.0/VaydeerConfigurator-0.2.0-macos-arm64.dmg",
+          "size": 47071304
+        },
+        {
+          "name": "VaydeerConfigurator-0.2.0-macos-arm64.dmg.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/vaydeer-configurator-v0.2.0/VaydeerConfigurator-0.2.0-macos-arm64.dmg.sha256",
+          "size": 108
+        },
+        {
+          "name": "VaydeerConfigurator-0.2.0-win-x64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/vaydeer-configurator-v0.2.0/VaydeerConfigurator-0.2.0-win-x64-portable.zip",
+          "size": 45656586
+        },
+        {
+          "name": "VaydeerConfigurator-0.2.0-win-x64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/vaydeer-configurator-v0.2.0/VaydeerConfigurator-0.2.0-win-x64-portable.zip.sha256",
+          "size": 113
+        }
+      ]
+    },
     {
       "tag_name": "mytimerapp-v1.2.0",
       "name": "MyTimerApp 1.2.0 (Android)",
