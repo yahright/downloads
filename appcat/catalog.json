@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-12T22:40:03Z",
+  "generated_at": "2026-12-12T22:45:01Z",
   "packages": [
     {
       "id": "deckstudio",
@@ -1122,7 +1122,7 @@
           "strip_components": 0,
           "entry": "WinKeymap.exe",
           "version_kind": "pe",
-          "version_field": "FileVersion"
+          "version_field": "Assembly Version"
         },
         {
           "os": "windows",
@@ -1135,7 +1135,7 @@
           "strip_components": 0,
           "entry": "WinKeymap.exe",
           "version_kind": "pe",
-          "version_field": "FileVersion"
+          "version_field": "Assembly Version"
         }
       ]
     }
