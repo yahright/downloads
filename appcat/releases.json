@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-12T08:10:45.015Z",
+  "generated_at": "2026-12-12T08:11:59.695Z",
   "releases": [
     {
       "tag_name": "appcat-v0.4.28",
@@ -305,6 +305,55 @@
           "name": "InsightFlow-0.10.61-win-x64-portable.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.61/InsightFlow-0.10.61-win-x64-portable.zip.sha256",
           "size": 107
+        }
+      ]
+    },
+    {
+      "tag_name": "deckstudio-v0.13.3",
+      "name": "Deck Studio 0.13.3 Beta",
+      "published_at": "2026-12-12T08:11:31Z",
+      "draft": false,
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "DeckStudio-0.13.3-macos-arm64-app.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.13.3/DeckStudio-0.13.3-macos-arm64-app.zip",
+          "size": 28481262
+        },
+        {
+          "name": "DeckStudio-0.13.3-macos-arm64-app.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.13.3/DeckStudio-0.13.3-macos-arm64-app.zip.sha256",
+          "size": 104
+        },
+        {
+          "name": "DeckStudio-0.13.3-macos-arm64.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.13.3/DeckStudio-0.13.3-macos-arm64.dmg",
+          "size": 31973094
+        },
+        {
+          "name": "DeckStudio-0.13.3-macos-arm64.dmg.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.13.3/DeckStudio-0.13.3-macos-arm64.dmg.sha256",
+          "size": 100
+        },
+        {
+          "name": "DeckStudio-0.13.3-win-arm64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.13.3/DeckStudio-0.13.3-win-arm64-portable.zip",
+          "size": 23657188
+        },
+        {
+          "name": "DeckStudio-0.13.3-win-arm64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.13.3/DeckStudio-0.13.3-win-arm64-portable.zip.sha256",
+          "size": 108
+        },
+        {
+          "name": "DeckStudio-0.13.3-win-x64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.13.3/DeckStudio-0.13.3-win-x64-portable.zip",
+          "size": 23625493
+        },
+        {
+          "name": "DeckStudio-0.13.3-win-x64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.13.3/DeckStudio-0.13.3-win-x64-portable.zip.sha256",
+          "size": 106
         }
       ]
     },
