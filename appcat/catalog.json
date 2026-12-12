@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-12T20:57:21Z",
+  "generated_at": "2026-12-12T22:23:23Z",
   "packages": [
     {
       "id": "deckstudio",
@@ -1048,6 +1048,49 @@
           "size": 51751327,
           "strip_components": 0,
           "entry": "RepoSyncTool.exe",
+          "version_kind": "pe",
+          "version_field": "FileVersion"
+        }
+      ]
+    },
+    {
+      "id": "vaydeer-configurator",
+      "name": "Vaydeer Configurator",
+      "type": "gui",
+      "description": "VAYDEER 9キーの割り当て・押下テスト・バックアップと復元（非公式）",
+      "latest": "0.2.0",
+      "detect": {
+        "darwin": {
+          "bundle_id": "com.yahright.vaydeer-configurator"
+        }
+      },
+      "signer": {
+        "darwin_team_id": "529DV36G29"
+      },
+      "artifacts": [
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "version": "0.2.0",
+          "kind": "zip",
+          "url": "https://github.com/yahright/downloads/releases/download/vaydeer-configurator-v0.2.0/VaydeerConfigurator-0.2.0-macos-arm64-app.zip",
+          "sha256": "57596fc19eaa815dd8fde76d0e2262522c6c329ce9fb6795d660422095f7d3b7",
+          "size": 41596481,
+          "strip_components": 0,
+          "entry": "Vaydeer Configurator.app",
+          "version_kind": "plist",
+          "version_field": "CFBundleShortVersionString"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "version": "0.2.0",
+          "kind": "zip",
+          "url": "https://github.com/yahright/downloads/releases/download/vaydeer-configurator-v0.2.0/VaydeerConfigurator-0.2.0-win-x64-portable.zip",
+          "sha256": "22ad3fe80607711f8e30767a421b611d8d030fd5516ea9a127e3d61eeb6aead2",
+          "size": 45656586,
+          "strip_components": 0,
+          "entry": "Vaydeer.Gui.exe",
           "version_kind": "pe",
           "version_field": "FileVersion"
         }
