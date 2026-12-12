@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-12T20:11:13Z",
+  "generated_at": "2026-12-12T20:40:01Z",
   "packages": [
     {
       "id": "deckstudio",
@@ -8,6 +8,14 @@
       "type": "gui",
       "description": "Elgato Stream Deck MK.2 のキー編集・操作",
       "latest": "0.13.4",
+      "detect": {
+        "darwin": {
+          "bundle_id": "local.yahright.deckstudio"
+        }
+      },
+      "signer": {
+        "darwin_team_id": "529DV36G29"
+      },
       "artifacts": [
         {
           "os": "windows",
@@ -143,6 +151,14 @@
       "type": "gui",
       "description": "Avalonia 製デスクトップアプリ",
       "latest": "0.9.3.43",
+      "detect": {
+        "darwin": {
+          "bundle_id": "io.github.yahright.insightflow"
+        }
+      },
+      "signer": {
+        "darwin_team_id": "529DV36G29"
+      },
       "artifacts": [
         {
           "os": "darwin",
@@ -686,6 +702,14 @@
       "type": "gui",
       "description": "Claude Code・Codex などの作業状況と利用枠をまとめて表示（常駐）",
       "latest": "0.1.4",
+      "detect": {
+        "darwin": {
+          "bundle_id": "local.nz.AIWorkView"
+        }
+      },
+      "signer": {
+        "darwin_team_id": "529DV36G29"
+      },
       "artifacts": [
         {
           "os": "darwin",
@@ -861,6 +885,171 @@
           "entry": "ScreenSlit.app",
           "version_kind": "plist",
           "version_field": "CFBundleShortVersionString"
+        }
+      ]
+    },
+    {
+      "id": "acros",
+      "name": "acros",
+      "type": "gui",
+      "latest": "0.1.3",
+      "detect": {
+        "darwin": {
+          "bundle_id": "io.github.yahright.acros"
+        }
+      },
+      "signer": {
+        "darwin_team_id": "529DV36G29"
+      },
+      "artifacts": [
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "version": "0.1.3",
+          "kind": "zip",
+          "url": "https://github.com/yahright/downloads/releases/download/acros-v0.1.3/acros-0.1.3-osx-arm64-app.zip",
+          "sha256": "cf2e2391eb0c448e851dd026e4699c7518869f8b041dc6188e24df2462d0bb73",
+          "size": 37982037,
+          "strip_components": 0,
+          "entry": "acros.app",
+          "version_kind": "plist",
+          "version_field": "CFBundleShortVersionString"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "version": "0.1.2",
+          "kind": "zip",
+          "url": "https://github.com/yahright/downloads/releases/download/acros-v0.1.2/acros-0.1.2-win-x64-portable.zip",
+          "sha256": "7f188c88eb38f5f8174baee362db16c0711c980db98363e64f68906756e81b88",
+          "size": 31992876,
+          "strip_components": 0,
+          "entry": "acros.exe",
+          "version_kind": "pe",
+          "version_field": "FileVersion"
+        }
+      ]
+    },
+    {
+      "id": "oredit",
+      "name": "oredit",
+      "type": "gui",
+      "latest": "0.1.78",
+      "detect": {
+        "darwin": {
+          "bundle_id": "dev.oredit.editor"
+        }
+      },
+      "signer": {
+        "darwin_team_id": "529DV36G29"
+      },
+      "artifacts": [
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "version": "0.1.78",
+          "kind": "zip",
+          "url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.78/oredit-0.1.78-macos-arm64.zip",
+          "sha256": "094a0a78b300ea11a66c8c6744dd02efd82d3f8e99cf572e79af8bc04c9beb22",
+          "size": 4698350,
+          "strip_components": 0,
+          "entry": "oredit.app",
+          "version_kind": "plist",
+          "version_field": "CFBundleShortVersionString"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "version": "0.1.78",
+          "kind": "zip",
+          "url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.78/oredit-0.1.78-windows-arm64.zip",
+          "sha256": "73e8bc51cb674134dd887e488e24b654c00dc2d0accbc31c7ecc2c811b534798",
+          "size": 4972402,
+          "strip_components": 1,
+          "entry": "oredit.exe",
+          "version_kind": "pe",
+          "version_field": "FileVersion"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "version": "0.1.78",
+          "kind": "zip",
+          "url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.78/oredit-0.1.78-windows-x64.zip",
+          "sha256": "08e76747f42c9819ef0ceec92797878f811377d7467b0d41cc2243c0c7a58275",
+          "size": 5639499,
+          "strip_components": 1,
+          "entry": "oredit.exe",
+          "version_kind": "pe",
+          "version_field": "FileVersion"
+        }
+      ]
+    },
+    {
+      "id": "reposynctool",
+      "name": "RepoSyncTool",
+      "type": "gui",
+      "latest": "0.29.41",
+      "detect": {
+        "darwin": {
+          "bundle_id": "com.yahright.reposynctool"
+        }
+      },
+      "signer": {
+        "darwin_team_id": "529DV36G29"
+      },
+      "artifacts": [
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "version": "0.29.41",
+          "kind": "zip",
+          "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.41/RepoSyncTool-0.29.41-osx-arm64.zip",
+          "sha256": "39c513fcd56fabfef6a0647ad5f6b3d9640a768e2fdc46d46e1dd81deb930cd8",
+          "size": 49682379,
+          "strip_components": 0,
+          "entry": "RepoSyncTool.app",
+          "version_kind": "plist",
+          "version_field": "CFBundleShortVersionString"
+        },
+        {
+          "os": "darwin",
+          "arch": "amd64",
+          "version": "0.29.41",
+          "kind": "zip",
+          "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.41/RepoSyncTool-0.29.41-osx-x64.zip",
+          "sha256": "684de58a167b5543a126561745c599239f0eaa09999dc18ca004faf57d951b04",
+          "size": 55399620,
+          "strip_components": 0,
+          "entry": "RepoSyncTool.app",
+          "version_kind": "plist",
+          "version_field": "CFBundleShortVersionString"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "version": "0.29.41",
+          "kind": "zip",
+          "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.41/RepoSyncTool-0.29.41-win-arm64-portable.zip",
+          "sha256": "b4b0fbb6a766a75086002b93cd89157a17be683b1cca9308564b5cad635d29fa",
+          "size": 49506386,
+          "strip_components": 0,
+          "entry": "RepoSyncTool.exe",
+          "version_kind": "pe",
+          "version_field": "FileVersion"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "version": "0.29.41",
+          "kind": "zip",
+          "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.41/RepoSyncTool-0.29.41-win-x64-portable.zip",
+          "sha256": "d10420c67c73e10fe3f404f23ebed9f26c1375ebc354ad411c54ab444adf1dc3",
+          "size": 51751327,
+          "strip_components": 0,
+          "entry": "RepoSyncTool.exe",
+          "version_kind": "pe",
+          "version_field": "FileVersion"
         }
       ]
     }
