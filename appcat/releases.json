@@ -1,8 +1,32 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-12T20:11:33.951Z",
+  "generated_at": "2026-12-12T20:29:46.880Z",
   "releases": [
+    {
+      "tag_name": "mytimerapp-v1.2.0",
+      "name": "MyTimerApp 1.2.0 (Android)",
+      "published_at": "2026-12-12T20:29:21Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "icon.png",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/mytimerapp-v1.2.0/icon.png",
+          "size": 45753
+        },
+        {
+          "name": "MyTimerApp-1.2.0-android-universal.apk",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/mytimerapp-v1.2.0/MyTimerApp-1.2.0-android-universal.apk",
+          "size": 69191685
+        },
+        {
+          "name": "MyTimerApp-1.2.0-android-universal.apk.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/mytimerapp-v1.2.0/MyTimerApp-1.2.0-android-universal.apk.sha256",
+          "size": 105
+        }
+      ]
+    },
     {
       "tag_name": "appcat-v0.4.30",
       "name": "AppCat 0.4.30",
