@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-12T22:51:25Z",
+  "generated_at": "2026-12-13T11:24:58Z",
   "packages": [
     {
       "id": "deckstudio",
       "name": "Deck Studio",
       "type": "gui",
       "description": "Elgato Stream Deck MK.2 のキー編集・操作",
-      "latest": "0.15.0",
+      "latest": "0.15.1",
       "detect": {
         "darwin": {
           "bundle_id": "local.yahright.deckstudio"
@@ -21,27 +21,27 @@
           "os": "windows",
           "arch": "amd64",
           "kind": "zip",
-          "url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.15.0/DeckStudio-0.15.0-win-x64-portable.zip",
-          "sha256": "52c33e09b50304741fc52d27c6969cf8442e6b9b3efb68c6d51dadfa4fae9650",
-          "size": 23783491,
+          "url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.15.1/DeckStudio-0.15.1-win-x64-portable.zip",
+          "sha256": "9bdcf9e0792e7be1e50935e5b1e37c25c629bb08149333c52f94dc1e6070b832",
+          "size": 23785371,
           "strip_components": 0,
           "entry": "Deck Studio.exe",
           "version_kind": "pe",
           "version_field": "FileVersion",
-          "version": "0.15.0"
+          "version": "0.15.1"
         },
         {
           "os": "windows",
           "arch": "arm64",
           "kind": "zip",
-          "url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.15.0/DeckStudio-0.15.0-win-arm64-portable.zip",
-          "sha256": "227c2919c8dc622aa81e23da5628ae48b687b3bfddddb30edc108e94afbed10f",
-          "size": 23812811,
+          "url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.15.1/DeckStudio-0.15.1-win-arm64-portable.zip",
+          "sha256": "89b1a1ae57d29da5ed5cf25a80d92c1845dbbf0a344c975e1385992d5c426828",
+          "size": 23820607,
           "strip_components": 0,
           "entry": "Deck Studio.exe",
           "version_kind": "pe",
           "version_field": "FileVersion",
-          "version": "0.15.0"
+          "version": "0.15.1"
         },
         {
           "os": "darwin",
