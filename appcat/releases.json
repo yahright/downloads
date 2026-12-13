@@ -1,8 +1,37 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-13T11:24:26.424Z",
+  "generated_at": "2026-12-13T23:46:29.848Z",
   "releases": [
+    {
+      "tag_name": "appcat-v0.4.33",
+      "name": "AppCat 0.4.33 (Windows)",
+      "published_at": "2026-12-13T23:46:05Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "appcat-0.4.33-windows-amd64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.33/appcat-0.4.33-windows-amd64.zip",
+          "size": 35614897
+        },
+        {
+          "name": "appcat-0.4.33-windows-amd64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.33/appcat-0.4.33-windows-amd64.zip.sha256",
+          "size": 99
+        },
+        {
+          "name": "appcat-0.4.33-windows-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.33/appcat-0.4.33-windows-arm64.zip",
+          "size": 34297726
+        },
+        {
+          "name": "appcat-0.4.33-windows-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.33/appcat-0.4.33-windows-arm64.zip.sha256",
+          "size": 99
+        }
+      ]
+    },
     {
       "tag_name": "win-keymap-v0.1.1",
       "name": "WinKeymap 0.1.1",
