@@ -1,53 +1,39 @@
 {
   "schema": 1,
-  "version": "0.4.31",
-  "released_at": "2026-12-12T22:07:18Z",
-  "release_tag": "appcat-v0.4.31",
-  "source_commit": "b469d6ff08568a96fc6e3f1fb253f9b9641d1c75",
+  "version": "0.4.37",
+  "released_at": "2026-12-14T11:05:28Z",
+  "release_tag": "appcat-v0.4.37",
+  "source_commit": "aa99893fc781f8396024216c06d6515544129db4",
   "artifacts": [
     {
-      "os": "windows",
-      "arch": "amd64",
-      "url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.31/appcat-0.4.31-windows-amd64.zip",
-      "sha256": "5ac5c5a84699dce8f78e155243e4ea88cb1812890592332d4c581751866c4fff",
-      "size": 33944670
-    },
-    {
-      "os": "windows",
-      "arch": "arm64",
-      "url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.31/appcat-0.4.31-windows-arm64.zip",
-      "sha256": "5a966c3d33cd56a3545906d8ea811845449faca8379d167727624b71bf627a9f",
-      "size": 32648140
-    },
-    {
       "os": "darwin",
       "arch": "amd64",
-      "url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.31/appcat-0.4.31-darwin-amd64.zip",
-      "sha256": "b78d499885361c9b47a1b61ba24f4c1ac63892c43d9f2acec429a474d0c53764",
-      "size": 5600667
+      "url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.37/appcat-0.4.37-darwin-amd64.zip",
+      "sha256": "ee0c59afa1b77234baad6912aec981a506d23e85a38cddab7e5d23a076893faf",
+      "size": 5619789
     },
     {
       "os": "darwin",
       "arch": "arm64",
-      "url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.31/appcat-0.4.31-darwin-arm64.zip",
-      "sha256": "9e67fb3f0384b648777767976612cb5f474385ec8e2388dde1ebdc3ba0f5b9fa",
-      "size": 4968760
+      "url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.37/appcat-0.4.37-darwin-arm64.zip",
+      "sha256": "1b1081328766e435e2f1558aae01f4e884b5745f4f009354a6b694957411fe71",
+      "size": 4985615
     }
   ],
   "apps": [
     {
       "os": "darwin",
       "arch": "arm64",
-      "url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.31/AppCat-0.4.31-macos-arm64.zip",
-      "sha256": "91a6f04d063d88a3429e8de7d5e01f567178bfd8fb2d6ee6e541a0ec36a9d24b",
-      "size": 32154419
+      "url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.37/AppCat-0.4.37-macos-arm64.zip",
+      "sha256": "d2d91408e3922c7ce8249a3d87d4f0822061505bc4b58c5f6bc808300445512a",
+      "size": 32190564
     },
     {
       "os": "darwin",
       "arch": "amd64",
-      "url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.31/AppCat-0.4.31-macos-amd64.zip",
-      "sha256": "40b37c8f7207e3bdd1d8a1b58a799757289e56ba3d9fbf75c41b11a35c4e96b2",
-      "size": 33398950
+      "url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.37/AppCat-0.4.37-macos-amd64.zip",
+      "sha256": "6b991183e850c27830af44f6e05a707a974097a11332c9ed42d5668233024396",
+      "size": 33428971
     }
   ]
 }
