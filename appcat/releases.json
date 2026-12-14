@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-14T11:45:03.760Z",
+  "generated_at": "2026-12-14T22:19:10.597Z",
   "releases": [
     {
       "tag_name": "symmanager-v0.1.1",
@@ -499,6 +499,26 @@
           "name": "DeckStudio-0.16.0-macos-arm64.dmg.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.16.0/DeckStudio-0.16.0-macos-arm64.dmg.sha256",
           "size": 100
+        },
+        {
+          "name": "DeckStudio-0.16.0-win-arm64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.16.0/DeckStudio-0.16.0-win-arm64-portable.zip",
+          "size": 23816830
+        },
+        {
+          "name": "DeckStudio-0.16.0-win-arm64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.16.0/DeckStudio-0.16.0-win-arm64-portable.zip.sha256",
+          "size": 107
+        },
+        {
+          "name": "DeckStudio-0.16.0-win-x64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.16.0/DeckStudio-0.16.0-win-x64-portable.zip",
+          "size": 23779481
+        },
+        {
+          "name": "DeckStudio-0.16.0-win-x64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.16.0/DeckStudio-0.16.0-win-x64-portable.zip.sha256",
+          "size": 105
         }
       ]
     },
