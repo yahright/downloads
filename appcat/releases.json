@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-14T02:27:37.556Z",
+  "generated_at": "2026-12-14T03:31:21.937Z",
   "releases": [
     {
       "tag_name": "aulies-v1.1.4",
@@ -34,6 +34,25 @@
           "name": "aulies-icon.png",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/aulies-v1.1.4/aulies-icon.png",
           "size": 8618
+        }
+      ]
+    },
+    {
+      "tag_name": "android-call-lookup-v1.0.0",
+      "name": "着信しらべ 1.0.0 (Android)",
+      "published_at": "2026-12-14T03:30:53Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "AndroidCallLookup-1.0.0-android-universal.apk",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/android-call-lookup-v1.0.0/AndroidCallLookup-1.0.0-android-universal.apk",
+          "size": 58244
+        },
+        {
+          "name": "AndroidCallLookup-1.0.0-android-universal.apk.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/android-call-lookup-v1.0.0/AndroidCallLookup-1.0.0-android-universal.apk.sha256",
+          "size": 112
         }
       ]
     },
