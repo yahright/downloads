@@ -1,24 +1,24 @@
 {
   "product": "oredit",
-  "version": "0.1.78",
+  "version": "0.1.80",
   "platform": "windows",
   "channel": "beta",
-  "source_sha": "7965b7a16c73c68f08087ab0a51c5ff8bb69962b",
-  "release_url": "https://github.com/yahright/downloads/releases/tag/oredit-v0.1.78",
-  "published_at": "2026-12-11T08:12:53.167026+00:00",
+  "source_sha": "696beaf06c7f04704f405bdf1615c38bccf3e9d2",
+  "release_url": "https://github.com/yahright/downloads/releases/tag/oredit-v0.1.80",
+  "published_at": "2026-12-14T06:41:46.827248+00:00",
   "assets": [
     {
       "architecture": "x64",
-      "url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.78/oredit-0.1.78-windows-x64.zip",
-      "sha256": "08e76747f42c9819ef0ceec92797878f811377d7467b0d41cc2243c0c7a58275",
-      "bytes": 5639499
+      "url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.80/oredit-0.1.80-windows-x64.zip",
+      "sha256": "bc9a00488ad04674a7be53a91780c493e752fc85842ac0c5670f08c4b5636428",
+      "bytes": 5639905
     },
     {
       "architecture": "arm64",
-      "url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.78/oredit-0.1.78-windows-arm64.zip",
-      "sha256": "73e8bc51cb674134dd887e488e24b654c00dc2d0accbc31c7ecc2c811b534798",
-      "bytes": 4972402
+      "url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.80/oredit-0.1.80-windows-arm64.zip",
+      "sha256": "796c97f7be1f514c25c8b4cfab1970c7f90eda401a3d6dbf058486059f9c3662",
+      "bytes": 4972268
     }
   ],
-  "notes": "oredit 0.1.78 Windows beta\n\n- 別のウィンドウで同じテキストファイルを編集中に開き直すと、未保存の編集の復旧確認が誤って表示される問題を修正しました。\n- アプリが異常終了した場合は、記録済みの未保存編集を復旧できます。\n\nWindows 10/11 x64 and arm64, static MSVC runtime, bundled license notices in six files, including Sgrep/RE2/Abseil/SIMDe/Sparser. Common Release tests and Windows native self-tests pass for each published architecture. Unsigned beta. Real Microsoft IME candidate interaction, power-loss recovery, physical disk-full and the 100ms GUI-present budget remain acceptance items. macOS is not included in this Windows release.\n"
+  "notes": "oredit 0.1.80 Windows beta\n\n- 日本語などを含む大きなファイルで、文字列検索の直後やファイル先頭に戻ったときに、一致箇所の背景色と行番号の強調が消える問題を修正しました。\n\nWindows 10/11 x64 and arm64, static MSVC runtime, bundled license notices in six files, including Sgrep/RE2/Abseil/SIMDe/Sparser. Common Release tests and Windows native self-tests pass for each published architecture. Unsigned beta. Real Microsoft IME candidate interaction, power-loss recovery, physical disk-full and the 100ms GUI-present budget remain acceptance items. macOS is not included in this Windows release.\n"
 }
