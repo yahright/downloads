@@ -1,25 +1,25 @@
 {
-    "version":  "0.29.43",
+    "version":  "0.29.44",
     "channel":  "Beta",
-    "releaseTag":  "reposynctool-v0.29.43",
-    "sourceCommit":  "e4a25481cb5e6e30df0f485907ec44df14016fd9",
-    "publishedAtUtc":  "2026-12-14T04:25:24.3854955+00:00",
-    "notes":  "# RepoSyncTool 0.29.43 Windows ベータ\n\n- 大きい差分ビューでも、文字コードの横にある「行」「ハンク」で選択箇所を比較できます。F6 で切り替え、「一覧」で元の差分に戻れます。\n- 1列・左右表示では、折り返しをオフにすると、行番号を固定したまま長い行を横スクロールできます。Shift＋ホイールにも対応しています。\n",
+    "releaseTag":  "reposynctool-v0.29.44",
+    "sourceCommit":  "6a7dab69fae6c03f3c22fa573a84136d94188dac",
+    "publishedAtUtc":  "2026-12-14T07:24:14.1069915+00:00",
+    "notes":  "# RepoSyncTool 0.29.44 ベータ\n\n- 左右比較の横スクロールバーを表示し、長い行の末尾まで確認できるようにしました。\n- 連続表示、2点間比較、ファイル比較、チェリーピックの差分表示も改善しました。\n",
     "downloads":  [
                       {
                           "platform":  "win-x64",
                           "kind":  "portable-zip",
-                          "url":  "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.43/RepoSyncTool-0.29.43-win-x64-portable.zip",
-                          "sha256":  "23fbdbd96556f15ad874552a8a3419531dc13221a3f5413da285f71c7cef7324",
-                          "size":  51884541,
+                          "url":  "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.44/RepoSyncTool-0.29.44-win-x64-portable.zip",
+                          "sha256":  "6b932420d4df8d483efce01c5e56e4f6a7db7f70aad97ba264d6241cc06c601c",
+                          "size":  51885313,
                           "signed":  false
                       },
                       {
                           "platform":  "win-arm64",
                           "kind":  "portable-zip",
-                          "url":  "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.43/RepoSyncTool-0.29.43-win-arm64-portable.zip",
-                          "sha256":  "9994fda0df524be82a843cb615684ea6b6aa2e3f010547b8d0f1b5eceabb9597",
-                          "size":  49603412,
+                          "url":  "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.44/RepoSyncTool-0.29.44-win-arm64-portable.zip",
+                          "sha256":  "978e3f6fffa0f17ea28fe1be1a3a913f83c6e71cf3bdc9248208bfab11a04fe0",
+                          "size":  49604198,
                           "signed":  false
                       }
                   ]
