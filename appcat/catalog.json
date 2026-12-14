@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-14T05:19:32Z",
+  "generated_at": "2026-12-14T06:24:35Z",
   "packages": [
     {
       "id": "deckstudio",
@@ -803,23 +803,23 @@
       "id": "symmanager",
       "name": "SymManager",
       "type": "gui",
-      "description": "WinDbg のシンボル設定と DbgSrv へのリモート接続。32 / 64 ビットの対象プロセスを一覧から選択。",
+      "description": "WinDbg のシンボル設定と DbgSrv へのリモート接続。別ユーザー認証、接続テスト、32 / 64 ビット対象の一覧選択。",
       "category": "development",
       "tags": [
         "WinDbg",
         "デバッグ",
         "シンボル"
       ],
-      "latest": "0.1.0",
+      "latest": "0.1.1",
       "artifacts": [
         {
           "os": "windows",
           "arch": "amd64",
-          "version": "0.1.0",
+          "version": "0.1.1",
           "kind": "zip",
-          "url": "https://github.com/yahright/downloads/releases/download/symmanager-v0.1.0/SymManager-0.1.0-win-anycpu.zip",
-          "sha256": "ad0ec1c9114da0595cd4ee52af70e8ae31799628611288ed7c7db94bf6686416",
-          "size": 22285823,
+          "url": "https://github.com/yahright/downloads/releases/download/symmanager-v0.1.1/SymManager-0.1.1-win-anycpu.zip",
+          "sha256": "2d9064a14b6fed0f5a9b219a65e5783f3a950c1336984bb63871628bdc21a4ba",
+          "size": 22290526,
           "strip_components": 0,
           "entry": "SymManager.exe",
           "version_kind": "pe",
@@ -828,11 +828,11 @@
         {
           "os": "windows",
           "arch": "arm64",
-          "version": "0.1.0",
+          "version": "0.1.1",
           "kind": "zip",
-          "url": "https://github.com/yahright/downloads/releases/download/symmanager-v0.1.0/SymManager-0.1.0-win-anycpu.zip",
-          "sha256": "ad0ec1c9114da0595cd4ee52af70e8ae31799628611288ed7c7db94bf6686416",
-          "size": 22285823,
+          "url": "https://github.com/yahright/downloads/releases/download/symmanager-v0.1.1/SymManager-0.1.1-win-anycpu.zip",
+          "sha256": "2d9064a14b6fed0f5a9b219a65e5783f3a950c1336984bb63871628bdc21a4ba",
+          "size": 22290526,
           "strip_components": 0,
           "entry": "SymManager.exe",
           "version_kind": "pe",
