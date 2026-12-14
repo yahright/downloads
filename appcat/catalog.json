@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-13T11:24:58Z",
+  "generated_at": "2026-12-14T05:19:32Z",
   "packages": [
     {
       "id": "deckstudio",
@@ -796,6 +796,47 @@
           "entry": "IconLabo.app",
           "version_kind": "plist",
           "version_field": "CFBundleShortVersionString"
+        }
+      ]
+    },
+    {
+      "id": "symmanager",
+      "name": "SymManager",
+      "type": "gui",
+      "description": "WinDbg のシンボル設定と DbgSrv へのリモート接続。32 / 64 ビットの対象プロセスを一覧から選択。",
+      "category": "development",
+      "tags": [
+        "WinDbg",
+        "デバッグ",
+        "シンボル"
+      ],
+      "latest": "0.1.0",
+      "artifacts": [
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "version": "0.1.0",
+          "kind": "zip",
+          "url": "https://github.com/yahright/downloads/releases/download/symmanager-v0.1.0/SymManager-0.1.0-win-anycpu.zip",
+          "sha256": "ad0ec1c9114da0595cd4ee52af70e8ae31799628611288ed7c7db94bf6686416",
+          "size": 22285823,
+          "strip_components": 0,
+          "entry": "SymManager.exe",
+          "version_kind": "pe",
+          "version_field": "ProductVersion"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "version": "0.1.0",
+          "kind": "zip",
+          "url": "https://github.com/yahright/downloads/releases/download/symmanager-v0.1.0/SymManager-0.1.0-win-anycpu.zip",
+          "sha256": "ad0ec1c9114da0595cd4ee52af70e8ae31799628611288ed7c7db94bf6686416",
+          "size": 22285823,
+          "strip_components": 0,
+          "entry": "SymManager.exe",
+          "version_kind": "pe",
+          "version_field": "ProductVersion"
         }
       ]
     },
