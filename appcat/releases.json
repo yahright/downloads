@@ -1,8 +1,37 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-13T23:47:06.351Z",
+  "generated_at": "2026-12-14T00:20:07.422Z",
   "releases": [
+    {
+      "tag_name": "appcat-v0.4.34",
+      "name": "AppCat 0.4.34 (Windows)",
+      "published_at": "2026-12-14T00:19:40Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "appcat-0.4.34-windows-amd64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.34/appcat-0.4.34-windows-amd64.zip",
+          "size": 35625544
+        },
+        {
+          "name": "appcat-0.4.34-windows-amd64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.34/appcat-0.4.34-windows-amd64.zip.sha256",
+          "size": 99
+        },
+        {
+          "name": "appcat-0.4.34-windows-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.34/appcat-0.4.34-windows-arm64.zip",
+          "size": 34304309
+        },
+        {
+          "name": "appcat-0.4.34-windows-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.34/appcat-0.4.34-windows-arm64.zip.sha256",
+          "size": 99
+        }
+      ]
+    },
     {
       "tag_name": "appcat-v0.4.33",
       "name": "AppCat 0.4.33 (Windows)",
