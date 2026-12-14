@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-14T06:42:21.022Z",
+  "generated_at": "2026-12-14T07:25:01.705Z",
   "releases": [
     {
       "tag_name": "symmanager-v0.1.1",
@@ -198,6 +198,35 @@
           "name": "Stask-2.0.4-windows-x64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.0.4/Stask-2.0.4-windows-x64.zip.sha256",
           "size": 95
+        }
+      ]
+    },
+    {
+      "tag_name": "reposynctool-v0.29.44",
+      "name": "RepoSyncTool 0.29.44 (Windows beta)",
+      "published_at": "2026-12-14T07:24:34Z",
+      "draft": false,
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "RepoSyncTool-0.29.44-win-arm64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.44/RepoSyncTool-0.29.44-win-arm64-portable.zip",
+          "size": 49604198
+        },
+        {
+          "name": "RepoSyncTool-0.29.44-win-arm64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.44/RepoSyncTool-0.29.44-win-arm64-portable.zip.sha256",
+          "size": 110
+        },
+        {
+          "name": "RepoSyncTool-0.29.44-win-x64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.44/RepoSyncTool-0.29.44-win-x64-portable.zip",
+          "size": 51885313
+        },
+        {
+          "name": "RepoSyncTool-0.29.44-win-x64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.44/RepoSyncTool-0.29.44-win-x64-portable.zip.sha256",
+          "size": 108
         }
       ]
     },
