@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-14T03:43:52.393Z",
+  "generated_at": "2026-12-14T04:04:51.978Z",
   "releases": [
     {
       "tag_name": "aulies-v1.1.5",
@@ -68,6 +68,35 @@
           "name": "aulies-icon.png",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/aulies-v1.1.4/aulies-icon.png",
           "size": 8618
+        }
+      ]
+    },
+    {
+      "tag_name": "appcat-v0.4.35",
+      "name": "AppCat 0.4.35 (Windows)",
+      "published_at": "2026-12-14T04:04:21Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "appcat-0.4.35-windows-amd64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.35/appcat-0.4.35-windows-amd64.zip",
+          "size": 35638552
+        },
+        {
+          "name": "appcat-0.4.35-windows-amd64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.35/appcat-0.4.35-windows-amd64.zip.sha256",
+          "size": 99
+        },
+        {
+          "name": "appcat-0.4.35-windows-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.35/appcat-0.4.35-windows-arm64.zip",
+          "size": 34313670
+        },
+        {
+          "name": "appcat-0.4.35-windows-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.35/appcat-0.4.35-windows-arm64.zip.sha256",
+          "size": 99
         }
       ]
     },
