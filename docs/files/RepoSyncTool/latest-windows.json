@@ -1,25 +1,25 @@
 {
-    "version":  "0.29.44",
+    "version":  "0.29.45",
     "channel":  "Beta",
-    "releaseTag":  "reposynctool-v0.29.44",
-    "sourceCommit":  "6a7dab69fae6c03f3c22fa573a84136d94188dac",
-    "publishedAtUtc":  "2026-12-14T07:24:14.1069915+00:00",
-    "notes":  "# RepoSyncTool 0.29.44 ベータ\n\n- 左右比較の横スクロールバーを表示し、長い行の末尾まで確認できるようにしました。\n- 連続表示、2点間比較、ファイル比較、チェリーピックの差分表示も改善しました。\n",
+    "releaseTag":  "reposynctool-v0.29.45",
+    "sourceCommit":  "aa6c8e86f5e8d3dc582d4f0c98945a7c373bebfe",
+    "publishedAtUtc":  "2026-12-14T08:28:19.2608847+00:00",
+    "notes":  "# RepoSyncTool 0.29.45 Windows ベータ\n\n- Hard リセット時のバックアップ設定と容量超過時の選択。\n- バックアップの保存期間・容量管理。\n- ブランチ先頭へ移動するとき履歴の表示範囲を保持。\n",
     "downloads":  [
                       {
                           "platform":  "win-x64",
                           "kind":  "portable-zip",
-                          "url":  "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.44/RepoSyncTool-0.29.44-win-x64-portable.zip",
-                          "sha256":  "6b932420d4df8d483efce01c5e56e4f6a7db7f70aad97ba264d6241cc06c601c",
-                          "size":  51885313,
+                          "url":  "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.45/RepoSyncTool-0.29.45-win-x64-portable.zip",
+                          "sha256":  "ac31069a28a2f1d5c8e2c8877c5b69c15db899f17e1d5bc4615eae9ab0a0015e",
+                          "size":  51901341,
                           "signed":  false
                       },
                       {
                           "platform":  "win-arm64",
                           "kind":  "portable-zip",
-                          "url":  "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.44/RepoSyncTool-0.29.44-win-arm64-portable.zip",
-                          "sha256":  "978e3f6fffa0f17ea28fe1be1a3a913f83c6e71cf3bdc9248208bfab11a04fe0",
-                          "size":  49604198,
+                          "url":  "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.45/RepoSyncTool-0.29.45-win-arm64-portable.zip",
+                          "sha256":  "7d04cc4ec282632ddbcf99b66c7459de1dd212d2c39940cafc689a89e8b0c1b0",
+                          "size":  49620197,
                           "signed":  false
                       }
                   ]
