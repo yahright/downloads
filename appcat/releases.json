@@ -1,8 +1,32 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-14T04:27:52.697Z",
+  "generated_at": "2026-12-14T05:19:44.854Z",
   "releases": [
+    {
+      "tag_name": "symmanager-v0.1.0",
+      "name": "SymManager 0.1.0 (Windows)",
+      "published_at": "2026-12-14T05:19:18Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "appcat.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/symmanager-v0.1.0/appcat.json",
+          "size": 396
+        },
+        {
+          "name": "SymManager-0.1.0-win-anycpu.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/symmanager-v0.1.0/SymManager-0.1.0-win-anycpu.zip",
+          "size": 22285823
+        },
+        {
+          "name": "SymManager-0.1.0-win-anycpu.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/symmanager-v0.1.0/SymManager-0.1.0-win-anycpu.zip.sha256",
+          "size": 99
+        }
+      ]
+    },
     {
       "tag_name": "aulies-v1.1.5",
       "name": "Aulies 1.1.5 (Windows)",
