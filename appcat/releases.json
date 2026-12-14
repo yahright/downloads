@@ -1,8 +1,32 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-14T06:07:52.959Z",
+  "generated_at": "2026-12-14T06:24:44.354Z",
   "releases": [
+    {
+      "tag_name": "symmanager-v0.1.1",
+      "name": "SymManager 0.1.1 (Windows)",
+      "published_at": "2026-12-14T06:24:18Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "appcat.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/symmanager-v0.1.1/appcat.json",
+          "size": 396
+        },
+        {
+          "name": "SymManager-0.1.1-win-anycpu.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/symmanager-v0.1.1/SymManager-0.1.1-win-anycpu.zip",
+          "size": 22290526
+        },
+        {
+          "name": "SymManager-0.1.1-win-anycpu.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/symmanager-v0.1.1/SymManager-0.1.1-win-anycpu.zip.sha256",
+          "size": 99
+        }
+      ]
+    },
     {
       "tag_name": "symmanager-v0.1.0",
       "name": "SymManager 0.1.0 (Windows)",
