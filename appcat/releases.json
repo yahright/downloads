@@ -1,8 +1,42 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-14T03:31:21.937Z",
+  "generated_at": "2026-12-14T03:43:52.393Z",
   "releases": [
+    {
+      "tag_name": "aulies-v1.1.5",
+      "name": "Aulies 1.1.5 (Windows)",
+      "published_at": "2026-12-14T03:43:26Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "Aulies-1.1.5-win-arm64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aulies-v1.1.5/Aulies-1.1.5-win-arm64-portable.zip",
+          "size": 498975747
+        },
+        {
+          "name": "Aulies-1.1.5-win-arm64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aulies-v1.1.5/Aulies-1.1.5-win-arm64-portable.zip.sha256",
+          "size": 102
+        },
+        {
+          "name": "Aulies-1.1.5-win-x64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aulies-v1.1.5/Aulies-1.1.5-win-x64-portable.zip",
+          "size": 511227081
+        },
+        {
+          "name": "Aulies-1.1.5-win-x64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aulies-v1.1.5/Aulies-1.1.5-win-x64-portable.zip.sha256",
+          "size": 100
+        },
+        {
+          "name": "aulies-icon.png",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aulies-v1.1.5/aulies-icon.png",
+          "size": 8618
+        }
+      ]
+    },
     {
       "tag_name": "aulies-v1.1.4",
       "name": "Aulies 1.1.4 (Windows)",
