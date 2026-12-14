@@ -21,27 +21,27 @@
           "os": "windows",
           "arch": "amd64",
           "kind": "zip",
-          "url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.15.1/DeckStudio-0.15.1-win-x64-portable.zip",
-          "sha256": "9bdcf9e0792e7be1e50935e5b1e37c25c629bb08149333c52f94dc1e6070b832",
-          "size": 23785371,
+          "url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.16.0/DeckStudio-0.16.0-win-x64-portable.zip",
+          "sha256": "0657541bc3f8e15bb7ee37a7b1ebdd4387477f596a0409071dd10f80e3d3c6c7",
+          "size": 23779481,
           "strip_components": 0,
           "entry": "Deck Studio.exe",
           "version_kind": "pe",
           "version_field": "FileVersion",
-          "version": "0.15.1"
+          "version": "0.16.0"
         },
         {
           "os": "windows",
           "arch": "arm64",
           "kind": "zip",
-          "url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.15.1/DeckStudio-0.15.1-win-arm64-portable.zip",
-          "sha256": "89b1a1ae57d29da5ed5cf25a80d92c1845dbbf0a344c975e1385992d5c426828",
-          "size": 23820607,
+          "url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.16.0/DeckStudio-0.16.0-win-arm64-portable.zip",
+          "sha256": "915519796630ba625342c23f309459bc98106f09b66e2dfadda6845be7705a10",
+          "size": 23816830,
           "strip_components": 0,
           "entry": "Deck Studio.exe",
           "version_kind": "pe",
           "version_field": "FileVersion",
-          "version": "0.15.1"
+          "version": "0.16.0"
         },
         {
           "os": "darwin",
