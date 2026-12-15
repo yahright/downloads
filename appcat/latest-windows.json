@@ -1,23 +1,23 @@
 {
   "schema": 1,
-  "version": "0.4.39",
-  "released_at": "2026-12-15T01:27:14Z",
-  "release_tag": "appcat-v0.4.39",
-  "source_commit": "fc64a36f832c0d6e10e15c01496d7cc1d7b8272b",
+  "version": "0.4.40",
+  "released_at": "2026-12-15T21:58:12Z",
+  "release_tag": "appcat-v0.4.40",
+  "source_commit": "203291ee600a9c31bfea1f387c52478f874e8b84",
   "artifacts": [
     {
       "os": "windows",
       "arch": "amd64",
-      "url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.39/appcat-0.4.39-windows-amd64.zip",
-      "sha256": "2fcbdc4c5cccab6e4720b691f206cb49533248c00e88d62a506db3fec2769bcc",
-      "size": 35653479
+      "url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.40/appcat-0.4.40-windows-amd64.zip",
+      "sha256": "0106c7db09b3b515b9867af39c1ab176806f1d1fa270cbd5ca5dfd4bb0a3773a",
+      "size": 35665291
     },
     {
       "os": "windows",
       "arch": "arm64",
-      "url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.39/appcat-0.4.39-windows-arm64.zip",
-      "sha256": "6147f37d43950947c93dfd960c00dd692bfbb638194e7e33a456f333bf1d7ce9",
-      "size": 34338477
+      "url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.40/appcat-0.4.40-windows-arm64.zip",
+      "sha256": "a52dd18163a284641c670662987596df6791c6dc87ade3f47ec721cace155c76",
+      "size": 34345455
     }
   ],
   "apps": []
