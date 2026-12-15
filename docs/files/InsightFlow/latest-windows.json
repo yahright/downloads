@@ -1,9 +1,14 @@
 {
-  "version": "0.10.61",
+  "version": "0.10.62",
   "channel": "Beta",
   "notesUrl": "",
-  "notes": "- AIチャットを独立したウィンドウに切り離し、会話や入力を保ったまま本体に戻せます。\n- ディスク使用量の「AIに相談」から走査結果を引き継げます。送信内容を確認し、AIが示した候補を一覧で確認してから、ごみ箱への移動を選べます。\n\nDetach AI Chat into a separate window and dock it again with the conversation and draft intact. Ask AI about Disk Usage, inspect the data before sending, and review suggested files before moving them to Trash.",
+  "notes": "- 「表示 → フォルダーツリー」で左右の現在地を確認できます。連動をオフにして Ctrl＋クリックすると、選択を保ったまま反対ペインで開けます。中クリックで新規タブを開けます。\n- 検索結果の並べ替えを高速化し、サイズ表示をコンパクト、読みやすい単位、バイト数から選べるようにしました。\n- ディスク使用量の掃除で開発ツールのインストール先を削除候補から除外する範囲を広げました。\n\n- View → Folder Tree shows both pane locations. With navigation lock off, Ctrl-click a folder to open it in the opposite pane while keeping your selection. Middle-click to open a new tab.\n- Sort search results faster and switch between compact, readable and byte sizes.\n- Disk Usage cleanup now protects more directories containing installed development tools.",
   "notesHistory": [
+    {
+      "version": "0.10.62",
+      "notes": "- 「表示 → フォルダーツリー」で左右の現在地を確認できます。連動をオフにして Ctrl＋クリックすると、選択を保ったまま反対ペインで開けます。中クリックで新規タブを開けます。\n- 検索結果の並べ替えを高速化し、サイズ表示をコンパクト、読みやすい単位、バイト数から選べるようにしました。\n- ディスク使用量の掃除で開発ツールのインストール先を削除候補から除外する範囲を広げました。\n\n- View → Folder Tree shows both pane locations. With navigation lock off, Ctrl-click a folder to open it in the opposite pane while keeping your selection. Middle-click to open a new tab.\n- Sort search results faster and switch between compact, readable and byte sizes.\n- Disk Usage cleanup now protects more directories containing installed development tools.",
+      "publishedAtUtc": "2026-12-15T04:10:25Z"
+    },
     {
       "version": "0.10.61",
       "notes": "- AIチャットを独立したウィンドウに切り離し、会話や入力を保ったまま本体に戻せます。\n- ディスク使用量の「AIに相談」から走査結果を引き継げます。送信内容を確認し、AIが示した候補を一覧で確認してから、ごみ箱への移動を選べます。\n\nDetach AI Chat into a separate window and dock it again with the conversation and draft intact. Ask AI about Disk Usage, inspect the data before sending, and review suggested files before moving them to Trash.",
@@ -14,16 +19,16 @@
     {
       "platform": "win-x64",
       "kind": "portable-zip",
-      "url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.61/InsightFlow-0.10.61-win-x64-portable.zip",
-      "sha256": "9512e40b111bb408c260b0c5497b815237f7d662a80213cebba10db391a23afb",
-      "size": 107938400
+      "url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.62/InsightFlow-0.10.62-win-x64-portable.zip",
+      "sha256": "84a6ee26d2d3b5da2389de57bfa2c8d8674080c1adcb94e5ad4fcc240e2389d6",
+      "size": 111203398
     },
     {
       "platform": "win-arm64",
       "kind": "portable-zip",
-      "url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.61/InsightFlow-0.10.61-win-arm64-portable.zip",
-      "sha256": "aca9b702e2c37729a3cf5d0581955f6b212fc80930e21d847c1f413667ea38d3",
-      "size": 104402503
+      "url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.62/InsightFlow-0.10.62-win-arm64-portable.zip",
+      "sha256": "e9ef6f3670b8254eb55014a0f2c7d80714127e4ce972b1c8e7f63b84af117318",
+      "size": 107550723
     }
   ]
 }
