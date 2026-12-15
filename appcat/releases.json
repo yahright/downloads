@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-15T04:12:36.795Z",
+  "generated_at": "2026-12-15T06:25:46.678Z",
   "releases": [
     {
       "tag_name": "symmanager-v0.1.2",
@@ -53,6 +53,25 @@
           "name": "appcat-0.4.39-windows-arm64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.39/appcat-0.4.39-windows-arm64.zip.sha256",
           "size": 99
+        }
+      ]
+    },
+    {
+      "tag_name": "logmonitor-v0.26.0",
+      "name": "LogMonitor 0.26.0 (Windows Beta)",
+      "published_at": "2026-12-15T06:25:20Z",
+      "draft": false,
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "LogMonitor-0.26.0-x64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/logmonitor-v0.26.0/LogMonitor-0.26.0-x64.zip",
+          "size": 1297608
+        },
+        {
+          "name": "LogMonitor-0.26.0-x64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/logmonitor-v0.26.0/LogMonitor-0.26.0-x64.zip.sha256",
+          "size": 93
         }
       ]
     },
