@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-15T11:55:30.359Z",
+  "generated_at": "2026-12-15T21:58:49.789Z",
   "releases": [
     {
       "tag_name": "symmanager-v0.1.2",
@@ -43,6 +43,35 @@
           "name": "Fukatoi-1.3.0-android-universal.apk.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v1.3.0/Fukatoi-1.3.0-android-universal.apk.sha256",
           "size": 102
+        }
+      ]
+    },
+    {
+      "tag_name": "appcat-v0.4.40",
+      "name": "AppCat 0.4.40 (Windows)",
+      "published_at": "2026-12-15T21:58:23Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "appcat-0.4.40-windows-amd64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.40/appcat-0.4.40-windows-amd64.zip",
+          "size": 35665291
+        },
+        {
+          "name": "appcat-0.4.40-windows-amd64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.40/appcat-0.4.40-windows-amd64.zip.sha256",
+          "size": 99
+        },
+        {
+          "name": "appcat-0.4.40-windows-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.40/appcat-0.4.40-windows-arm64.zip",
+          "size": 34345455
+        },
+        {
+          "name": "appcat-0.4.40-windows-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.40/appcat-0.4.40-windows-arm64.zip.sha256",
+          "size": 99
         }
       ]
     },
@@ -3332,6 +3361,35 @@
           "name": "appcat-0.4.16-windows-arm64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.16/appcat-0.4.16-windows-arm64.zip.sha256",
           "size": 98
+        }
+      ]
+    },
+    {
+      "tag_name": "reposynctool-v0.29.34",
+      "name": "RepoSyncTool 0.29.34 (Windows beta)",
+      "published_at": "2026-12-07T23:29:20Z",
+      "draft": false,
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "RepoSyncTool-0.29.34-win-arm64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.34/RepoSyncTool-0.29.34-win-arm64-portable.zip",
+          "size": 51040735
+        },
+        {
+          "name": "RepoSyncTool-0.29.34-win-arm64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.34/RepoSyncTool-0.29.34-win-arm64-portable.zip.sha256",
+          "size": 110
+        },
+        {
+          "name": "RepoSyncTool-0.29.34-win-x64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.34/RepoSyncTool-0.29.34-win-x64-portable.zip",
+          "size": 53436570
+        },
+        {
+          "name": "RepoSyncTool-0.29.34-win-x64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.34/RepoSyncTool-0.29.34-win-x64-portable.zip.sha256",
+          "size": 108
         }
       ]
     },
