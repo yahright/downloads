@@ -1,8 +1,37 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-16T04:00:58.170Z",
+  "generated_at": "2026-12-16T05:09:04.825Z",
   "releases": [
+    {
+      "tag_name": "stask-v1.39.0",
+      "name": "Stask 1.39.0（Android）",
+      "published_at": "2026-12-16T05:08:27Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "Stask-1.39.0-android-arm64.apk",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v1.39.0/Stask-1.39.0-android-arm64.apk",
+          "size": 31099400
+        },
+        {
+          "name": "Stask-1.39.0-android-arm64.apk.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v1.39.0/Stask-1.39.0-android-arm64.apk.sha256",
+          "size": 97
+        },
+        {
+          "name": "Stask-1.39.0-android.aab",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v1.39.0/Stask-1.39.0-android.aab",
+          "size": 76185486
+        },
+        {
+          "name": "Stask-1.39.0-android.aab.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v1.39.0/Stask-1.39.0-android.aab.sha256",
+          "size": 91
+        }
+      ]
+    },
     {
       "tag_name": "logmonitor-v0.29.0",
       "name": "LogMonitor 0.29.0 (Windows Beta)",
