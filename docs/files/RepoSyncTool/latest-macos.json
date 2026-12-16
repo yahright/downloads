@@ -1,25 +1,25 @@
 {
-  "version": "0.29.41",
+  "version": "0.29.45",
   "channel": "Beta",
-  "releaseTag": "reposynctool-v0.29.41",
-  "sourceCommit": "c69f57029606c6c5d650972d2f3dd739a8dc7343",
-  "publishedAtUtc": "2026-12-12T08:02:27.4481660+00:00",
-  "notes": "# RepoSyncTool 0.29.41 ベータ（macOS）\n\n- リポジトリ一覧から、GitHub 上のリポジトリを名前の入力と ID の再照合を経て削除できるようにしました。\n- この端末のリポジトリをごみ箱に移す操作を追加しました。移動に成功すると、一覧と起動時のキャッシュから対象を取り除きます。\n",
+  "releaseTag": "reposynctool-v0.29.45",
+  "sourceCommit": "aa6c8e86f5e8d3dc582d4f0c98945a7c373bebfe",
+  "publishedAtUtc": "2026-12-16T02:47:43.9341070+00:00",
+  "notes": "# RepoSyncTool 0.29.45 macOS ベータ\n\n- Hard リセット時のバックアップ設定と容量超過時の選択。\n- バックアップの保存期間・容量管理。\n- ブランチ先頭へ移動するとき履歴の表示範囲を保持。\n",
   "downloads": [
     {
       "platform": "osx-arm64",
       "kind": "app-zip",
-      "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.41/RepoSyncTool-0.29.41-osx-arm64.zip",
-      "sha256": "39c513fcd56fabfef6a0647ad5f6b3d9640a768e2fdc46d46e1dd81deb930cd8",
-      "size": 49682379,
+      "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.45/RepoSyncTool-0.29.45-osx-arm64.zip",
+      "sha256": "4a4dcf3ced49bab8a6fa570b4949b5f87cecebf518e92df40e1c5f0d243cc197",
+      "size": 49706182,
       "signed": true
     },
     {
       "platform": "osx-x64",
       "kind": "app-zip",
-      "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.41/RepoSyncTool-0.29.41-osx-x64.zip",
-      "sha256": "684de58a167b5543a126561745c599239f0eaa09999dc18ca004faf57d951b04",
-      "size": 55399620,
+      "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.45/RepoSyncTool-0.29.45-osx-x64.zip",
+      "sha256": "27d707692ae14e6bc13363b6d41e0b6228b4d20047f738736f475e0072b42e21",
+      "size": 55423451,
       "signed": true
     }
   ]

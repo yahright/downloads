@@ -1,9 +1,14 @@
 {
-  "version": "0.10.61",
+  "version": "0.10.64",
   "channel": "Beta",
-  "notesUrl": "https://github.com/yahright/downloads/releases/tag/insightflow-v0.10.61",
-  "notes": "- AIチャットを独立したウィンドウに切り離し、会話や入力を保ったまま本体に戻せます。\n- ディスク使用量の「AIに相談」から走査結果を引き継げます。送信内容を確認し、AIが示した候補を一覧で確認してから、ごみ箱への移動を選べます。\n\nDetach AI Chat into a separate window and dock it again with the conversation and draft intact. Ask AI about Disk Usage, inspect the data before sending, and review suggested files before moving them to Trash.\n\nmacOS 0.10.57 以降の変更も含まれます。お気に入り一覧からファンクションキーを割り当てられ、非選択タブの閉じるボタンはポインターを重ねたときに表示されます。オンラインのみの動画はダウンロード後に Quick Look で再生します。",
+  "notesUrl": "https://github.com/yahright/downloads/releases/tag/insightflow-v0.10.64",
+  "notes": "- ペイン下部のソート表示で、いつもの並び順との違いがわかるようになりました。保存した既定と違うときだけ、太字とオレンジ色の線で強調します。昇順と降順が逆の場合も対象です。\n- 表示にマウスを重ねると、現在と既定の並び順を見比べられます。そのペインで Alt+S（初期設定）を押すと既定に戻ります。並び順が自動で変わることはありません。\n\n- The sort label at the bottom of each pane now turns bold and gains an amber line when the order differs from your saved default, even if only the direction has changed.\n- Hover over the label to compare the current and default sort orders. Press Alt+S (default shortcut) in that pane to restore your usual order. The indicator never reorders files on its own.\n\n前の Mac 版から、フォルダーツリーと内蔵ターミナルも加わりました。",
   "notesHistory": [
+    {
+      "version": "0.10.64",
+      "notes": "- ペイン下部のソート表示で、いつもの並び順との違いがわかるようになりました。保存した既定と違うときだけ、太字とオレンジ色の線で強調します。昇順と降順が逆の場合も対象です。\n- 表示にマウスを重ねると、現在と既定の並び順を見比べられます。そのペインで Alt+S（初期設定）を押すと既定に戻ります。並び順が自動で変わることはありません。\n\n- The sort label at the bottom of each pane now turns bold and gains an amber line when the order differs from your saved default, even if only the direction has changed.\n- Hover over the label to compare the current and default sort orders. Press Alt+S (default shortcut) in that pane to restore your usual order. The indicator never reorders files on its own.\n\n前の Mac 版から、フォルダーツリーと内蔵ターミナルも加わりました。",
+      "publishedAtUtc": "2026-12-16T02:51:52Z"
+    },
     {
       "version": "0.10.61",
       "notes": "- AIチャットを独立したウィンドウに切り離し、会話や入力を保ったまま本体に戻せます。\n- ディスク使用量の「AIに相談」から走査結果を引き継げます。送信内容を確認し、AIが示した候補を一覧で確認してから、ごみ箱への移動を選べます。\n\nDetach AI Chat into a separate window and dock it again with the conversation and draft intact. Ask AI about Disk Usage, inspect the data before sending, and review suggested files before moving them to Trash.\n\nmacOS 0.10.57 以降の変更も含まれます。お気に入り一覧からファンクションキーを割り当てられ、非選択タブの閉じるボタンはポインターを重ねたときに表示されます。オンラインのみの動画はダウンロード後に Quick Look で再生します。",
@@ -49,16 +54,16 @@
     {
       "platform": "osx-arm64",
       "kind": "app-zip",
-      "url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.61/InsightFlow-0.10.61-osx-arm64-app.zip",
-      "sha256": "be74c25aeed107781a0989621fb822750fe21e1a14589923da4a0df5b757dee5",
-      "size": 104557667
+      "url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.64/InsightFlow-0.10.64-osx-arm64-app.zip",
+      "sha256": "5a052b40337789bb2800801a75f33ef504e800e411acdfdcda6ec2b399276fb9",
+      "size": 105557137
     },
     {
       "platform": "osx-arm64",
       "kind": "dmg",
-      "url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.61/InsightFlow-0.10.61-osx-arm64.dmg",
-      "sha256": "bd1c6ce078bb55a524c9428055f9457c0323831187fc58711b5e3cebc7a8e381",
-      "size": 113652459
+      "url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.64/InsightFlow-0.10.64-osx-arm64.dmg",
+      "sha256": "84d882ddd3b05c5ad9c5e8ed719515ddf50567044033fe6ea7d13c79495203ff",
+      "size": 114649737
     }
   ]
 }

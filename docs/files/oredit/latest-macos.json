@@ -1,19 +1,19 @@
 {
     "product": "oredit",
     "platform": "macos",
-    "version": "0.1.79",
+    "version": "0.1.80",
     "channel": "beta",
-    "source_sha": "cda20481ca4c077293786d985a91d30436368993",
-    "release_url": "https://github.com/yahright/downloads/releases/tag/oredit-v0.1.79",
-    "published_at": "2026-12-12T21:56:53Z",
+    "source_sha": "696beaf06c7f04704f405bdf1615c38bccf3e9d2",
+    "release_url": "https://github.com/yahright/downloads/releases/tag/oredit-v0.1.80",
+    "published_at": "2026-12-16T02:51:52Z",
     "assets": [
         {
             "architecture": "arm64",
-            "url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.79/oredit-0.1.79-macos-arm64.zip",
-            "bytes": 4699783,
-            "sha256": "00b925f9a5bde1f995016d4ab3e671f2cbe7286d0bcbc9eb30245a5d67b46309",
+            "url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.80/oredit-0.1.80-macos-arm64.zip",
+            "bytes": 4699832,
+            "sha256": "260ea5c73d30736cbd47e36b6ae7d62cca7dede8ce78ca6d496c7b3ef4b3fb18",
             "type": "zip"
         }
     ],
-    "notes": "oredit 0.1.79 macOS beta\n\nJSONの構造表示をサイドバーから文書領域に移しました。JSONファイルを開くと、本文上部に「テキスト」と「JSON構造」の切り替えが表示されます。最初はテキストで開き、構造表示を選ぶとツリーと詳細を確認できます。\n\n.json、.jsonl、.ndjson と JSONPath の出力が対象です。「ツール」→「データ」からも切り替えられます。CSVやJSONLへの変換結果の概要は、出力先のタブのステータスバーに表示します。\n\nApple Silicon（arm64）搭載のMac、macOS 13以降に対応します。手動インストールにはDMG、アプリ内更新にはZIPを使用します。アプリはDeveloper ID署名・Apple公証済みです。Intel Mac向けの最終universal版は0.1.48です。\n\nGrep結果の保存確認、Markdown Live、キーワード設定の読み込みに関する自動試験には既知の未解決項目があります。\n"
+    "notes": "oredit 0.1.80 macOS beta\n\n- 日本語などを含む大きなファイルで、文字列検索の直後やファイル先頭に戻ったときに、一致箇所の背景色と行番号の強調が消える問題を修正しました。\n\nApple Silicon（arm64）搭載のMac、macOS 13以降に対応します。手動インストールにはDMG、アプリ内更新にはZIPを使用します。アプリはDeveloper ID署名・Apple公証済みです。Intel Mac向けの最終universal版は0.1.48です。\n\nGrep結果の保存確認、Markdown Live、キーワード設定の読み込みに関する自動試験には既知の未解決項目があります。\n"
 }
