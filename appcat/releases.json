@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-16T02:50:00.483Z",
+  "generated_at": "2026-12-16T02:50:56.790Z",
   "releases": [
     {
       "tag_name": "symmanager-v0.1.2",
@@ -48,7 +48,7 @@
     },
     {
       "tag_name": "appcat-v0.4.40",
-      "name": "AppCat 0.4.40 (Windows)",
+      "name": "AppCat 0.4.40 (Windows / macOS)",
       "published_at": "2026-12-15T21:58:23Z",
       "draft": false,
       "prerelease": false,
@@ -620,7 +620,7 @@
     },
     {
       "tag_name": "stask-v2.0.4",
-      "name": "Stask 2.0.4 Beta (Windows x64)",
+      "name": "Stask 2.0.4 Beta (Windows x64 / macOS arm64)",
       "published_at": "2026-12-14T01:42:39Z",
       "draft": false,
       "prerelease": true,
@@ -664,7 +664,7 @@
     },
     {
       "tag_name": "reposynctool-v0.29.45",
-      "name": "RepoSyncTool 0.29.45 (Windows beta)",
+      "name": "RepoSyncTool 0.29.45 Beta (Windows / macOS)",
       "published_at": "2026-12-14T08:30:40Z",
       "draft": false,
       "prerelease": true,
@@ -800,7 +800,7 @@
     },
     {
       "tag_name": "oredit-v0.1.80",
-      "name": "oredit 0.1.80 Windows beta",
+      "name": "oredit 0.1.80 beta (Windows / macOS)",
       "published_at": "2026-12-14T06:41:52Z",
       "draft": false,
       "prerelease": true,
