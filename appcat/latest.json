@@ -1,39 +1,39 @@
 {
   "schema": 1,
-  "version": "0.4.40",
-  "released_at": "2026-12-16T02:51:52Z",
-  "release_tag": "appcat-v0.4.40",
-  "source_commit": "203291ee600a9c31bfea1f387c52478f874e8b84",
+  "version": "0.4.41",
+  "released_at": "2026-12-16T22:37:50Z",
+  "release_tag": "appcat-v0.4.41",
+  "source_commit": "e67889e780c6ef690dc481d1222059ecec6c7d76",
   "artifacts": [
     {
       "os": "darwin",
       "arch": "amd64",
-      "url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.40/appcat-0.4.40-darwin-amd64.zip",
-      "sha256": "cdcdea2f37945e165d069b02f699cb27208d0f058f53d7c97a37840e14efafbf",
-      "size": 5633298
+      "url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.41/appcat-0.4.41-darwin-amd64.zip",
+      "sha256": "bb7028215e012537f3f5098179c73a4e2bae6cbe0795ace49356d95242046a98",
+      "size": 5681278
     },
     {
       "os": "darwin",
       "arch": "arm64",
-      "url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.40/appcat-0.4.40-darwin-arm64.zip",
-      "sha256": "e06aa33b2ec396c2611d2a15192a1deadb9ad65be1e32aed452b4dbdeef1a868",
-      "size": 4996622
+      "url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.41/appcat-0.4.41-darwin-arm64.zip",
+      "sha256": "2b7776ca3f59fa79fc7619274bf05064c06e17a2ff7072bf7a72f96b8b32f21c",
+      "size": 5040045
     }
   ],
   "apps": [
     {
       "os": "darwin",
       "arch": "arm64",
-      "url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.40/AppCat-0.4.40-macos-arm64.zip",
-      "sha256": "6e10a83af80f77a7813552de46718acf7400c62e3672f7812b3f815897010ee8",
-      "size": 32201456
+      "url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.41/AppCat-0.4.41-macos-arm64.zip",
+      "sha256": "b7e8d52d5f8213c53c02db548ee5d6a394b15948931056862c900091507d5bc5",
+      "size": 32247642
     },
     {
       "os": "darwin",
       "arch": "amd64",
-      "url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.40/AppCat-0.4.40-macos-amd64.zip",
-      "sha256": "e52b7e5de1ea321aeb1f3b0d3a3760ad50648a6484a27f2fae04bbb5fb610a95",
-      "size": 33442436
+      "url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.41/AppCat-0.4.41-macos-amd64.zip",
+      "sha256": "aee8374be563eac0ff158fda579ca89579ed8cb6fedb9c891dc2f86ffca9fa83",
+      "size": 33490695
     }
   ]
 }
