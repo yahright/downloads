@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-16T02:49:26.163Z",
+  "generated_at": "2026-12-16T02:50:00.483Z",
   "releases": [
     {
       "tag_name": "symmanager-v0.1.2",
@@ -53,6 +53,46 @@
       "draft": false,
       "prerelease": false,
       "assets": [
+        {
+          "name": "appcat-0.4.40-darwin-amd64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.40/appcat-0.4.40-darwin-amd64.zip",
+          "size": 5633298
+        },
+        {
+          "name": "appcat-0.4.40-darwin-amd64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.40/appcat-0.4.40-darwin-amd64.zip.sha256",
+          "size": 97
+        },
+        {
+          "name": "appcat-0.4.40-darwin-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.40/appcat-0.4.40-darwin-arm64.zip",
+          "size": 4996622
+        },
+        {
+          "name": "appcat-0.4.40-darwin-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.40/appcat-0.4.40-darwin-arm64.zip.sha256",
+          "size": 97
+        },
+        {
+          "name": "AppCat-0.4.40-macos-amd64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.40/AppCat-0.4.40-macos-amd64.zip",
+          "size": 33442436
+        },
+        {
+          "name": "AppCat-0.4.40-macos-amd64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.40/AppCat-0.4.40-macos-amd64.zip.sha256",
+          "size": 96
+        },
+        {
+          "name": "AppCat-0.4.40-macos-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.40/AppCat-0.4.40-macos-arm64.zip",
+          "size": 32201456
+        },
+        {
+          "name": "AppCat-0.4.40-macos-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.40/AppCat-0.4.40-macos-arm64.zip.sha256",
+          "size": 96
+        },
         {
           "name": "appcat-0.4.40-windows-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.40/appcat-0.4.40-windows-amd64.zip",
@@ -589,6 +629,16 @@
           "name": "BUILD-INFO.json",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.0.4/BUILD-INFO.json",
           "size": 297
+        },
+        {
+          "name": "Stask-2.0.4-macos-arm64.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.0.4/Stask-2.0.4-macos-arm64.dmg",
+          "size": 36489178
+        },
+        {
+          "name": "Stask-2.0.4-macos-arm64.dmg.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.0.4/Stask-2.0.4-macos-arm64.dmg.sha256",
+          "size": 94
         },
         {
           "name": "Stask-2.0.4-windows-x64-setup.exe",
