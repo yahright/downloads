@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-16T02:51:52Z",
+  "generated_at": "2026-12-16T21:03:11Z",
   "packages": [
     {
       "id": "deckstudio",
@@ -1219,6 +1219,42 @@
           "entry": "Aulies.Editor.exe",
           "version_kind": "pe",
           "version_field": "ProductVersion"
+        }
+      ]
+    },
+    {
+      "id": "disk-space-guard",
+      "name": "Disk Space Guard",
+      "type": "gui",
+      "kind": "app",
+      "description": "Windows の G ドライブの空きを監視。開発用ビルドと配布 ZIP の世代管理に対応。初期状態は監視のみ。.NET 10 Desktop Runtime が必要です。未ログイン時の監視には同梱の Install.ps1 でサービス登録が必要です。",
+      "latest": "1.2.0",
+      "artifacts": [
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "version": "1.2.0",
+          "kind": "zip",
+          "url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.2.0/DiskSpaceGuard-1.2.0-win-arm64-portable.zip",
+          "sha256": "f7d46809600b471fea1ce12945d1cdf96943da18b27e73544a285398d2349533",
+          "size": 164062,
+          "strip_components": 0,
+          "entry": "DiskSpaceGuard.exe",
+          "version_kind": "pe",
+          "version_field": "FileVersion"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "version": "1.2.0",
+          "kind": "zip",
+          "url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.2.0/DiskSpaceGuard-1.2.0-win-x64-portable.zip",
+          "sha256": "b73d016449365733acbdcb17fdbfdd632604a8827496b96d53fdc6064e6eb4b6",
+          "size": 176497,
+          "strip_components": 0,
+          "entry": "DiskSpaceGuard.exe",
+          "version_kind": "pe",
+          "version_field": "FileVersion"
         }
       ]
     }
