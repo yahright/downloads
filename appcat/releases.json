@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-15T23:36:34.164Z",
+  "generated_at": "2026-12-16T02:48:44.316Z",
   "releases": [
     {
       "tag_name": "symmanager-v0.1.2",
@@ -274,6 +274,26 @@
       "draft": false,
       "prerelease": true,
       "assets": [
+        {
+          "name": "DeckStudio-0.17.1-macos-arm64-app.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.17.1/DeckStudio-0.17.1-macos-arm64-app.zip",
+          "size": 28687408
+        },
+        {
+          "name": "DeckStudio-0.17.1-macos-arm64-app.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.17.1/DeckStudio-0.17.1-macos-arm64-app.zip.sha256",
+          "size": 104
+        },
+        {
+          "name": "DeckStudio-0.17.1-macos-arm64.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.17.1/DeckStudio-0.17.1-macos-arm64.dmg",
+          "size": 31880893
+        },
+        {
+          "name": "DeckStudio-0.17.1-macos-arm64.dmg.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.17.1/DeckStudio-0.17.1-macos-arm64.dmg.sha256",
+          "size": 100
+        },
         {
           "name": "DeckStudio-0.17.1-win-arm64-portable.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.17.1/DeckStudio-0.17.1-win-arm64-portable.zip",
@@ -599,6 +619,26 @@
       "draft": false,
       "prerelease": true,
       "assets": [
+        {
+          "name": "RepoSyncTool-0.29.45-osx-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.45/RepoSyncTool-0.29.45-osx-arm64.zip",
+          "size": 49706182
+        },
+        {
+          "name": "RepoSyncTool-0.29.45-osx-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.45/RepoSyncTool-0.29.45-osx-arm64.zip.sha256",
+          "size": 101
+        },
+        {
+          "name": "RepoSyncTool-0.29.45-osx-x64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.45/RepoSyncTool-0.29.45-osx-x64.zip",
+          "size": 55423451
+        },
+        {
+          "name": "RepoSyncTool-0.29.45-osx-x64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.45/RepoSyncTool-0.29.45-osx-x64.zip.sha256",
+          "size": 99
+        },
         {
           "name": "RepoSyncTool-0.29.45-win-arm64-portable.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.45/RepoSyncTool-0.29.45-win-arm64-portable.zip",
