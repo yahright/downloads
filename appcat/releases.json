@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-16T10:28:18.583Z",
+  "generated_at": "2026-12-16T21:03:30.652Z",
   "releases": [
     {
       "tag_name": "stask-v1.39.0",
@@ -29,6 +29,35 @@
           "name": "Stask-1.39.0-android.aab.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v1.39.0/Stask-1.39.0-android.aab.sha256",
           "size": 91
+        }
+      ]
+    },
+    {
+      "tag_name": "disk-space-guard-v1.2.0",
+      "name": "Disk Space Guard 1.2.0 (Windows)",
+      "published_at": "2026-12-16T21:02:53Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "DiskSpaceGuard-1.2.0-win-arm64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.2.0/DiskSpaceGuard-1.2.0-win-arm64-portable.zip",
+          "size": 164062
+        },
+        {
+          "name": "DiskSpaceGuard-1.2.0-win-arm64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.2.0/DiskSpaceGuard-1.2.0-win-arm64-portable.zip.sha256",
+          "size": 111
+        },
+        {
+          "name": "DiskSpaceGuard-1.2.0-win-x64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.2.0/DiskSpaceGuard-1.2.0-win-x64-portable.zip",
+          "size": 176497
+        },
+        {
+          "name": "DiskSpaceGuard-1.2.0-win-x64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.2.0/DiskSpaceGuard-1.2.0-win-x64-portable.zip.sha256",
+          "size": 109
         }
       ]
     },
