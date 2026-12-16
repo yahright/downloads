@@ -1,8 +1,27 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-16T02:52:29.227Z",
+  "generated_at": "2026-12-16T04:00:58.170Z",
   "releases": [
+    {
+      "tag_name": "logmonitor-v0.29.0",
+      "name": "LogMonitor 0.29.0 (Windows Beta)",
+      "published_at": "2026-12-16T04:00:29Z",
+      "draft": false,
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "LogMonitor-0.29.0-x64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/logmonitor-v0.29.0/LogMonitor-0.29.0-x64.zip",
+          "size": 1507221
+        },
+        {
+          "name": "LogMonitor-0.29.0-x64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/logmonitor-v0.29.0/LogMonitor-0.29.0-x64.zip.sha256",
+          "size": 93
+        }
+      ]
+    },
     {
       "tag_name": "symmanager-v0.1.2",
       "name": "SymManager 0.1.2 (Windows)",
