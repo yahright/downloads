@@ -1,9 +1,14 @@
 {
-  "version": "0.10.64",
+  "version": "0.10.65",
   "channel": "Beta",
-  "notesUrl": "https://github.com/yahright/downloads/releases/tag/insightflow-v0.10.64",
-  "notes": "- ペイン下部のソート表示で、いつもの並び順との違いがわかるようになりました。保存した既定と違うときだけ、太字とオレンジ色の線で強調します。昇順と降順が逆の場合も対象です。\n- 表示にマウスを重ねると、現在と既定の並び順を見比べられます。そのペインで Alt+S（初期設定）を押すと既定に戻ります。並び順が自動で変わることはありません。\n\n- The sort label at the bottom of each pane now turns bold and gains an amber line when the order differs from your saved default, even if only the direction has changed.\n- Hover over the label to compare the current and default sort orders. Press Alt+S (default shortcut) in that pane to restore your usual order. The indicator never reorders files on its own.\n\n前の Mac 版から、フォルダーツリーと内蔵ターミナルも加わりました。",
+  "notesUrl": "https://github.com/yahright/downloads/releases/tag/insightflow-v0.10.65",
+  "notes": "- 2件のマーク、または左右ペインの同名ファイルから外部ツールで差分を表示できます。3者マージにも対応しました。\n- 標準ツールの oremerge は別途インストールしてください。「設定 → 統合 → 差分・マージ」で他のツールも選べます。\n- 日本語・英語のヘルプと設定索引を更新しました。\n\n- Compare two marked items or matching files across panes in an external tool. Three-way merge is also supported.\n- Install oremerge separately to use the default tool, or choose another under Settings → Integrations → Diff and Merge.\n- Updated the Japanese and English guides and settings index.",
   "notesHistory": [
+    {
+      "version": "0.10.65",
+      "notes": "- 2件のマーク、または左右ペインの同名ファイルから外部ツールで差分を表示できます。3者マージにも対応しました。\n- 標準ツールの oremerge は別途インストールしてください。「設定 → 統合 → 差分・マージ」で他のツールも選べます。\n- 日本語・英語のヘルプと設定索引を更新しました。\n\n- Compare two marked items or matching files across panes in an external tool. Three-way merge is also supported.\n- Install oremerge separately to use the default tool, or choose another under Settings → Integrations → Diff and Merge.\n- Updated the Japanese and English guides and settings index.",
+      "publishedAtUtc": "2026-12-17T09:02:34Z"
+    },
     {
       "version": "0.10.64",
       "notes": "- ペイン下部のソート表示で、いつもの並び順との違いがわかるようになりました。保存した既定と違うときだけ、太字とオレンジ色の線で強調します。昇順と降順が逆の場合も対象です。\n- 表示にマウスを重ねると、現在と既定の並び順を見比べられます。そのペインで Alt+S（初期設定）を押すと既定に戻ります。並び順が自動で変わることはありません。\n\n- The sort label at the bottom of each pane now turns bold and gains an amber line when the order differs from your saved default, even if only the direction has changed.\n- Hover over the label to compare the current and default sort orders. Press Alt+S (default shortcut) in that pane to restore your usual order. The indicator never reorders files on its own.\n\n前の Mac 版から、フォルダーツリーと内蔵ターミナルも加わりました。",
@@ -54,16 +59,16 @@
     {
       "platform": "osx-arm64",
       "kind": "app-zip",
-      "url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.64/InsightFlow-0.10.64-osx-arm64-app.zip",
-      "sha256": "5a052b40337789bb2800801a75f33ef504e800e411acdfdcda6ec2b399276fb9",
-      "size": 105557137
+      "url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.65/InsightFlow-0.10.65-osx-arm64-app.zip",
+      "sha256": "9382598200d6040d3197060c34bde2e000690b01b8353f980f2a5760c1d37f95",
+      "size": 105590548
     },
     {
       "platform": "osx-arm64",
       "kind": "dmg",
-      "url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.64/InsightFlow-0.10.64-osx-arm64.dmg",
-      "sha256": "84d882ddd3b05c5ad9c5e8ed719515ddf50567044033fe6ea7d13c79495203ff",
-      "size": 114649737
+      "url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.65/InsightFlow-0.10.65-osx-arm64.dmg",
+      "sha256": "be0d31ad983c2859fa09b6ad4fc6c126f0d80a30d68c2bdaeba53162a7aae42e",
+      "size": 114698430
     }
   ]
 }
