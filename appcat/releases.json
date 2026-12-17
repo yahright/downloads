@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-17T11:21:36.151Z",
+  "generated_at": "2026-12-17T12:15:09.395Z",
   "releases": [
     {
       "tag_name": "appcat-v0.4.43",
@@ -138,6 +138,35 @@
           "name": "appcat-0.4.42-windows-arm64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.42/appcat-0.4.42-windows-arm64.zip.sha256",
           "size": 99
+        }
+      ]
+    },
+    {
+      "tag_name": "svolti-v0.2.0",
+      "name": "Svolti 0.2.0",
+      "published_at": "2026-12-17T12:05:47Z",
+      "draft": false,
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "Svolti-0.2.0-macos-arm64-app.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/svolti-v0.2.0/Svolti-0.2.0-macos-arm64-app.zip",
+          "size": 40804227
+        },
+        {
+          "name": "Svolti-0.2.0-macos-arm64-app.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/svolti-v0.2.0/Svolti-0.2.0-macos-arm64-app.zip.sha256",
+          "size": 99
+        },
+        {
+          "name": "Svolti-0.2.0-macos-arm64.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/svolti-v0.2.0/Svolti-0.2.0-macos-arm64.dmg",
+          "size": 44823254
+        },
+        {
+          "name": "Svolti-0.2.0-macos-arm64.dmg.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/svolti-v0.2.0/Svolti-0.2.0-macos-arm64.dmg.sha256",
+          "size": 95
         }
       ]
     },
@@ -360,6 +389,35 @@
           "name": "InsightFlow-0.10.65-win-x64-portable.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.65/InsightFlow-0.10.65-win-x64-portable.zip.sha256",
           "size": 108
+        }
+      ]
+    },
+    {
+      "tag_name": "aiworkview-v0.1.5",
+      "name": "AI Work View 0.1.5 Beta",
+      "published_at": "2026-12-17T12:14:41Z",
+      "draft": false,
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "AIWorkView-0.1.5-windows-x64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.5/AIWorkView-0.1.5-windows-x64.zip",
+          "size": 24100976
+        },
+        {
+          "name": "AIWorkView-0.1.5-windows-x64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.5/AIWorkView-0.1.5-windows-x64.zip.sha256",
+          "size": 100
+        },
+        {
+          "name": "AIWorkView-mac-arm64-0.1.5.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.5/AIWorkView-mac-arm64-0.1.5.zip",
+          "size": 29979635
+        },
+        {
+          "name": "AIWorkView-mac-arm64-0.1.5.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.5/AIWorkView-mac-arm64-0.1.5.zip.sha256",
+          "size": 97
         }
       ]
     },
