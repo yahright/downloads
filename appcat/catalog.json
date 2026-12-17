@@ -1030,7 +1030,7 @@
       "id": "reposynctool",
       "name": "RepoSyncTool",
       "type": "gui",
-      "latest": "0.29.46",
+      "latest": "0.29.47",
       "detect": {
         "darwin": {
           "bundle_id": "com.yahright.reposynctool"
@@ -1069,11 +1069,11 @@
         {
           "os": "windows",
           "arch": "arm64",
-          "version": "0.29.46",
+          "version": "0.29.47",
           "kind": "zip",
-          "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.46/RepoSyncTool-0.29.46-win-arm64-portable.zip",
-          "sha256": "c288cd2af12d7cd39fb9803684ccdb0e7ca2529621ff75d44794efbc729f5ee2",
-          "size": 49637117,
+          "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.47/RepoSyncTool-0.29.47-win-arm64-portable.zip",
+          "sha256": "f4851b739660133d657cf43f52a88cba5b3da6ec8a6b620e5edbdca2d4392026",
+          "size": 51141393,
           "strip_components": 0,
           "entry": "RepoSyncTool.exe",
           "version_kind": "pe",
@@ -1082,11 +1082,11 @@
         {
           "os": "windows",
           "arch": "amd64",
-          "version": "0.29.46",
+          "version": "0.29.47",
           "kind": "zip",
-          "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.46/RepoSyncTool-0.29.46-win-x64-portable.zip",
-          "sha256": "2ddcba2117ad1e9dfee2d84a9fe9397294c79afaa105992e457832596843d2d0",
-          "size": 51918233,
+          "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.47/RepoSyncTool-0.29.47-win-x64-portable.zip",
+          "sha256": "b97df63b715adcc82cd8001ec1eaa37af351fc8da877693575980bbda7d03a47",
+          "size": 53537189,
           "strip_components": 0,
           "entry": "RepoSyncTool.exe",
           "version_kind": "pe",
