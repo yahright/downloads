@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-17T20:51:11.044Z",
+  "generated_at": "2026-12-17T23:11:46.075Z",
   "releases": [
     {
       "tag_name": "appcat-v0.4.43",
@@ -340,6 +340,35 @@
           "name": "LogMonitor-0.33.0-x64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/logmonitor-v0.33.0/LogMonitor-0.33.0-x64.zip.sha256",
           "size": 93
+        }
+      ]
+    },
+    {
+      "tag_name": "insightflow-v0.10.66",
+      "name": "InsightFlow 0.10.66",
+      "published_at": "2026-12-17T23:10:58Z",
+      "draft": false,
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "InsightFlow-0.10.66-osx-arm64-app.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.66/InsightFlow-0.10.66-osx-arm64-app.zip",
+          "size": 105657841
+        },
+        {
+          "name": "InsightFlow-0.10.66-osx-arm64-app.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.66/InsightFlow-0.10.66-osx-arm64-app.zip.sha256",
+          "size": 104
+        },
+        {
+          "name": "InsightFlow-0.10.66-osx-arm64.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.66/InsightFlow-0.10.66-osx-arm64.dmg",
+          "size": 114391069
+        },
+        {
+          "name": "InsightFlow-0.10.66-osx-arm64.dmg.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.66/InsightFlow-0.10.66-osx-arm64.dmg.sha256",
+          "size": 100
         }
       ]
     },
