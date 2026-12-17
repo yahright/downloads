@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-17T08:59:17.255Z",
+  "generated_at": "2026-12-17T09:01:34.924Z",
   "releases": [
     {
       "tag_name": "appcat-v0.4.42",
-      "name": "AppCat 0.4.42 (Windows)",
+      "name": "AppCat 0.4.42",
       "published_at": "2026-12-17T01:05:37Z",
       "draft": false,
       "prerelease": false,
