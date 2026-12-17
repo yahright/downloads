@@ -1,22 +1,22 @@
 {
-  "version": "0.1.0",
+  "version": "0.2.0",
   "channel": "Beta",
-  "notesUrl": "https://github.com/yahright/downloads/releases/tag/svolti-v0.1.0",
-  "notes": "- Initial public macOS release\n- Local music library search, playback, and playlists\n- FLAC, WAV, AIFF, MP3, M4A, Ogg, Opus, WavPack, APE, and CUE support",
+  "notesUrl": "https://github.com/yahright/downloads/releases/tag/svolti-v0.2.0",
+  "notes": "- 検索の作り直し: 空白区切りの AND、`\"...\"` の完全一致、`-語` の除外、`項目:値` と `year:N-M` の指定。ジャンル・作曲者・コメントも検索対象に\n- 選んだ曲のファイルの有無を確かめ、見つからない曲をライブラリから外せるように\n- AI アシスタントからライブラリとプレイリストを操作できる MCP サーバー `svolti-mcp` を追加\n- 右クリックメニュー・ドロップダウン・ツールチップなどがウィンドウの外まで表示されるように\n- 長時間再生の音切れを調べるための再生ログを記録\n- CPU やメモリが逼迫しているときの音切れを抑制（先読みを 2 秒から 12 秒に、先読み領域をメモリに固定）\n- 再生ログに出力の途切れ・過負荷・アプリの版（開発版は git の位置）を記録\n- macOS の既定の出力先を変えたときに追従するように\n- 再生待ち（Up Next）で再生中の印が 1 つだけ出るように\n- プレイリストと再生待ちでも検索の絞り込みが効くように\n- ホバー中の行の追従と、グループ見出しの高さを修正\n- ウィンドウのリサイズ中の表示崩れを修正（MoltenVK 1.4.2 に固定）\n- ダイアログ・表のセル・ラベルの配置崩れを修正\n- 外部からのライブラリ変更を検知したときに落ちることがある不具合を修正\n- 新しい版で更新されたライブラリを開いたとき、黙って終了せず理由を表示するように",
   "downloads": [
     {
       "platform": "osx-arm64",
       "kind": "app-zip",
-      "url": "https://github.com/yahright/downloads/releases/download/svolti-v0.1.0/Svolti-0.1.0-macos-arm64-app.zip",
-      "sha256": "2728c1a0dedda745e14bfa95464c8db5bd151f6800fb3e1cf8358514b03a5e9b",
-      "size": 39879954
+      "url": "https://github.com/yahright/downloads/releases/download/svolti-v0.2.0/Svolti-0.2.0-macos-arm64-app.zip",
+      "sha256": "3f51ffe3b68693f458cfc935ea51a85074190c7f32658039fabc36f40fecbe2c",
+      "size": 40804227
     },
     {
       "platform": "osx-arm64",
       "kind": "dmg",
-      "url": "https://github.com/yahright/downloads/releases/download/svolti-v0.1.0/Svolti-0.1.0-macos-arm64.dmg",
-      "sha256": "76a066f14ddd4b4cae0b350f12f18715b4e1b22e321bcf7ae9f9096b9a6df8e9",
-      "size": 43773696
+      "url": "https://github.com/yahright/downloads/releases/download/svolti-v0.2.0/Svolti-0.2.0-macos-arm64.dmg",
+      "sha256": "16810ea2cf8559d90f858494853c48373dde19a796388aff7508f73f3b7ae08a",
+      "size": 44823254
     }
   ]
 }
