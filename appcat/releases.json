@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-17T08:58:43.656Z",
+  "generated_at": "2026-12-17T08:59:17.255Z",
   "releases": [
     {
       "tag_name": "appcat-v0.4.42",
@@ -74,7 +74,7 @@
     },
     {
       "tag_name": "reposynctool-v0.29.46",
-      "name": "RepoSyncTool 0.29.46 (Windows beta)",
+      "name": "RepoSyncTool 0.29.46 Beta (Windows / macOS)",
       "published_at": "2026-12-17T05:56:17Z",
       "draft": false,
       "prerelease": true,
