@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-18T21:05:31.469Z",
+  "generated_at": "2026-12-18T21:07:03.740Z",
   "releases": [
     {
       "tag_name": "stask-v1.40.0",
@@ -48,6 +48,35 @@
           "name": "Fukatoi-1.4.0-android-universal.apk.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v1.4.0/Fukatoi-1.4.0-android-universal.apk.sha256",
           "size": 102
+        }
+      ]
+    },
+    {
+      "tag_name": "flashcard-v1.0.2",
+      "name": "GeniusFlashCards 1.0.2 (Android)",
+      "published_at": "2026-12-18T21:06:15Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "appcat-backup-v1.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/flashcard-v1.0.2/appcat-backup-v1.json",
+          "size": 84
+        },
+        {
+          "name": "GeniusFlashCards-1.0.2-android-universal.apk",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/flashcard-v1.0.2/GeniusFlashCards-1.0.2-android-universal.apk",
+          "size": 173701408
+        },
+        {
+          "name": "GeniusFlashCards-1.0.2-android-universal.apk.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/flashcard-v1.0.2/GeniusFlashCards-1.0.2-android-universal.apk.sha256",
+          "size": 111
+        },
+        {
+          "name": "icon.png",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/flashcard-v1.0.2/icon.png",
+          "size": 35608
         }
       ]
     },
