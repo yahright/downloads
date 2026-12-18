@@ -1,9 +1,14 @@
 {
-  "version": "0.10.67",
+  "version": "0.10.68",
   "channel": "Beta",
   "notesUrl": "",
-  "notes": "- Record published InsightFlow 0.10.66 macOS Beta (I-0267)\n- Show right-click menus in Japanese\n- Assign a program or script to a function key from the file list\n- Offer Shift+F and Ctrl+F keys when assigning a file to a function key",
+  "notes": "- Require file-level build evidence for disk cleanup and recheck before deletion (I-0257)\n- Toggle the embedded terminal without stopping shells and restart individual tabs (I-0260)\n- Show a Finder-style cloud mark for cloud-only files and folders on macOS (I-0258)\n- Color function keys one at a time\n- Merge feature/cloud-only-marker (I-0258)\n- Merge remote-tracking branch 'origin/feature/fkey-color' into release/0.10.68\n- Merge remote-tracking branch 'origin/feature/terminal-toggle' into release/0.10.68\n- Merge remote-tracking branch 'origin/codex/verified-build-outputs' into release/0.10.68\n- Do not treat Windows drive roots as unsafe in build output evidence (I-0257)",
   "notesHistory": [
+    {
+      "version": "0.10.68",
+      "notes": "- Require file-level build evidence for disk cleanup and recheck before deletion (I-0257)\n- Toggle the embedded terminal without stopping shells and restart individual tabs (I-0260)\n- Show a Finder-style cloud mark for cloud-only files and folders on macOS (I-0258)\n- Color function keys one at a time\n- Merge feature/cloud-only-marker (I-0258)\n- Merge remote-tracking branch 'origin/feature/fkey-color' into release/0.10.68\n- Merge remote-tracking branch 'origin/feature/terminal-toggle' into release/0.10.68\n- Merge remote-tracking branch 'origin/codex/verified-build-outputs' into release/0.10.68\n- Do not treat Windows drive roots as unsafe in build output evidence (I-0257)",
+      "publishedAtUtc": "2026-12-18T03:06:49Z"
+    },
     {
       "version": "0.10.67",
       "notes": "- Record published InsightFlow 0.10.66 macOS Beta (I-0267)\n- Show right-click menus in Japanese\n- Assign a program or script to a function key from the file list\n- Offer Shift+F and Ctrl+F keys when assigning a file to a function key",
@@ -39,16 +44,16 @@
     {
       "platform": "win-x64",
       "kind": "portable-zip",
-      "url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.67/InsightFlow-0.10.67-win-x64-portable.zip",
-      "sha256": "015280572e90a76c24b16f899831ecd9b6d6859cb7f6329275fc3a02688846fd",
-      "size": 112172067
+      "url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.68/InsightFlow-0.10.68-win-x64-portable.zip",
+      "sha256": "5ef3577c9af3f91458490e3fa7e2b0db386af619af84871518ab91c7aa8fee34",
+      "size": 112181404
     },
     {
       "platform": "win-arm64",
       "kind": "portable-zip",
-      "url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.67/InsightFlow-0.10.67-win-arm64-portable.zip",
-      "sha256": "c5fcf0ecffea36d888a74388ba5d72881dc7ae14553f57fd9fe08a67aa6d6fa0",
-      "size": 108519394
+      "url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.68/InsightFlow-0.10.68-win-arm64-portable.zip",
+      "sha256": "d23ec29ff87cc3062801f725196745d7ea60077f0f311190c96b8a96ea9d8767",
+      "size": 108528717
     }
   ]
 }
