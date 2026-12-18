@@ -333,6 +333,38 @@
       ]
     },
     {
+      "id": "commit-margin",
+      "name": "Commit Margin for Visual Studio",
+      "type": "gui",
+      "description": "Visual Studio用。エディタで最新コミットの変更行を表示する拡張（ダウンロード専用）",
+      "latest": "0.1.0",
+      "download_only": true,
+      "artifacts": [
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "kind": "vsix",
+          "url": "https://github.com/yahright/downloads/releases/download/commit-margin-v0.1.0/CommitMargin.VS-0.1.0.vsix",
+          "sha256": "8bfb427ae01838d3f7d3ea9d2cb07cede27cc5cce00e8e4be5e40303cb501d65",
+          "size": 31362,
+          "strip_components": 0,
+          "entry": "CommitMargin.VS-0.1.0.vsix",
+          "version": "0.1.0"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "kind": "vsix",
+          "url": "https://github.com/yahright/downloads/releases/download/commit-margin-v0.1.0/CommitMargin.VS-0.1.0.vsix",
+          "sha256": "8bfb427ae01838d3f7d3ea9d2cb07cede27cc5cce00e8e4be5e40303cb501d65",
+          "size": 31362,
+          "strip_components": 0,
+          "entry": "CommitMargin.VS-0.1.0.vsix",
+          "version": "0.1.0"
+        }
+      ]
+    },
+    {
       "id": "sgrep",
       "name": "Sgrep CLI",
       "type": "cli",
