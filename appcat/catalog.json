@@ -1328,6 +1328,7 @@
   "kinds": {
     "autoapprover": "vscode",
     "codemap": "vscode",
+    "commit-margin": "visualstudio",
     "oremp": "vscode",
     "specmap": "vscode",
     "vc6syncext": "visualstudio"
