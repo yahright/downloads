@@ -1,19 +1,19 @@
 {
     "product": "oredit",
     "platform": "macos",
-    "version": "0.1.80",
+    "version": "0.1.81",
     "channel": "beta",
-    "source_sha": "696beaf06c7f04704f405bdf1615c38bccf3e9d2",
-    "release_url": "https://github.com/yahright/downloads/releases/tag/oredit-v0.1.80",
-    "published_at": "2026-12-16T02:51:52Z",
+    "source_sha": "89054f234be47571cd073aff289a52615f8bd3c7",
+    "release_url": "https://github.com/yahright/downloads/releases/tag/oredit-v0.1.81",
+    "published_at": "2026-12-18T11:49:36Z",
     "assets": [
         {
             "architecture": "arm64",
-            "url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.80/oredit-0.1.80-macos-arm64.zip",
-            "bytes": 4699832,
-            "sha256": "260ea5c73d30736cbd47e36b6ae7d62cca7dede8ce78ca6d496c7b3ef4b3fb18",
+            "url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.81/oredit-0.1.81-macos-arm64.zip",
+            "bytes": 4708538,
+            "sha256": "4530e33f69f1bc96f60294f32071b3e063961332338433d0c17dcddf36d74563",
             "type": "zip"
         }
     ],
-    "notes": "oredit 0.1.80 macOS beta\n\n- 日本語などを含む大きなファイルで、文字列検索の直後やファイル先頭に戻ったときに、一致箇所の背景色と行番号の強調が消える問題を修正しました。\n\nApple Silicon（arm64）搭載のMac、macOS 13以降に対応します。手動インストールにはDMG、アプリ内更新にはZIPを使用します。アプリはDeveloper ID署名・Apple公証済みです。Intel Mac向けの最終universal版は0.1.48です。\n\nGrep結果の保存確認、Markdown Live、キーワード設定の読み込みに関する自動試験には既知の未解決項目があります。\n"
+    "notes": "oredit 0.1.81 macOS beta\n\nMarkdownを整形した見た目のまま印刷できるようになりました。Markdownのタブを「閲覧」または「ライブ編集」で表示しているときは、印刷と印刷プレビューが、見出し・リスト・表・コード・引用・画像・Mermaid図を画面と同じように整形して出力します。\n\n- 白地のライト配色で印刷します。文字サイズは印刷設定に従います。\n- 見出しがページの最後に取り残されないようにページを分けます。画像と図は用紙に収まるよう縮小します。\n- ソース表示のとき、および「選択範囲だけ」を印刷するときは、従来どおりテキストとして印刷します。\n- 閲覧表示で、リスト項目が画面の最上行になったときに行頭の記号が消える問題を修正しました。\n\nApple Silicon（arm64）搭載のMac、macOS 13以降に対応します。手動インストールにはDMG、アプリ内更新にはZIPを使用します。アプリはDeveloper ID署名・Apple公証済みです。Intel Mac向けの最終universal版は0.1.48です。\n\n印刷ダイアログの画面操作と実プリンターでの確認は未実施です。Grep結果の保存確認、Markdown Liveに関する自動試験には既知の未解決項目があります。\n"
 }
