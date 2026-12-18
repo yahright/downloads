@@ -1,0 +1,20 @@
+{
+  "version": "0.1.0",
+  "channel": "Beta",
+  "tag": "commit-margin-v0.1.0",
+  "releaseDateUtc": "2026-12-18T02:41:30Z",
+  "notesUrl": "https://github.com/yahright/downloads/releases/tag/commit-margin-v0.1.0",
+  "sourceCommit": "5b47a9e378fef1478b97b9b5c1a7be4f20e4a97f",
+  "downloads": [
+    {
+      "product": "Commit Margin for Visual Studio",
+      "component": "vs2022",
+      "platform": "win32-x64-arm64",
+      "kind": "vs-vsix",
+      "version": "0.1.0",
+      "url": "https://github.com/yahright/downloads/releases/download/commit-margin-v0.1.0/CommitMargin.VS-0.1.0.vsix",
+      "sha256": "8bfb427ae01838d3f7d3ea9d2cb07cede27cc5cce00e8e4be5e40303cb501d65",
+      "size": 31362
+    }
+  ]
+}
