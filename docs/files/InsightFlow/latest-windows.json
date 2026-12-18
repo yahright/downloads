@@ -1,9 +1,14 @@
 {
-  "version": "0.10.69",
+  "version": "0.10.70",
   "channel": "Beta",
   "notesUrl": "",
-  "notes": "- 決まった送り先へキー1つで送れます。フォルダーを右クリック →「送り先としてファンクションキーに登録」。ファイルを選んでキーを押すと、確認なしで上書きコピーします。\n- 別の PC の InsightFlow へも送れます。受け取る側で 設定 → リモート の「受け取りを許可するフォルダー」を決めてください。使用中のファイルは .old に改名して置き換えます。\n- アップデート後の最初の起動で、新しい機能を紹介するようにしました。\n\n- Send to a fixed destination with one key: right-click a folder and choose Assign as Send Destination to Function Key, then select files and press the key.\n- Send to InsightFlow on another PC once it lists Receive folders under Settings → Remote. Files in use are renamed to .old and replaced.\n- After an update, the first startup introduces the new features.",
+  "notes": "- Windows Server 2016（x64）で Ctrl+Alt+T を押すと、内蔵ターミナルが同梱の WinPTY を自動で使います。追加の設定は不要です。Server 2016 実機での動作は確認中です。\n- ファンクションキーの色が文字の周囲だけに付く問題を修正し、キー全体に色が付くようにしました。\n\n- On Windows Server 2016 (x64), press Ctrl+Alt+T to open the embedded terminal using the bundled WinPTY. No extra setup is needed. Testing on Server 2016 itself is still pending.\n- Function key colors now fill the entire key background.",
   "notesHistory": [
+    {
+      "version": "0.10.70",
+      "notes": "- Windows Server 2016（x64）で Ctrl+Alt+T を押すと、内蔵ターミナルが同梱の WinPTY を自動で使います。追加の設定は不要です。Server 2016 実機での動作は確認中です。\n- ファンクションキーの色が文字の周囲だけに付く問題を修正し、キー全体に色が付くようにしました。\n\n- On Windows Server 2016 (x64), press Ctrl+Alt+T to open the embedded terminal using the bundled WinPTY. No extra setup is needed. Testing on Server 2016 itself is still pending.\n- Function key colors now fill the entire key background.",
+      "publishedAtUtc": "2026-12-18T07:30:27Z"
+    },
     {
       "version": "0.10.69",
       "notes": "- 決まった送り先へキー1つで送れます。フォルダーを右クリック →「送り先としてファンクションキーに登録」。ファイルを選んでキーを押すと、確認なしで上書きコピーします。\n- 別の PC の InsightFlow へも送れます。受け取る側で 設定 → リモート の「受け取りを許可するフォルダー」を決めてください。使用中のファイルは .old に改名して置き換えます。\n- アップデート後の最初の起動で、新しい機能を紹介するようにしました。\n\n- Send to a fixed destination with one key: right-click a folder and choose Assign as Send Destination to Function Key, then select files and press the key.\n- Send to InsightFlow on another PC once it lists Receive folders under Settings → Remote. Files in use are renamed to .old and replaced.\n- After an update, the first startup introduces the new features.",
@@ -49,16 +54,16 @@
     {
       "platform": "win-x64",
       "kind": "portable-zip",
-      "url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.69/InsightFlow-0.10.69-win-x64-portable.zip",
-      "sha256": "fca9eba9dde497841c4c9d4b37e6b8593f264eba67c480e63c130dfc58be0fab",
-      "size": 112197333
+      "url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.70/InsightFlow-0.10.70-win-x64-portable.zip",
+      "sha256": "df67b1f9b34ddbe2fce1f2eb77029e1c21079105812c34ad055a383524bf903f",
+      "size": 112679524
     },
     {
       "platform": "win-arm64",
       "kind": "portable-zip",
-      "url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.69/InsightFlow-0.10.69-win-arm64-portable.zip",
-      "sha256": "244dd0944defe67319f36666519c0bcb74e920c728dc61e4f5db0eae411f8d57",
-      "size": 108544677
+      "url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.70/InsightFlow-0.10.70-win-arm64-portable.zip",
+      "sha256": "f6d4223fbee8c1a283c4cdd64d4f92a4f44117711e1023495484ad193297f638",
+      "size": 108547908
     }
   ]
 }
