@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-18T07:31:43.472Z",
+  "generated_at": "2026-12-18T11:50:04.878Z",
   "releases": [
     {
       "tag_name": "fukatoi-v1.4.0",
@@ -19,6 +19,35 @@
           "name": "Fukatoi-1.4.0-android-universal.apk.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v1.4.0/Fukatoi-1.4.0-android-universal.apk.sha256",
           "size": 102
+        }
+      ]
+    },
+    {
+      "tag_name": "oredit-v0.1.81",
+      "name": "oredit 0.1.81 macOS beta",
+      "published_at": "2026-12-18T11:49:36Z",
+      "draft": false,
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "oredit-0.1.81-macos-arm64.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.81/oredit-0.1.81-macos-arm64.dmg",
+          "size": 5022577
+        },
+        {
+          "name": "oredit-0.1.81-macos-arm64.dmg.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.81/oredit-0.1.81-macos-arm64.dmg.sha256",
+          "size": 96
+        },
+        {
+          "name": "oredit-0.1.81-macos-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.81/oredit-0.1.81-macos-arm64.zip",
+          "size": 4708538
+        },
+        {
+          "name": "oredit-0.1.81-macos-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.81/oredit-0.1.81-macos-arm64.zip.sha256",
+          "size": 96
         }
       ]
     },
