@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-18T00:34:31Z",
+  "generated_at": "2026-12-18T19:30:38Z",
   "packages": [
     {
       "id": "deckstudio",
@@ -733,7 +733,7 @@
       "name": "AI Work View",
       "type": "gui",
       "description": "Claude Code・Codex などの作業状況と利用枠をまとめて表示（常駐）",
-      "latest": "0.1.6",
+      "latest": "0.1.7",
       "detect": {
         "darwin": {
           "bundle_id": "local.nz.AIWorkView"
@@ -746,11 +746,12 @@
         {
           "os": "darwin",
           "arch": "arm64",
-          "version": "0.1.6",
+          "min_os": "26.0",
+          "version": "0.1.7",
           "kind": "zip",
-          "url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.6/AIWorkView-mac-arm64-0.1.6.zip",
-          "sha256": "d17987569a7d3be069079aa5f5314f661a65e53b35416766c05cab648605352f",
-          "size": 30216618,
+          "url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.7/AIWorkView-mac-arm64-0.1.7.zip",
+          "sha256": "04095c10650eb8ce9484e9fc93a05645b03d84598a24fa02fe1a33dc45eae9c4",
+          "size": 30203276,
           "strip_components": 0,
           "entry": "AI Work View.app",
           "version_kind": "plist",
