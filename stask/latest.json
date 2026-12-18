@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "1.39.0",
-  "build": 45,
-  "releasedAt": "2026-12-16",
-  "notesUrl": "https://github.com/yahright/downloads/releases/tag/stask-v1.39.0",
-  "notes": "Android版の「タスク追加」ウィジェットから専用シートが開き、すぐに入力できます。「保存」またはキーボードの完了キーでInboxへ追加し、ホーム画面に戻ります。",
+  "version": "1.40.0",
+  "build": 46,
+  "releasedAt": "2026-12-19",
+  "notesUrl": "https://github.com/yahright/downloads/releases/tag/stask-v1.40.0",
+  "notes": "Androidの「タスク追加」ウィジェットは、同期が有効なら本体を開かずに保存直後から同期します。入れ先・期限・通知の指定と、今日の通知時刻の選択にも対応しました。",
   "minSupported": "1.0.0",
   "artifacts": [
     {
       "platform": "android-arm64",
       "kind": "apk",
-      "url": "https://github.com/yahright/downloads/releases/download/stask-v1.39.0/Stask-1.39.0-android-arm64.apk",
-      "sha256": "6b0e97e80bbbbdee780279880b8fb829e851e530d15733877d45364ff9886967",
-      "size": 31099400,
+      "url": "https://github.com/yahright/downloads/releases/download/stask-v1.40.0/Stask-1.40.0-android-arm64.apk",
+      "sha256": "c0447bd51eb1180223356d2dcf116e0f019d71828a71b05b83bc367ecd1057f8",
+      "size": 31099440,
       "os": "android",
       "arch": "arm64"
     }
