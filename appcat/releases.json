@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-18T03:08:37.508Z",
+  "generated_at": "2026-12-18T04:35:57.603Z",
   "releases": [
     {
       "tag_name": "fukatoi-v1.4.0",
@@ -19,6 +19,35 @@
           "name": "Fukatoi-1.4.0-android-universal.apk.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v1.4.0/Fukatoi-1.4.0-android-universal.apk.sha256",
           "size": 102
+        }
+      ]
+    },
+    {
+      "tag_name": "insightflow-v0.10.69",
+      "name": "InsightFlow 0.10.69",
+      "published_at": "2026-12-18T04:35:07Z",
+      "draft": false,
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "InsightFlow-0.10.69-win-arm64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.69/InsightFlow-0.10.69-win-arm64-portable.zip",
+          "size": 108544677
+        },
+        {
+          "name": "InsightFlow-0.10.69-win-arm64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.69/InsightFlow-0.10.69-win-arm64-portable.zip.sha256",
+          "size": 110
+        },
+        {
+          "name": "InsightFlow-0.10.69-win-x64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.69/InsightFlow-0.10.69-win-x64-portable.zip",
+          "size": 112197333
+        },
+        {
+          "name": "InsightFlow-0.10.69-win-x64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.69/InsightFlow-0.10.69-win-x64-portable.zip.sha256",
+          "size": 108
         }
       ]
     },
