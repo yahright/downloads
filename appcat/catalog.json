@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-16T21:03:11Z",
+  "generated_at": "2026-12-18T00:34:31Z",
   "packages": [
     {
       "id": "deckstudio",
@@ -966,6 +966,49 @@
           "size": 31992876,
           "strip_components": 0,
           "entry": "acros.exe",
+          "version_kind": "pe",
+          "version_field": "FileVersion"
+        }
+      ]
+    },
+    {
+      "id": "orebin",
+      "name": "Orebin",
+      "type": "gui",
+      "description": "バイナリを読み取り専用で16進表示し、PE・ELF・Mach-O の構造やシンボルの一致を調べます。GUI と CLI を同梱。",
+      "category": "development",
+      "tags": [
+        "バイナリエディタ",
+        "16進表示",
+        "シンボル",
+        "PDB",
+        "DWARF"
+      ],
+      "latest": "0.1.0",
+      "artifacts": [
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "version": "0.1.0",
+          "kind": "zip",
+          "url": "https://github.com/yahright/downloads/releases/download/orebin-v0.1.0/orebin-0.1.0-windows-x64.zip",
+          "sha256": "63eb22197d2c131a24dae7758613f690fc88eb66655a44feead71a3110a131c7",
+          "size": 22811111,
+          "strip_components": 0,
+          "entry": "orebin_gui.exe",
+          "version_kind": "pe",
+          "version_field": "FileVersion"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "version": "0.1.0",
+          "kind": "zip",
+          "url": "https://github.com/yahright/downloads/releases/download/orebin-v0.1.0/orebin-0.1.0-windows-arm64.zip",
+          "sha256": "8198c2768f6d60d3821e0a5dbaf4dcb5d6e249195e094062afa84fd4466f4943",
+          "size": 22620961,
+          "strip_components": 0,
+          "entry": "orebin_gui.exe",
           "version_kind": "pe",
           "version_field": "FileVersion"
         }
