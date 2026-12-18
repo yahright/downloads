@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-18T11:50:04.878Z",
+  "generated_at": "2026-12-18T19:30:57.292Z",
   "releases": [
     {
       "tag_name": "fukatoi-v1.4.0",
@@ -202,6 +202,35 @@
           "name": "CommitMargin.VS-0.1.0.vsix.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/commit-margin-v0.1.0/CommitMargin.VS-0.1.0.vsix.sha256",
           "size": 93
+        }
+      ]
+    },
+    {
+      "tag_name": "aiworkview-v0.1.7",
+      "name": "AI Work View 0.1.7 Beta",
+      "published_at": "2026-12-18T19:30:22Z",
+      "draft": false,
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "AIWorkView-mac-arm64-0.1.7.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.7/AIWorkView-mac-arm64-0.1.7.dmg",
+          "size": 34456882
+        },
+        {
+          "name": "AIWorkView-mac-arm64-0.1.7.dmg.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.7/AIWorkView-mac-arm64-0.1.7.dmg.sha256",
+          "size": 97
+        },
+        {
+          "name": "AIWorkView-mac-arm64-0.1.7.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.7/AIWorkView-mac-arm64-0.1.7.zip",
+          "size": 30203276
+        },
+        {
+          "name": "AIWorkView-mac-arm64-0.1.7.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.7/AIWorkView-mac-arm64-0.1.7.zip.sha256",
+          "size": 97
         }
       ]
     },
