@@ -1,9 +1,14 @@
 {
-  "version": "0.10.66",
+  "version": "0.10.71",
   "channel": "Beta",
-  "notesUrl": "https://github.com/yahright/downloads/releases/tag/insightflow-v0.10.66",
-  "notes": "- D キーだけでは削除しないようにしました。ごみ箱への移動は Shift+D、完全削除は ⌘+Shift+D（または Shift+Delete）です。うっかり D を押したあと、いつもの Enter で削除が確定してしまう事故を防ぎます。\n- これまでの設定をお使いの場合、キー割り当ては変わりません。「設定 → 入力 → キー割り当て」の「D 単独では削除しない」をオンにすると切り替わります。オフに戻すと以前の割り当てに戻ります。\n\n- Bare D no longer deletes. Shift+D moves to Trash; Cmd+Shift+D (or Shift+Delete) deletes permanently, so a stray D followed by the usual Enter can't remove files.\n- Existing key settings are unchanged. Turn on \"Don't delete with D alone\" under Settings → Input → Key Bindings to switch; turn it off to go back.\n\nWindows の公開版は 0.10.65 を維持します。",
+  "notesUrl": "https://github.com/yahright/downloads/releases/tag/insightflow-v0.10.71",
+  "notes": "InsightFlow 0.10.71 for macOS Apple Silicon (Beta)\n\n- ファンクションキーに実行ファイルを登録するとき、作業フォルダーを固定するか、実行時のアクティブなペインにするかを選べるようになりました。\n- ファイル一覧から実行ファイルやスクリプトをファンクションキーに割り当てられます。Shift+F・Ctrl+F のキーも選べます。\n- フォルダーを右クリック →「送り先としてファンクションキーに登録」で、選んだファイルをキー1つでそのフォルダーへ送れます。同じ名前のファイルは確認なしで上書きします。\n- ファンクションキーの色は、ラベルだけでなくキー全体に表示されます。\n- 名前列に Finder と同じ雲マークを表示し、クラウドにだけあるファイルとフォルダーを見分けられます。\n- アップデート後の初回起動で、新機能を1回だけ紹介します。\n- ディスク使用量の掃除は、ビルドで作られたと記録のあるファイルだけを対象にし、削除の直前に再確認します。\n- JIS 配列の Mac で「+」キーをお気に入りに追加できない問題を修正しました。\n\nWindows の公開版は 0.10.70 を維持します。\n\n- Function keys can now take a file's working folder: a fixed folder, or the active pane at run time, when you assign a runnable file.\n- Assign programs and scripts to function keys from the file list. Shift+F and Ctrl+F are offered as well.\n- Right-click a folder and choose Assign as Send Destination to Function Key. Select files and press the key to copy them there; files with the same name are replaced without a prompt.\n- Function key colors fill the whole key, not just the label.\n- Cloud-only files and folders show the same cloud mark as Finder in the name column.\n- A short What's New dialog appears once after an update.\n- Disk Usage cleanup only targets files with a recorded build origin, and rechecks each file before deleting it.\n- Fixed \"+\" not adding a favorite on Mac JIS keyboards.\n\nThe Windows public release stays at 0.10.70.",
   "notesHistory": [
+    {
+      "version": "0.10.71",
+      "notes": "InsightFlow 0.10.71 for macOS Apple Silicon (Beta)\n\n- ファンクションキーに実行ファイルを登録するとき、作業フォルダーを固定するか、実行時のアクティブなペインにするかを選べるようになりました。\n- ファイル一覧から実行ファイルやスクリプトをファンクションキーに割り当てられます。Shift+F・Ctrl+F のキーも選べます。\n- フォルダーを右クリック →「送り先としてファンクションキーに登録」で、選んだファイルをキー1つでそのフォルダーへ送れます。同じ名前のファイルは確認なしで上書きします。\n- ファンクションキーの色は、ラベルだけでなくキー全体に表示されます。\n- 名前列に Finder と同じ雲マークを表示し、クラウドにだけあるファイルとフォルダーを見分けられます。\n- アップデート後の初回起動で、新機能を1回だけ紹介します。\n- ディスク使用量の掃除は、ビルドで作られたと記録のあるファイルだけを対象にし、削除の直前に再確認します。\n- JIS 配列の Mac で「+」キーをお気に入りに追加できない問題を修正しました。\n\nWindows の公開版は 0.10.70 を維持します。\n\n- Function keys can now take a file's working folder: a fixed folder, or the active pane at run time, when you assign a runnable file.\n- Assign programs and scripts to function keys from the file list. Shift+F and Ctrl+F are offered as well.\n- Right-click a folder and choose Assign as Send Destination to Function Key. Select files and press the key to copy them there; files with the same name are replaced without a prompt.\n- Function key colors fill the whole key, not just the label.\n- Cloud-only files and folders show the same cloud mark as Finder in the name column.\n- A short What's New dialog appears once after an update.\n- Disk Usage cleanup only targets files with a recorded build origin, and rechecks each file before deleting it.\n- Fixed \"+\" not adding a favorite on Mac JIS keyboards.\n\nThe Windows public release stays at 0.10.70.",
+      "publishedAtUtc": "2026-12-19T20:05:53Z"
+    },
     {
       "version": "0.10.66",
       "notes": "- D キーだけでは削除しないようにしました。ごみ箱への移動は Shift+D、完全削除は ⌘+Shift+D（または Shift+Delete）です。うっかり D を押したあと、いつもの Enter で削除が確定してしまう事故を防ぎます。\n- これまでの設定をお使いの場合、キー割り当ては変わりません。「設定 → 入力 → キー割り当て」の「D 単独では削除しない」をオンにすると切り替わります。オフに戻すと以前の割り当てに戻ります。\n\n- Bare D no longer deletes. Shift+D moves to Trash; Cmd+Shift+D (or Shift+Delete) deletes permanently, so a stray D followed by the usual Enter can't remove files.\n- Existing key settings are unchanged. Turn on \"Don't delete with D alone\" under Settings → Input → Key Bindings to switch; turn it off to go back.\n\nWindows の公開版は 0.10.65 を維持します。",
@@ -64,16 +69,16 @@
     {
       "platform": "osx-arm64",
       "kind": "app-zip",
-      "url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.66/InsightFlow-0.10.66-osx-arm64-app.zip",
-      "sha256": "96ea237f7e132ebefc84ca19c3008d7a112b123f252a4cd57289c67b037e4e9e",
-      "size": 105657841
+      "url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.71/InsightFlow-0.10.71-osx-arm64-app.zip",
+      "sha256": "feb63b1fcda25dd4ebc5d776d9f20270d98b972c38dc21c1c926cb28d9c4ef50",
+      "size": 105640348
     },
     {
       "platform": "osx-arm64",
       "kind": "dmg",
-      "url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.66/InsightFlow-0.10.66-osx-arm64.dmg",
-      "sha256": "ce7c6e81090bdc85297d9540e9e553024557c4fc28941c6905c00fa54fc646a3",
-      "size": 114391069
+      "url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.71/InsightFlow-0.10.71-osx-arm64.dmg",
+      "sha256": "e1532dfaffadabb47c141277c51fa153274de567dcd7aa4489e2fa6ea6aa0605",
+      "size": 114757248
     }
   ]
 }
