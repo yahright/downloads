@@ -1,8 +1,37 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-19T19:56:49.315Z",
+  "generated_at": "2026-12-20T01:18:18.776Z",
   "releases": [
+    {
+      "tag_name": "xshare-v0.1.0",
+      "name": "XShare 0.1.0",
+      "published_at": "2026-12-20T01:17:47Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "xshare-0.1.0-android-arm64.apk",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/xshare-v0.1.0/xshare-0.1.0-android-arm64.apk",
+          "size": 13040738
+        },
+        {
+          "name": "xshare-0.1.0-android-arm64.apk.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/xshare-v0.1.0/xshare-0.1.0-android-arm64.apk.sha256",
+          "size": 97
+        },
+        {
+          "name": "xshare-0.1.0-macos-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/xshare-v0.1.0/xshare-0.1.0-macos-arm64.zip",
+          "size": 5605920
+        },
+        {
+          "name": "xshare-0.1.0-macos-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/xshare-v0.1.0/xshare-0.1.0-macos-arm64.zip.sha256",
+          "size": 95
+        }
+      ]
+    },
     {
       "tag_name": "stask-v1.40.0",
       "name": "Stask 1.40.0（Android）",
