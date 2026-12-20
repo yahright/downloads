@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-20T08:10:41.397Z",
+  "generated_at": "2026-12-20T08:13:08.772Z",
   "releases": [
     {
       "tag_name": "xshare-v0.1.2",
@@ -58,6 +58,64 @@
           "name": "xshare-0.1.1-macos-arm64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/xshare-v0.1.1/xshare-0.1.1-macos-arm64.zip.sha256",
           "size": 95
+        }
+      ]
+    },
+    {
+      "tag_name": "mytimerapp-v1.3.0",
+      "name": "MyTimerApp 1.3.0",
+      "published_at": "2026-12-20T08:12:46Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "appcat-backup-v1.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/mytimerapp-v1.3.0/appcat-backup-v1.json",
+          "size": 81
+        },
+        {
+          "name": "icon.png",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/mytimerapp-v1.3.0/icon.png",
+          "size": 45753
+        },
+        {
+          "name": "MyTimerApp-1.3.0-android-universal.apk",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/mytimerapp-v1.3.0/MyTimerApp-1.3.0-android-universal.apk",
+          "size": 69306529
+        },
+        {
+          "name": "MyTimerApp-1.3.0-android-universal.apk.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/mytimerapp-v1.3.0/MyTimerApp-1.3.0-android-universal.apk.sha256",
+          "size": 105
+        }
+      ]
+    },
+    {
+      "tag_name": "fukatoi-v1.5.0",
+      "name": "Fukatoi 1.5.0",
+      "published_at": "2026-12-20T08:12:37Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "appcat-backup-v1.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v1.5.0/appcat-backup-v1.json",
+          "size": 78
+        },
+        {
+          "name": "Fukatoi-1.5.0-android-universal.apk",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v1.5.0/Fukatoi-1.5.0-android-universal.apk",
+          "size": 69706095
+        },
+        {
+          "name": "Fukatoi-1.5.0-android-universal.apk.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v1.5.0/Fukatoi-1.5.0-android-universal.apk.sha256",
+          "size": 102
+        },
+        {
+          "name": "icon.png",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v1.5.0/icon.png",
+          "size": 28353
         }
       ]
     },
