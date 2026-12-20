@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-20T01:18:14Z",
+  "generated_at": "2026-12-20T01:40:04Z",
   "packages": [
     {
       "id": "deckstudio",
@@ -1339,7 +1339,7 @@
       "name": "XShare",
       "type": "gui",
       "description": "近くの端末と同じ Wi-Fi でファイルを直接送受信",
-      "latest": "0.1.0",
+      "latest": "0.1.1",
       "detect": {
         "darwin": {
           "bundle_id": "local.xshare.mac"
@@ -1353,11 +1353,11 @@
           "os": "darwin",
           "arch": "arm64",
           "min_os": "14.0",
-          "version": "0.1.0",
+          "version": "0.1.1",
           "kind": "zip",
-          "url": "https://github.com/yahright/downloads/releases/download/xshare-v0.1.0/xshare-0.1.0-macos-arm64.zip",
-          "sha256": "e77648ef65960e457e80efe23bbf7d7bc81802a5f8dd1f0b5450b1ed5edac5c4",
-          "size": 5605920,
+          "url": "https://github.com/yahright/downloads/releases/download/xshare-v0.1.1/xshare-0.1.1-macos-arm64.zip",
+          "sha256": "014b771547728c81339ad2a790de0b2aaa1f770b42cb5cc96278c21c002a746c",
+          "size": 5648157,
           "strip_components": 0,
           "entry": "xshare.app",
           "version_kind": "plist",
