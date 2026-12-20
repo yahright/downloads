@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-20T06:27:42.213Z",
+  "generated_at": "2026-12-20T06:42:27.881Z",
   "releases": [
     {
       "tag_name": "xshare-v0.1.2",
@@ -111,6 +111,45 @@
           "name": "icon.png",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-android-v0.1.5/icon.png",
           "size": 48233
+        }
+      ]
+    },
+    {
+      "tag_name": "aiworkview-v0.1.8",
+      "name": "AI Work View 0.1.8 Beta",
+      "published_at": "2026-12-20T06:41:56Z",
+      "draft": false,
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "AIWorkView-0.1.8-windows-x64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.8/AIWorkView-0.1.8-windows-x64.zip",
+          "size": 24321862
+        },
+        {
+          "name": "AIWorkView-0.1.8-windows-x64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.8/AIWorkView-0.1.8-windows-x64.zip.sha256",
+          "size": 99
+        },
+        {
+          "name": "AIWorkView-mac-arm64-0.1.8.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.8/AIWorkView-mac-arm64-0.1.8.dmg",
+          "size": 34406564
+        },
+        {
+          "name": "AIWorkView-mac-arm64-0.1.8.dmg.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.8/AIWorkView-mac-arm64-0.1.8.dmg.sha256",
+          "size": 97
+        },
+        {
+          "name": "AIWorkView-mac-arm64-0.1.8.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.8/AIWorkView-mac-arm64-0.1.8.zip",
+          "size": 30288399
+        },
+        {
+          "name": "AIWorkView-mac-arm64-0.1.8.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.8/AIWorkView-mac-arm64-0.1.8.zip.sha256",
+          "size": 97
         }
       ]
     },
