@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-20T12:59:27Z",
+  "generated_at": "2026-12-20T21:37:22Z",
   "packages": [
     {
       "id": "deckstudio",
@@ -1370,7 +1370,7 @@
       "name": "OreCam",
       "type": "gui",
       "description": "画面やウィンドウを録画し、PC 音とマイクの音声を収録",
-      "latest": "0.3.1",
+      "latest": "0.3.2",
       "detect": {
         "darwin": {
           "bundle_id": "io.github.yahright.orecam"
@@ -1384,11 +1384,11 @@
           "os": "darwin",
           "arch": "arm64",
           "min_os": "13.0",
-          "version": "0.3.1",
+          "version": "0.3.2",
           "kind": "zip",
-          "url": "https://github.com/yahright/downloads/releases/download/orecam-v0.3.1/OreCam-0.3.1-macos-arm64.zip",
-          "sha256": "8cbdb363d84823301e5a7c5d07884a739f44cfbf00b089c929ac2057798c0912",
-          "size": 26638779,
+          "url": "https://github.com/yahright/downloads/releases/download/orecam-v0.3.2/OreCam-0.3.2-macos-arm64.zip",
+          "sha256": "165fbf830bb0e42df28a2663f96d1060470ecf124f4ff5fdc228fbc91b8481b3",
+          "size": 26642539,
           "strip_components": 0,
           "entry": "OreCam.app",
           "version_kind": "plist",

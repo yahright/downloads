@@ -1,10 +1,15 @@
 {
-  "version": "0.3.1",
+  "version": "0.3.2",
   "channel": "Stable",
   "minimumMacOS": "13.0",
-  "notesUrl": "https://github.com/yahright/downloads/releases/tag/orecam-v0.3.1",
-  "notes": "PC 音とマイクの音量メーターを追加しました。録画中や6秒間の「音声テスト」で、それぞれの音量を色と数値で確認できます。音声をミックスするときも個別に表示します。",
+  "notesUrl": "https://github.com/yahright/downloads/releases/tag/orecam-v0.3.2",
+  "notes": "録画前から PC 音とマイクの音量を自動で確認できます。6秒の制限をなくしました。待機中の音声は保存せず、画面を閉じたり最小化したりすると計測を停止します。",
   "notesHistory": [
+    {
+      "version": "0.3.2",
+      "notes": "録画前から PC 音とマイクの音量を自動で確認できます。6秒の制限をなくしました。待機中の音声は保存せず、画面を閉じたり最小化したりすると計測を停止します。",
+      "publishedAtUtc": "2026-12-20T21:35:55Z"
+    },
     {
       "version": "0.3.1",
       "notes": "PC 音とマイクの音量メーターを追加しました。録画中や6秒間の「音声テスト」で、それぞれの音量を色と数値で確認できます。音声をミックスするときも個別に表示します。",
@@ -20,16 +25,16 @@
     {
       "platform": "osx-arm64",
       "kind": "app-zip",
-      "url": "https://github.com/yahright/downloads/releases/download/orecam-v0.3.1/OreCam-0.3.1-macos-arm64.zip",
-      "sha256": "8cbdb363d84823301e5a7c5d07884a739f44cfbf00b089c929ac2057798c0912",
-      "size": 26638779
+      "url": "https://github.com/yahright/downloads/releases/download/orecam-v0.3.2/OreCam-0.3.2-macos-arm64.zip",
+      "sha256": "165fbf830bb0e42df28a2663f96d1060470ecf124f4ff5fdc228fbc91b8481b3",
+      "size": 26642539
     },
     {
       "platform": "osx-arm64",
       "kind": "dmg",
-      "url": "https://github.com/yahright/downloads/releases/download/orecam-v0.3.1/OreCam-0.3.1.dmg",
-      "sha256": "942f6dca2efd1cc62f404f1259450738ecd4dcba384616fb86ee5ba6d3cc3e3c",
-      "size": 29833385
+      "url": "https://github.com/yahright/downloads/releases/download/orecam-v0.3.2/OreCam-0.3.2.dmg",
+      "sha256": "f8206811d5d7f4f44ad4272ddd190de2757c9923b61beea10032701ca8385655",
+      "size": 29804817
     }
   ]
 }
