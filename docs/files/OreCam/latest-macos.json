@@ -1,10 +1,15 @@
 {
-  "version": "0.3.0",
+  "version": "0.3.1",
   "channel": "Stable",
   "minimumMacOS": "13.0",
-  "notesUrl": "https://github.com/yahright/downloads/releases/tag/orecam-v0.3.0",
-  "notes": "録画画面で PC 音とマイクの状態を確認し、機器名を押して切り替えられます。6秒間の入力テストと、マイクがオフのときや入力が途絶えたときのお知らせを追加しました。",
+  "notesUrl": "https://github.com/yahright/downloads/releases/tag/orecam-v0.3.1",
+  "notes": "PC 音とマイクの音量メーターを追加しました。録画中や6秒間の「音声テスト」で、それぞれの音量を色と数値で確認できます。音声をミックスするときも個別に表示します。",
   "notesHistory": [
+    {
+      "version": "0.3.1",
+      "notes": "PC 音とマイクの音量メーターを追加しました。録画中や6秒間の「音声テスト」で、それぞれの音量を色と数値で確認できます。音声をミックスするときも個別に表示します。",
+      "publishedAtUtc": "2026-12-20T12:58:46Z"
+    },
     {
       "version": "0.3.0",
       "notes": "録画画面で PC 音とマイクの状態を確認し、機器名を押して切り替えられます。6秒間の入力テストと、マイクがオフのときや入力が途絶えたときのお知らせを追加しました。",
@@ -15,16 +20,16 @@
     {
       "platform": "osx-arm64",
       "kind": "app-zip",
-      "url": "https://github.com/yahright/downloads/releases/download/orecam-v0.3.0/OreCam-0.3.0-macos-arm64.zip",
-      "sha256": "915ce88ca60efa00948646c7cc2c14d00f3050c3e80ae2fe617071cc754ca42b",
-      "size": 26635331
+      "url": "https://github.com/yahright/downloads/releases/download/orecam-v0.3.1/OreCam-0.3.1-macos-arm64.zip",
+      "sha256": "8cbdb363d84823301e5a7c5d07884a739f44cfbf00b089c929ac2057798c0912",
+      "size": 26638779
     },
     {
       "platform": "osx-arm64",
       "kind": "dmg",
-      "url": "https://github.com/yahright/downloads/releases/download/orecam-v0.3.0/OreCam-0.3.0.dmg",
-      "sha256": "5039d94ea838c9d99b9222f6fe8797c52192b28865891302950855d9844b1a3a",
-      "size": 29828076
+      "url": "https://github.com/yahright/downloads/releases/download/orecam-v0.3.1/OreCam-0.3.1.dmg",
+      "sha256": "942f6dca2efd1cc62f404f1259450738ecd4dcba384616fb86ee5ba6d3cc3e3c",
+      "size": 29833385
     }
   ]
 }
