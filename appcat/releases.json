@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-20T01:56:52.170Z",
+  "generated_at": "2026-12-20T06:12:22.425Z",
   "releases": [
     {
       "tag_name": "xshare-v0.1.2",
@@ -58,6 +58,35 @@
           "name": "xshare-0.1.1-macos-arm64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/xshare-v0.1.1/xshare-0.1.1-macos-arm64.zip.sha256",
           "size": 95
+        }
+      ]
+    },
+    {
+      "tag_name": "coffeelog-v1.0.3",
+      "name": "CoffeeLog 1.0.3 (Android)",
+      "published_at": "2026-12-20T06:11:23Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "appcat-backup-v1.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/coffeelog-v1.0.3/appcat-backup-v1.json",
+          "size": 84
+        },
+        {
+          "name": "CoffeeLog-1.0.3-android-universal.apk",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/coffeelog-v1.0.3/CoffeeLog-1.0.3-android-universal.apk",
+          "size": 68578402
+        },
+        {
+          "name": "CoffeeLog-1.0.3-android-universal.apk.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/coffeelog-v1.0.3/CoffeeLog-1.0.3-android-universal.apk.sha256",
+          "size": 104
+        },
+        {
+          "name": "icon.png",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/coffeelog-v1.0.3/icon.png",
+          "size": 5276
         }
       ]
     },
