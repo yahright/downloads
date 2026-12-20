@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-20T06:42:08Z",
+  "generated_at": "2026-12-20T12:36:18Z",
   "packages": [
     {
       "id": "deckstudio",
@@ -1362,6 +1362,63 @@
           "entry": "xshare.app",
           "version_kind": "plist",
           "version_field": "CFBundleShortVersionString"
+        }
+      ]
+    },
+    {
+      "id": "orecam",
+      "name": "OreCam",
+      "type": "gui",
+      "description": "画面やウィンドウを録画し、PC 音とマイクの音声を収録",
+      "latest": "0.3.0",
+      "detect": {
+        "darwin": {
+          "bundle_id": "io.github.yahright.orecam"
+        }
+      },
+      "signer": {
+        "darwin_team_id": "529DV36G29"
+      },
+      "artifacts": [
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "min_os": "13.0",
+          "version": "0.3.0",
+          "kind": "zip",
+          "url": "https://github.com/yahright/downloads/releases/download/orecam-v0.3.0/OreCam-0.3.0-macos-arm64.zip",
+          "sha256": "915ce88ca60efa00948646c7cc2c14d00f3050c3e80ae2fe617071cc754ca42b",
+          "size": 26635331,
+          "strip_components": 0,
+          "entry": "OreCam.app",
+          "version_kind": "plist",
+          "version_field": "CFBundleShortVersionString"
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "version": "0.2.0",
+          "kind": "zip",
+          "url": "https://github.com/yahright/downloads/releases/download/orecam-v0.2.0/OreCam-0.2.0-win-x64-portable.zip",
+          "sha256": "9ff83ea948e2ec86d8023a49dce4be736975231ac4d007c1f37a9b9588b00383",
+          "size": 65450440,
+          "strip_components": 0,
+          "entry": "OreCam.exe",
+          "version_kind": "pe",
+          "version_field": "FileVersion"
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "version": "0.2.0",
+          "kind": "zip",
+          "url": "https://github.com/yahright/downloads/releases/download/orecam-v0.2.0/OreCam-0.2.0-win-arm64-portable.zip",
+          "sha256": "263c447148f829c96d22ebcd63634359405c76a0eff19edab81ca868ef99bae1",
+          "size": 60387188,
+          "strip_components": 0,
+          "entry": "OreCam.exe",
+          "version_kind": "pe",
+          "version_field": "FileVersion"
         }
       ]
     }

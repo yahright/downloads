@@ -1,0 +1,30 @@
+{
+  "version": "0.3.0",
+  "channel": "Stable",
+  "minimumMacOS": "13.0",
+  "notesUrl": "https://github.com/yahright/downloads/releases/tag/orecam-v0.3.0",
+  "notes": "録画画面で PC 音とマイクの状態を確認し、機器名を押して切り替えられます。6秒間の入力テストと、マイクがオフのときや入力が途絶えたときのお知らせを追加しました。",
+  "notesHistory": [
+    {
+      "version": "0.3.0",
+      "notes": "録画画面で PC 音とマイクの状態を確認し、機器名を押して切り替えられます。6秒間の入力テストと、マイクがオフのときや入力が途絶えたときのお知らせを追加しました。",
+      "publishedAtUtc": "2026-12-20T12:35:22Z"
+    }
+  ],
+  "downloads": [
+    {
+      "platform": "osx-arm64",
+      "kind": "app-zip",
+      "url": "https://github.com/yahright/downloads/releases/download/orecam-v0.3.0/OreCam-0.3.0-macos-arm64.zip",
+      "sha256": "915ce88ca60efa00948646c7cc2c14d00f3050c3e80ae2fe617071cc754ca42b",
+      "size": 26635331
+    },
+    {
+      "platform": "osx-arm64",
+      "kind": "dmg",
+      "url": "https://github.com/yahright/downloads/releases/download/orecam-v0.3.0/OreCam-0.3.0.dmg",
+      "sha256": "5039d94ea838c9d99b9222f6fe8797c52192b28865891302950855d9844b1a3a",
+      "size": 29828076
+    }
+  ]
+}

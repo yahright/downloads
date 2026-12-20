@@ -1,13 +1,31 @@
 ---
 layout: default
-title: OreCam Windows Preview
+title: OreCam
 ---
 
-# OreCam 0.2.0 Windows Preview
+# OreCam
+
+## macOS 版 0.3.0
+
+Apple Silicon 搭載の Mac（macOS 13 以降）向けです。Developer ID 署名済みで、Apple の公証を取得しています。
+
+**[DMG をダウンロード](https://github.com/yahright/downloads/releases/download/orecam-v0.3.0/OreCam-0.3.0.dmg)** · [SHA-256](https://github.com/yahright/downloads/releases/download/orecam-v0.3.0/OreCam-0.3.0.dmg.sha256)
+
+DMG を開き、OreCam を「アプリケーション」にドラッグしてください。AppCat からは「OreCam」を検索してインストールできます。初回は macOS の画面収録と、マイクを使う場合はマイクのアクセスを許可してください。
+
+### 会議で自分の声も録るには
+
+1. 録画画面で「PC音」と「マイク」を両方オンにします。マイクの初期設定はオフです。機器名を押すと録画前に切り替えられます。スピーカーの変更は Mac 全体に反映されます。
+2. 「入力テスト」を押し、話しながらメーターを確認します。テストは6秒間で、音声は保存されません。
+3. 相手と自分の声を一緒に再生するには「音声をミックスする」を選びます。別トラックで保存すると、プレーヤーによっては片方しか聞こえません。
+
+[アプリの ZIP](https://github.com/yahright/downloads/releases/download/orecam-v0.3.0/OreCam-0.3.0-macos-arm64.zip) · [SHA-256](https://github.com/yahright/downloads/releases/download/orecam-v0.3.0/OreCam-0.3.0-macos-arm64.zip.sha256) · [リリースノート](https://github.com/yahright/downloads/releases/tag/orecam-v0.3.0) · [ダウンロード情報 JSON](latest-macos.json)
+
+## Windows 版 0.2.0 Preview
 
 Windows 11 向けの録画アプリです。WPF の操作画面からディスプレイ、ウィンドウ、音声のみの録画を選び、開始・一時停止・再開・停止を操作できます。
 
-## ダウンロード
+### ダウンロード
 
 | PC | ZIP | 検証用ファイル |
 | --- | --- | --- |
@@ -18,6 +36,6 @@ ZIP を展開して `OreCam.exe` を起動してください。.NET Desktop Runt
 
 [使い方](../../manual/OreCam/windows/) · [リリースノート](https://github.com/yahright/downloads/releases/tag/orecam-v0.2.0) · [ダウンロード情報 JSON](latest-windows.json)
 
-## 以前のバージョン
+### 以前のバージョン
 
 [0.1.0 CLI Preview の配布ファイル](https://github.com/yahright/downloads/releases/tag/orecam-v0.1.0) · [CLI の使い方](../../manual/OreCam/)
