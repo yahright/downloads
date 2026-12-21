@@ -1,9 +1,14 @@
 {
-  "version": "0.10.70",
+  "version": "0.10.72",
   "channel": "Beta",
   "notesUrl": "",
-  "notes": "- Windows Server 2016（x64）で Ctrl+Alt+T を押すと、内蔵ターミナルが同梱の WinPTY を自動で使います。追加の設定は不要です。Server 2016 実機での動作は確認中です。\n- ファンクションキーの色が文字の周囲だけに付く問題を修正し、キー全体に色が付くようにしました。\n\n- On Windows Server 2016 (x64), press Ctrl+Alt+T to open the embedded terminal using the bundled WinPTY. No extra setup is needed. Testing on Server 2016 itself is still pending.\n- Function key colors now fill the entire key background.",
+  "notes": "AppCat 0.4.46 以降で管理している場合は、InsightFlow を終了してから AppCat の「設定だけバックアップ…」で基本設定やお気に入りを保存し、「復元…」で戻せます。接続先・認証情報の専用ファイル、履歴、キャッシュは対象外です。",
   "notesHistory": [
+    {
+      "version": "0.10.72",
+      "notes": "AppCat 0.4.46 以降で管理している場合は、InsightFlow を終了してから AppCat の「設定だけバックアップ…」で基本設定やお気に入りを保存し、「復元…」で戻せます。接続先・認証情報の専用ファイル、履歴、キャッシュは対象外です。",
+      "publishedAtUtc": "2026-12-21T00:55:27Z"
+    },
     {
       "version": "0.10.70",
       "notes": "- Windows Server 2016（x64）で Ctrl+Alt+T を押すと、内蔵ターミナルが同梱の WinPTY を自動で使います。追加の設定は不要です。Server 2016 実機での動作は確認中です。\n- ファンクションキーの色が文字の周囲だけに付く問題を修正し、キー全体に色が付くようにしました。\n\n- On Windows Server 2016 (x64), press Ctrl+Alt+T to open the embedded terminal using the bundled WinPTY. No extra setup is needed. Testing on Server 2016 itself is still pending.\n- Function key colors now fill the entire key background.",
@@ -54,16 +59,16 @@
     {
       "platform": "win-x64",
       "kind": "portable-zip",
-      "url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.70/InsightFlow-0.10.70-win-x64-portable.zip",
-      "sha256": "df67b1f9b34ddbe2fce1f2eb77029e1c21079105812c34ad055a383524bf903f",
-      "size": 112679524
+      "url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.72/InsightFlow-0.10.72-win-x64-portable.zip",
+      "sha256": "f8e2a63d17269c63ce77005159883cfbe954bf6c3e704479664faef7f129e0e0",
+      "size": 112680775
     },
     {
       "platform": "win-arm64",
       "kind": "portable-zip",
-      "url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.70/InsightFlow-0.10.70-win-arm64-portable.zip",
-      "sha256": "f6d4223fbee8c1a283c4cdd64d4f92a4f44117711e1023495484ad193297f638",
-      "size": 108547908
+      "url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.72/InsightFlow-0.10.72-win-arm64-portable.zip",
+      "sha256": "7ae335efbd2a92ff83d850b74a9d46a7d9178956ca677190cd50d6c41fc43223",
+      "size": 108549138
     }
   ]
 }
