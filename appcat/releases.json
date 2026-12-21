@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-21T02:52:52.244Z",
+  "generated_at": "2026-12-21T03:49:42.940Z",
   "releases": [
     {
       "tag_name": "why-v0.1.4",
@@ -164,6 +164,35 @@
           "name": "LogMonitor-0.36.1-x64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/logmonitor-v0.36.1/LogMonitor-0.36.1-x64.zip.sha256",
           "size": 93
+        }
+      ]
+    },
+    {
+      "tag_name": "insightflow-v0.10.73",
+      "name": "InsightFlow 0.10.73",
+      "published_at": "2026-12-21T03:49:14Z",
+      "draft": false,
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "InsightFlow-0.10.73-win-arm64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.73/InsightFlow-0.10.73-win-arm64-portable.zip",
+          "size": 108555335
+        },
+        {
+          "name": "InsightFlow-0.10.73-win-arm64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.73/InsightFlow-0.10.73-win-arm64-portable.zip.sha256",
+          "size": 110
+        },
+        {
+          "name": "InsightFlow-0.10.73-win-x64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.73/InsightFlow-0.10.73-win-x64-portable.zip",
+          "size": 112686961
+        },
+        {
+          "name": "InsightFlow-0.10.73-win-x64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.73/InsightFlow-0.10.73-win-x64-portable.zip.sha256",
+          "size": 108
         }
       ]
     },
