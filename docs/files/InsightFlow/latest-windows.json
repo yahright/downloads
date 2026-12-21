@@ -1,9 +1,14 @@
 {
-  "version": "0.10.72",
+  "version": "0.10.73",
   "channel": "Beta",
   "notesUrl": "",
-  "notes": "AppCat 0.4.46 以降で管理している場合は、InsightFlow を終了してから AppCat の「設定だけバックアップ…」で基本設定やお気に入りを保存し、「復元…」で戻せます。接続先・認証情報の専用ファイル、履歴、キャッシュは対象外です。",
+  "notes": "- ローカルとリモートのフォルダーを左右に開き、コピー元で C または F5 を押すと、ファイルやフォルダーを双方向にコピーできます。送信先は相手の「設定 → リモート」で受け取りを許可したフォルダー内に限ります。同名ファイルは確認後に上書きされます。\n- L で開くロケーションランチャーに Temp を追加しました。表示項目をカスタマイズ済みの場合は、設定で Temp を有効にしてください。\n\nCopy files and folders between local and remote panes with C or F5. To send files, choose a destination allowed under Settings → Remote on the peer. Existing files are replaced after confirmation. Press L and choose Temp to open your temporary folder.",
   "notesHistory": [
+    {
+      "version": "0.10.73",
+      "notes": "- ローカルとリモートのフォルダーを左右に開き、コピー元で C または F5 を押すと、ファイルやフォルダーを双方向にコピーできます。送信先は相手の「設定 → リモート」で受け取りを許可したフォルダー内に限ります。同名ファイルは確認後に上書きされます。\n- L で開くロケーションランチャーに Temp を追加しました。表示項目をカスタマイズ済みの場合は、設定で Temp を有効にしてください。\n\nCopy files and folders between local and remote panes with C or F5. To send files, choose a destination allowed under Settings → Remote on the peer. Existing files are replaced after confirmation. Press L and choose Temp to open your temporary folder.",
+      "publishedAtUtc": "2026-12-21T03:48:58Z"
+    },
     {
       "version": "0.10.72",
       "notes": "AppCat 0.4.46 以降で管理している場合は、InsightFlow を終了してから AppCat の「設定だけバックアップ…」で基本設定やお気に入りを保存し、「復元…」で戻せます。接続先・認証情報の専用ファイル、履歴、キャッシュは対象外です。",
@@ -48,27 +53,22 @@
       "version": "0.10.62",
       "notes": "- 「表示 → フォルダーツリー」で左右の現在地を確認できます。連動をオフにして Ctrl＋クリックすると、選択を保ったまま反対ペインで開けます。中クリックで新規タブを開けます。\n- 検索結果の並べ替えを高速化し、サイズ表示をコンパクト、読みやすい単位、バイト数から選べるようにしました。\n- ディスク使用量の掃除で開発ツールのインストール先を削除候補から除外する範囲を広げました。\n\n- View → Folder Tree shows both pane locations. With navigation lock off, Ctrl-click a folder to open it in the opposite pane while keeping your selection. Middle-click to open a new tab.\n- Sort search results faster and switch between compact, readable and byte sizes.\n- Disk Usage cleanup now protects more directories containing installed development tools.",
       "publishedAtUtc": "2026-12-15T04:10:25Z"
-    },
-    {
-      "version": "0.10.61",
-      "notes": "- AIチャットを独立したウィンドウに切り離し、会話や入力を保ったまま本体に戻せます。\n- ディスク使用量の「AIに相談」から走査結果を引き継げます。送信内容を確認し、AIが示した候補を一覧で確認してから、ごみ箱への移動を選べます。\n\nDetach AI Chat into a separate window and dock it again with the conversation and draft intact. Ask AI about Disk Usage, inspect the data before sending, and review suggested files before moving them to Trash.",
-      "publishedAtUtc": "2026-12-12T05:43:31Z"
     }
   ],
   "downloads": [
     {
       "platform": "win-x64",
       "kind": "portable-zip",
-      "url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.72/InsightFlow-0.10.72-win-x64-portable.zip",
-      "sha256": "f8e2a63d17269c63ce77005159883cfbe954bf6c3e704479664faef7f129e0e0",
-      "size": 112680775
+      "url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.73/InsightFlow-0.10.73-win-x64-portable.zip",
+      "sha256": "ffd5fec81abc0b7b8f0c0728b45579956f765819ba2bf9f6a742c8aff9509ed6",
+      "size": 112686961
     },
     {
       "platform": "win-arm64",
       "kind": "portable-zip",
-      "url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.72/InsightFlow-0.10.72-win-arm64-portable.zip",
-      "sha256": "7ae335efbd2a92ff83d850b74a9d46a7d9178956ca677190cd50d6c41fc43223",
-      "size": 108549138
+      "url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.73/InsightFlow-0.10.73-win-arm64-portable.zip",
+      "sha256": "d60f3b2bc18c56651eb7ee9fb4e9bfa50ffed7a7e8399c73048ab9718ff7a252",
+      "size": 108555335
     }
   ]
 }
