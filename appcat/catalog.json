@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-21T02:52:22Z",
+  "generated_at": "2026-12-21T20:34:41Z",
   "packages": [
     {
       "id": "deckstudio",
@@ -733,7 +733,7 @@
       "name": "AI Work View",
       "type": "gui",
       "description": "Claude Code・Codex などの作業状況と利用枠をまとめて表示（常駐）",
-      "latest": "0.1.8",
+      "latest": "0.1.9",
       "detect": {
         "darwin": {
           "bundle_id": "local.nz.AIWorkView"
@@ -747,11 +747,11 @@
           "os": "darwin",
           "arch": "arm64",
           "min_os": "26.0",
-          "version": "0.1.8",
+          "version": "0.1.9",
           "kind": "zip",
-          "url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.8/AIWorkView-mac-arm64-0.1.8.zip",
-          "sha256": "c930f8dc92eec78a84f8aa43e50bb0032f271fe8cd148bba7c0d5d43f202300b",
-          "size": 30288399,
+          "url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.9/AIWorkView-mac-arm64-0.1.9.zip",
+          "sha256": "598afb09c0bb7f72e0ad5e0d491a8c0cba0f4554f510e6feab5a7e447f04f2d1",
+          "size": 30329294,
           "strip_components": 0,
           "entry": "AI Work View.app",
           "version_kind": "plist",
@@ -760,11 +760,11 @@
         {
           "os": "windows",
           "arch": "amd64",
-          "version": "0.1.8",
+          "version": "0.1.9",
           "kind": "zip",
-          "url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.8/AIWorkView-0.1.8-windows-x64.zip",
-          "sha256": "f439673a9baf168fa2c1653bda102dbbb491b4c5dbdfa693b15f7c86467e786d",
-          "size": 24321862,
+          "url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.9/AIWorkView-0.1.9-windows-x64.zip",
+          "sha256": "4ebc0fae3c9871797a822d8a3bd19f6811901400ce7138da29657d41f4be228c",
+          "size": 24353265,
           "strip_components": 1,
           "entry": "AIWorkView.exe",
           "version_kind": "pe",
