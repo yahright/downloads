@@ -1,17 +1,17 @@
 {
-  "version": "0.36.1",
+  "version": "0.37.0",
   "channel": "Beta",
-  "tag": "logmonitor-v0.36.1",
-  "releaseDateUtc": "2026-12-21T00:52:14Z",
-  "notesUrl": "https://github.com/yahright/downloads/releases/tag/logmonitor-v0.36.1",
+  "tag": "logmonitor-v0.37.0",
+  "releaseDateUtc": "2026-12-21T23:36:41Z",
+  "notesUrl": "https://github.com/yahright/downloads/releases/tag/logmonitor-v0.37.0",
   "downloads": [
     {
       "product": "LogMonitor",
       "platform": "x64",
       "kind": "portable-zip",
-      "size": 1587489,
-      "sha256": "063aab5e1f121ef6f9ddf941009a5a055ec6a09b88638fc0ffcc2017ba954ae3",
-      "url": "https://github.com/yahright/downloads/releases/download/logmonitor-v0.36.1/LogMonitor-0.36.1-x64.zip"
+      "size": 1635091,
+      "sha256": "cfc1a081551d3223df31f920a0a289a7c5dd2810e06204e9e8e54e0ceff6af4a",
+      "url": "https://github.com/yahright/downloads/releases/download/logmonitor-v0.37.0/LogMonitor-0.37.0-x64.zip"
     }
   ]
 }
