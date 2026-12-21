@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-21T12:36:15.314Z",
+  "generated_at": "2026-12-21T20:35:09.284Z",
   "releases": [
     {
       "tag_name": "why-v0.1.4",
@@ -309,6 +309,45 @@
           "name": "InsightFlow-0.10.72-win-x64-portable.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.72/InsightFlow-0.10.72-win-x64-portable.zip.sha256",
           "size": 108
+        }
+      ]
+    },
+    {
+      "tag_name": "aiworkview-v0.1.9",
+      "name": "AI Work View 0.1.9 Beta",
+      "published_at": "2026-12-21T20:34:31Z",
+      "draft": false,
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "AIWorkView-0.1.9-windows-x64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.9/AIWorkView-0.1.9-windows-x64.zip",
+          "size": 24353265
+        },
+        {
+          "name": "AIWorkView-0.1.9-windows-x64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.9/AIWorkView-0.1.9-windows-x64.zip.sha256",
+          "size": 99
+        },
+        {
+          "name": "AIWorkView-mac-arm64-0.1.9.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.9/AIWorkView-mac-arm64-0.1.9.dmg",
+          "size": 34426552
+        },
+        {
+          "name": "AIWorkView-mac-arm64-0.1.9.dmg.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.9/AIWorkView-mac-arm64-0.1.9.dmg.sha256",
+          "size": 97
+        },
+        {
+          "name": "AIWorkView-mac-arm64-0.1.9.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.9/AIWorkView-mac-arm64-0.1.9.zip",
+          "size": 30329294
+        },
+        {
+          "name": "AIWorkView-mac-arm64-0.1.9.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.9/AIWorkView-mac-arm64-0.1.9.zip.sha256",
+          "size": 97
         }
       ]
     },
