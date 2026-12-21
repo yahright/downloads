@@ -1,9 +1,14 @@
 {
-  "version": "0.10.73",
+  "version": "0.10.74",
   "channel": "Beta",
   "notesUrl": "",
-  "notes": "- ローカルとリモートのフォルダーを左右に開き、コピー元で C または F5 を押すと、ファイルやフォルダーを双方向にコピーできます。送信先は相手の「設定 → リモート」で受け取りを許可したフォルダー内に限ります。同名ファイルは確認後に上書きされます。\n- L で開くロケーションランチャーに Temp を追加しました。表示項目をカスタマイズ済みの場合は、設定で Temp を有効にしてください。\n\nCopy files and folders between local and remote panes with C or F5. To send files, choose a destination allowed under Settings → Remote on the peer. Existing files are replaced after confirmation. Press L and choose Temp to open your temporary folder.",
+  "notes": "リモート接続先（remote://）を開いているペインに紫の枠が付きます。左右のペインを切り替えても、どちらがリモートか見分けられます。ライト・ダーク両テーマに対応しています。\n\nA purple border identifies remote panes (remote://) even when focus moves to the other pane. Available in both light and dark themes.",
   "notesHistory": [
+    {
+      "version": "0.10.74",
+      "notes": "リモート接続先（remote://）を開いているペインに紫の枠が付きます。左右のペインを切り替えても、どちらがリモートか見分けられます。ライト・ダーク両テーマに対応しています。\n\nA purple border identifies remote panes (remote://) even when focus moves to the other pane. Available in both light and dark themes.",
+      "publishedAtUtc": "2026-12-21T07:28:30Z"
+    },
     {
       "version": "0.10.73",
       "notes": "- ローカルとリモートのフォルダーを左右に開き、コピー元で C または F5 を押すと、ファイルやフォルダーを双方向にコピーできます。送信先は相手の「設定 → リモート」で受け取りを許可したフォルダー内に限ります。同名ファイルは確認後に上書きされます。\n- L で開くロケーションランチャーに Temp を追加しました。表示項目をカスタマイズ済みの場合は、設定で Temp を有効にしてください。\n\nCopy files and folders between local and remote panes with C or F5. To send files, choose a destination allowed under Settings → Remote on the peer. Existing files are replaced after confirmation. Press L and choose Temp to open your temporary folder.",
@@ -48,27 +53,22 @@
       "version": "0.10.63",
       "notes": "- 「表示 → 内蔵ターミナル」または Ctrl+Alt+T で、一覧と PowerShell を行き来できます。＋で独立したタブを開けます。隠しても処理は続きます。\n- Ctrl+Alt+Enter でマークした項目のパスを確認し、コピーまたは貼り付けできます。コマンドバーの「>_」から入力中の行も渡せます。\n- 一覧を移動しても端末の作業場所は変わりません。別の場所で始めるには＋を使ってください。フォントや保持行数は「設定 → ターミナル」で変更できます。\n\n- Choose View → Embedded Terminal or press Ctrl+Alt+T to switch between the file list and PowerShell. Open independent tabs with + and keep sessions running while hidden.\n- Press Ctrl+Alt+Enter to review marked paths before copying or pasting. Use >_ in the command bar to review the current line in the terminal.\n- Browsing leaves the shell directory unchanged. Use + to start in another folder. Choose the font and scrollback limit in Settings → Terminal.",
       "publishedAtUtc": "2026-12-15T22:32:58Z"
-    },
-    {
-      "version": "0.10.62",
-      "notes": "- 「表示 → フォルダーツリー」で左右の現在地を確認できます。連動をオフにして Ctrl＋クリックすると、選択を保ったまま反対ペインで開けます。中クリックで新規タブを開けます。\n- 検索結果の並べ替えを高速化し、サイズ表示をコンパクト、読みやすい単位、バイト数から選べるようにしました。\n- ディスク使用量の掃除で開発ツールのインストール先を削除候補から除外する範囲を広げました。\n\n- View → Folder Tree shows both pane locations. With navigation lock off, Ctrl-click a folder to open it in the opposite pane while keeping your selection. Middle-click to open a new tab.\n- Sort search results faster and switch between compact, readable and byte sizes.\n- Disk Usage cleanup now protects more directories containing installed development tools.",
-      "publishedAtUtc": "2026-12-15T04:10:25Z"
     }
   ],
   "downloads": [
     {
       "platform": "win-x64",
       "kind": "portable-zip",
-      "url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.73/InsightFlow-0.10.73-win-x64-portable.zip",
-      "sha256": "ffd5fec81abc0b7b8f0c0728b45579956f765819ba2bf9f6a742c8aff9509ed6",
-      "size": 112686961
+      "url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.74/InsightFlow-0.10.74-win-x64-portable.zip",
+      "sha256": "7e62d5a7bbba24b6630d8da192dce9dfcb9c4aa0e6f60b849d3a27d2abd76993",
+      "size": 112687343
     },
     {
       "platform": "win-arm64",
       "kind": "portable-zip",
-      "url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.73/InsightFlow-0.10.73-win-arm64-portable.zip",
-      "sha256": "d60f3b2bc18c56651eb7ee9fb4e9bfa50ffed7a7e8399c73048ab9718ff7a252",
-      "size": 108555335
+      "url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.74/InsightFlow-0.10.74-win-arm64-portable.zip",
+      "sha256": "36ca3bbabc4804928eba474418f6ae7941e140bb15971db229519c64cc5f2e08",
+      "size": 108555718
     }
   ]
 }
