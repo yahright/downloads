@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-22T11:50:18Z",
+  "generated_at": "2026-12-22T11:54:29Z",
   "packages": [
     {
       "id": "deckstudio",
@@ -1348,17 +1348,18 @@
       "name": "Disk Space Guard",
       "type": "gui",
       "kind": "app",
-      "description": "Windows の複数ドライブの空きを監視。拡張子と保持日数を指定したファイル、古い配布物、統合済み Git ワークツリーを整理できます。初期状態は監視のみ。.NET 10 Desktop Runtime が必要です。サインイン前の監視には同梱の Install.ps1 でサービスを登録してください。",
-      "latest": "1.6.1",
+      "description": "Windows の複数ドライブの空きを監視。フォルダー・ファイル・拡張子別の容量を一覧とツリーマップで確認できます。一般フォルダーの整理条件を個別に設定できます。初期状態は監視のみ。.NET 10 Desktop Runtime が必要です。サインイン前の監視には同梱の Install.ps1 でサービスを登録してください。",
+      "icon_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.7.0/icon.png",
+      "latest": "1.7.0",
       "artifacts": [
         {
           "os": "windows",
           "arch": "arm64",
-          "version": "1.6.1",
+          "version": "1.7.0",
           "kind": "zip",
-          "url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.6.1/DiskSpaceGuard-1.6.1-win-arm64-portable.zip",
-          "sha256": "8f5d8ab5bbc85132646414adec31288166c48967ded3a78e411b273ce60ba682",
-          "size": 224673,
+          "url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.7.0/DiskSpaceGuard-1.7.0-win-arm64-portable.zip",
+          "sha256": "ea6810ae54d0ad4f554ce22199e7bf8515cc82c55520044d5218d1654aa2c1d0",
+          "size": 440650,
           "strip_components": 0,
           "entry": "DiskSpaceGuard.exe",
           "version_kind": "pe",
@@ -1367,11 +1368,11 @@
         {
           "os": "windows",
           "arch": "amd64",
-          "version": "1.6.1",
+          "version": "1.7.0",
           "kind": "zip",
-          "url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.6.1/DiskSpaceGuard-1.6.1-win-x64-portable.zip",
-          "sha256": "3d98bc751b1930f7bd7d4fb1ec658cdf2adafbfa001d28111a29cb6d0d500c45",
-          "size": 237108,
+          "url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.7.0/DiskSpaceGuard-1.7.0-win-x64-portable.zip",
+          "sha256": "36ba26fc6cd822f3cf4efe35e295e743dc221b0934aa31c1d250ec1814327b8a",
+          "size": 453641,
           "strip_components": 0,
           "entry": "DiskSpaceGuard.exe",
           "version_kind": "pe",
