@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-21T23:43:49Z",
+  "generated_at": "2026-12-22T03:41:06Z",
   "packages": [
     {
       "id": "deckstudio",
@@ -1052,7 +1052,7 @@
       "id": "orebin",
       "name": "Orebin",
       "type": "gui",
-      "description": "バイナリを読み取り専用で16進表示し、PE・ELF・Mach-O の構造やシンボルの一致を調べます。GUI と CLI を同梱。",
+      "description": "ファイルを16進と文字で表示して編集するバイナリエディタ。検索・置換、挿入と削除に対応し、PE・ELF・Mach-O の構造やシンボルも調べられます。",
       "category": "development",
       "tags": [
         "バイナリエディタ",
@@ -1061,31 +1061,31 @@
         "PDB",
         "DWARF"
       ],
-      "latest": "0.1.0",
+      "latest": "0.2.0",
       "artifacts": [
         {
           "os": "windows",
           "arch": "amd64",
-          "version": "0.1.0",
+          "version": "0.2.0",
           "kind": "zip",
-          "url": "https://github.com/yahright/downloads/releases/download/orebin-v0.1.0/orebin-0.1.0-windows-x64.zip",
-          "sha256": "63eb22197d2c131a24dae7758613f690fc88eb66655a44feead71a3110a131c7",
-          "size": 22811111,
+          "url": "https://github.com/yahright/downloads/releases/download/orebin-v0.2.0/orebin-0.2.0-windows-x64.zip",
+          "sha256": "4a1beb57e5f331bb4f3712547bad794c4cfbf7f16ee9b30f7c3889dae48c37ab",
+          "size": 23488382,
           "strip_components": 0,
-          "entry": "orebin_gui.exe",
+          "entry": "orebin.exe",
           "version_kind": "pe",
           "version_field": "FileVersion"
         },
         {
           "os": "windows",
           "arch": "arm64",
-          "version": "0.1.0",
+          "version": "0.2.0",
           "kind": "zip",
-          "url": "https://github.com/yahright/downloads/releases/download/orebin-v0.1.0/orebin-0.1.0-windows-arm64.zip",
-          "sha256": "8198c2768f6d60d3821e0a5dbaf4dcb5d6e249195e094062afa84fd4466f4943",
-          "size": 22620961,
+          "url": "https://github.com/yahright/downloads/releases/download/orebin-v0.2.0/orebin-0.2.0-windows-arm64.zip",
+          "sha256": "3f875dd2cc546f0ec5140986c5566899e342e786319669557e4c3a703d263bf8",
+          "size": 23296651,
           "strip_components": 0,
-          "entry": "orebin_gui.exe",
+          "entry": "orebin.exe",
           "version_kind": "pe",
           "version_field": "FileVersion"
         }
