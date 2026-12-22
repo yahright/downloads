@@ -1,8 +1,81 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-22T19:33:43.465Z",
+  "generated_at": "2026-12-22T22:15:36.543Z",
   "releases": [
+    {
+      "tag_name": "stask-v2.0.6",
+      "name": "Stask 2.0.6 Beta (Windows x64 / macOS arm64)",
+      "published_at": "2026-12-22T22:15:01Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "BUILD-INFO.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.0.6/BUILD-INFO.json",
+          "size": 275
+        },
+        {
+          "name": "Stask-2.0.6-macos-arm64.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.0.6/Stask-2.0.6-macos-arm64.dmg",
+          "size": 36765894
+        },
+        {
+          "name": "Stask-2.0.6-macos-arm64.dmg.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.0.6/Stask-2.0.6-macos-arm64.dmg.sha256",
+          "size": 94
+        },
+        {
+          "name": "Stask-2.0.6-windows-x64-setup.exe",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.0.6/Stask-2.0.6-windows-x64-setup.exe",
+          "size": 31504460
+        },
+        {
+          "name": "Stask-2.0.6-windows-x64-setup.exe.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.0.6/Stask-2.0.6-windows-x64-setup.exe.sha256",
+          "size": 101
+        },
+        {
+          "name": "Stask-2.0.6-windows-x64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.0.6/Stask-2.0.6-windows-x64.zip",
+          "size": 44159963
+        },
+        {
+          "name": "Stask-2.0.6-windows-x64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.0.6/Stask-2.0.6-windows-x64.zip.sha256",
+          "size": 95
+        }
+      ]
+    },
+    {
+      "tag_name": "stask-v1.41.0",
+      "name": "Stask 1.41.0（Android）",
+      "published_at": "2026-12-22T22:14:59Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "Stask-1.41.0-android-arm64.apk",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v1.41.0/Stask-1.41.0-android-arm64.apk",
+          "size": 31165060
+        },
+        {
+          "name": "Stask-1.41.0-android-arm64.apk.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v1.41.0/Stask-1.41.0-android-arm64.apk.sha256",
+          "size": 97
+        },
+        {
+          "name": "Stask-1.41.0-android.aab",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v1.41.0/Stask-1.41.0-android.aab",
+          "size": 76387291
+        },
+        {
+          "name": "Stask-1.41.0-android.aab.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v1.41.0/Stask-1.41.0-android.aab.sha256",
+          "size": 91
+        }
+      ]
+    },
     {
       "tag_name": "orebin-v0.2.0",
       "name": "Orebin 0.2.0 for Windows",
