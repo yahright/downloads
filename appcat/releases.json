@@ -1,8 +1,32 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-22T22:16:13.019Z",
+  "generated_at": "2026-12-22T23:06:03.150Z",
   "releases": [
+    {
+      "tag_name": "stask-v2.0.7",
+      "name": "Stask 2.0.7 Beta (macOS arm64)",
+      "published_at": "2026-12-22T23:05:31Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "BUILD-INFO.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.0.7/BUILD-INFO.json",
+          "size": 234
+        },
+        {
+          "name": "Stask-2.0.7-macos-arm64.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.0.7/Stask-2.0.7-macos-arm64.dmg",
+          "size": 36742271
+        },
+        {
+          "name": "Stask-2.0.7-macos-arm64.dmg.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.0.7/Stask-2.0.7-macos-arm64.dmg.sha256",
+          "size": 94
+        }
+      ]
+    },
     {
       "tag_name": "stask-v2.0.6",
       "name": "Stask 2.0.6 Beta (Windows x64 / macOS arm64)",
