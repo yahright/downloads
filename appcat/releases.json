@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-22T11:54:28.574Z",
+  "generated_at": "2026-12-22T18:59:13.075Z",
   "releases": [
     {
       "tag_name": "orebin-v0.2.0",
@@ -39,6 +39,79 @@
           "name": "orebin-0.2.0-windows-x64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/orebin-v0.2.0/orebin-0.2.0-windows-x64.zip.sha256",
           "size": 95
+        }
+      ]
+    },
+    {
+      "tag_name": "mytimerreceiver-v1.0.0",
+      "name": "MyTimer Receiver 1.0.0 (macOS)",
+      "published_at": "2026-12-22T18:58:24Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "icon.png",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/mytimerreceiver-v1.0.0/icon.png",
+          "size": 52568
+        },
+        {
+          "name": "MyTimerReceiver-1.0.0-macos-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/mytimerreceiver-v1.0.0/MyTimerReceiver-1.0.0-macos-arm64.zip",
+          "size": 1178699
+        },
+        {
+          "name": "MyTimerReceiver-1.0.0-macos-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/mytimerreceiver-v1.0.0/MyTimerReceiver-1.0.0-macos-arm64.zip.sha256",
+          "size": 104
+        },
+        {
+          "name": "MyTimerReceiver-1.0.0-macos-x64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/mytimerreceiver-v1.0.0/MyTimerReceiver-1.0.0-macos-x64.zip",
+          "size": 1180487
+        },
+        {
+          "name": "MyTimerReceiver-1.0.0-macos-x64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/mytimerreceiver-v1.0.0/MyTimerReceiver-1.0.0-macos-x64.zip.sha256",
+          "size": 102
+        },
+        {
+          "name": "MyTimerReceiver-1.0.0.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/mytimerreceiver-v1.0.0/MyTimerReceiver-1.0.0.dmg",
+          "size": 1278342
+        },
+        {
+          "name": "MyTimerReceiver-1.0.0.dmg.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/mytimerreceiver-v1.0.0/MyTimerReceiver-1.0.0.dmg.sha256",
+          "size": 92
+        }
+      ]
+    },
+    {
+      "tag_name": "mytimerapp-v1.4.0",
+      "name": "MyTimerApp 1.4.0",
+      "published_at": "2026-12-22T18:58:49Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "appcat-backup-v1.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/mytimerapp-v1.4.0/appcat-backup-v1.json",
+          "size": 81
+        },
+        {
+          "name": "icon.png",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/mytimerapp-v1.4.0/icon.png",
+          "size": 45753
+        },
+        {
+          "name": "MyTimerApp-1.4.0-android-universal.apk",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/mytimerapp-v1.4.0/MyTimerApp-1.4.0-android-universal.apk",
+          "size": 69503773
+        },
+        {
+          "name": "MyTimerApp-1.4.0-android-universal.apk.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/mytimerapp-v1.4.0/MyTimerApp-1.4.0-android-universal.apk.sha256",
+          "size": 105
         }
       ]
     },
