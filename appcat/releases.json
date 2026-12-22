@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-22T23:06:48.780Z",
+  "generated_at": "2026-12-22T23:48:42.541Z",
   "releases": [
     {
       "tag_name": "stask-v2.0.7",
@@ -326,6 +326,40 @@
           "name": "MyTimerApp-1.4.0-android-universal.apk.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/mytimerapp-v1.4.0/MyTimerApp-1.4.0-android-universal.apk.sha256",
           "size": 105
+        }
+      ]
+    },
+    {
+      "tag_name": "disk-space-guard-v1.8.0",
+      "name": "Disk Space Guard 1.8.0 (Windows)",
+      "published_at": "2026-12-22T23:48:04Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "DiskSpaceGuard-1.8.0-win-arm64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.8.0/DiskSpaceGuard-1.8.0-win-arm64-portable.zip",
+          "size": 459123
+        },
+        {
+          "name": "DiskSpaceGuard-1.8.0-win-arm64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.8.0/DiskSpaceGuard-1.8.0-win-arm64-portable.zip.sha256",
+          "size": 111
+        },
+        {
+          "name": "DiskSpaceGuard-1.8.0-win-x64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.8.0/DiskSpaceGuard-1.8.0-win-x64-portable.zip",
+          "size": 472115
+        },
+        {
+          "name": "DiskSpaceGuard-1.8.0-win-x64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.8.0/DiskSpaceGuard-1.8.0-win-x64-portable.zip.sha256",
+          "size": 109
+        },
+        {
+          "name": "icon.png",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.8.0/icon.png",
+          "size": 27006
         }
       ]
     },
