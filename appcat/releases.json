@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-22T23:48:42.541Z",
+  "generated_at": "2026-12-22T23:56:52.703Z",
   "releases": [
     {
       "tag_name": "stask-v2.0.7",
@@ -413,6 +413,40 @@
           "name": "AppCat-0.1.9-android-universal.apk.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-android-v0.1.9/AppCat-0.1.9-android-universal.apk.sha256",
           "size": 101
+        }
+      ]
+    },
+    {
+      "tag_name": "stask-v2.0.8",
+      "name": "Stask 2.0.8 Beta (Windows x64)",
+      "published_at": "2026-12-22T23:56:23Z",
+      "draft": false,
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "BUILD-INFO.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.0.8/BUILD-INFO.json",
+          "size": 495
+        },
+        {
+          "name": "Stask-2.0.8-windows-x64-setup.exe",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.0.8/Stask-2.0.8-windows-x64-setup.exe",
+          "size": 31442506
+        },
+        {
+          "name": "Stask-2.0.8-windows-x64-setup.exe.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.0.8/Stask-2.0.8-windows-x64-setup.exe.sha256",
+          "size": 101
+        },
+        {
+          "name": "Stask-2.0.8-windows-x64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.0.8/Stask-2.0.8-windows-x64.zip",
+          "size": 44071246
+        },
+        {
+          "name": "Stask-2.0.8-windows-x64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.0.8/Stask-2.0.8-windows-x64.zip.sha256",
+          "size": 95
         }
       ]
     },
