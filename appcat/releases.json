@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-22T19:27:28.475Z",
+  "generated_at": "2026-12-22T19:33:43.465Z",
   "releases": [
     {
       "tag_name": "orebin-v0.2.0",
@@ -263,6 +263,25 @@
           "name": "icon.png",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.7.0/icon.png",
           "size": 27006
+        }
+      ]
+    },
+    {
+      "tag_name": "appcat-android-v0.1.9",
+      "name": "AppCat Android 0.1.9",
+      "published_at": "2026-12-22T19:32:35Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "AppCat-0.1.9-android-universal.apk",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-android-v0.1.9/AppCat-0.1.9-android-universal.apk",
+          "size": 7891986
+        },
+        {
+          "name": "AppCat-0.1.9-android-universal.apk.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-android-v0.1.9/AppCat-0.1.9-android-universal.apk.sha256",
+          "size": 101
         }
       ]
     },
