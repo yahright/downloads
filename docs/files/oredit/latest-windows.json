@@ -1,24 +1,24 @@
 {
   "product": "oredit",
-  "version": "0.1.80",
+  "version": "0.1.82",
   "platform": "windows",
   "channel": "beta",
-  "source_sha": "696beaf06c7f04704f405bdf1615c38bccf3e9d2",
-  "release_url": "https://github.com/yahright/downloads/releases/tag/oredit-v0.1.80",
-  "published_at": "2026-12-14T06:41:46.827248+00:00",
+  "source_sha": "71111f8fe958bd41501dd51c194cfff5a49ae6dc",
+  "release_url": "https://github.com/yahright/downloads/releases/tag/oredit-v0.1.82",
+  "published_at": "2026-12-23T03:26:55.554462+00:00",
   "assets": [
     {
       "architecture": "x64",
-      "url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.80/oredit-0.1.80-windows-x64.zip",
-      "sha256": "bc9a00488ad04674a7be53a91780c493e752fc85842ac0c5670f08c4b5636428",
-      "bytes": 5639905
+      "url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.82/oredit-0.1.82-windows-x64.zip",
+      "sha256": "1cc2cf393ef51043f12328710ba0842a2be7b3d09c8447a18fb955d6a16b64e9",
+      "bytes": 5654229
     },
     {
       "architecture": "arm64",
-      "url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.80/oredit-0.1.80-windows-arm64.zip",
-      "sha256": "796c97f7be1f514c25c8b4cfab1970c7f90eda401a3d6dbf058486059f9c3662",
-      "bytes": 4972268
+      "url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.82/oredit-0.1.82-windows-arm64.zip",
+      "sha256": "139f532772f01f9f8b63e58d88e887361c93e9868f2f98738dd9794ef77e4c2d",
+      "bytes": 4980092
     }
   ],
-  "notes": "oredit 0.1.80 Windows beta\n\n- 日本語などを含む大きなファイルで、文字列検索の直後やファイル先頭に戻ったときに、一致箇所の背景色と行番号の強調が消える問題を修正しました。\n\nWindows 10/11 x64 and arm64, static MSVC runtime, bundled license notices in six files, including Sgrep/RE2/Abseil/SIMDe/Sparser. Common Release tests and Windows native self-tests pass for each published architecture. Unsigned beta. Real Microsoft IME candidate interaction, power-loss recovery, physical disk-full and the 100ms GUI-present budget remain acceptance items. macOS is not included in this Windows release.\n"
+  "notes": "oredit 0.1.82 Windows beta\n\n- Markdown の閲覧・ライブ編集で、Mermaid のシーケンス図（sequenceDiagram）を表示できるようになりました。\n- 参加者の別名、自己呼び出し、注記、動作区間、分岐（alt / else）、繰り返し（loop）、opt、par / and、自動採番に対応しました。\n- 未対応の記法や入力途中のエラーがある場合は、理由と元のコードを表示します。\n\nWindows 10/11 x64 and arm64, static MSVC runtime, bundled license notices in six files, including Sgrep/RE2/Abseil/SIMDe/Sparser. Common Release tests and Windows native self-tests pass for each published architecture. Unsigned beta. Real Microsoft IME candidate interaction, power-loss recovery, physical disk-full and the 100ms GUI-present budget remain acceptance items. macOS is not included in this Windows release.\n"
 }
