@@ -1,8 +1,32 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-23T09:05:20.058Z",
+  "generated_at": "2026-12-23T09:08:41.799Z",
   "releases": [
+    {
+      "tag_name": "stask-v2.0.10",
+      "name": "Stask 2.0.10 Beta (macOS arm64)",
+      "published_at": "2026-12-23T09:08:06Z",
+      "draft": false,
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "BUILD-INFO.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.0.10/BUILD-INFO.json",
+          "size": 235
+        },
+        {
+          "name": "Stask-2.0.10-macos-arm64.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.0.10/Stask-2.0.10-macos-arm64.dmg",
+          "size": 36749177
+        },
+        {
+          "name": "Stask-2.0.10-macos-arm64.dmg.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.0.10/Stask-2.0.10-macos-arm64.dmg.sha256",
+          "size": 95
+        }
+      ]
+    },
     {
       "tag_name": "oredit-v0.1.84",
       "name": "oredit 0.1.84 macOS beta",
