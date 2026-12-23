@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-23T20:51:33.811Z",
+  "generated_at": "2026-12-23T20:58:36.744Z",
   "releases": [
     {
       "tag_name": "fukatoi-v2.2.0",
@@ -58,6 +58,40 @@
           "name": "icon.png",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v1.9.0/icon.png",
           "size": 28353
+        }
+      ]
+    },
+    {
+      "tag_name": "disk-space-guard-v1.9.0",
+      "name": "Disk Space Guard 1.9.0 (Mac)",
+      "published_at": "2026-12-23T20:58:01Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "appcat-operations.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.9.0/appcat-operations.json",
+          "size": 557
+        },
+        {
+          "name": "DiskSpaceGuard-1.9.0-macos-arm64-app.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.9.0/DiskSpaceGuard-1.9.0-macos-arm64-app.zip",
+          "size": 30782879
+        },
+        {
+          "name": "DiskSpaceGuard-1.9.0-macos-arm64-app.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.9.0/DiskSpaceGuard-1.9.0-macos-arm64-app.zip.sha256",
+          "size": 107
+        },
+        {
+          "name": "DiskSpaceGuard-1.9.0-macos-x64-app.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.9.0/DiskSpaceGuard-1.9.0-macos-x64-app.zip",
+          "size": 33117508
+        },
+        {
+          "name": "DiskSpaceGuard-1.9.0-macos-x64-app.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.9.0/DiskSpaceGuard-1.9.0-macos-x64-app.zip.sha256",
+          "size": 105
         }
       ]
     },
