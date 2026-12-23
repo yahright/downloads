@@ -1,8 +1,47 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-23T02:26:43.800Z",
+  "generated_at": "2026-12-23T03:27:37.939Z",
   "releases": [
+    {
+      "tag_name": "oredit-v0.1.82",
+      "name": "oredit 0.1.82 Windows beta",
+      "published_at": "2026-12-23T03:27:01Z",
+      "draft": false,
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "manifest-arm64.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.82/manifest-arm64.json",
+          "size": 1476
+        },
+        {
+          "name": "manifest-x64.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.82/manifest-x64.json",
+          "size": 1432
+        },
+        {
+          "name": "oredit-0.1.82-windows-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.82/oredit-0.1.82-windows-arm64.zip",
+          "size": 4980092
+        },
+        {
+          "name": "oredit-0.1.82-windows-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.82/oredit-0.1.82-windows-arm64.zip.sha256",
+          "size": 99
+        },
+        {
+          "name": "oredit-0.1.82-windows-x64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.82/oredit-0.1.82-windows-x64.zip",
+          "size": 5654229
+        },
+        {
+          "name": "oredit-0.1.82-windows-x64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.82/oredit-0.1.82-windows-x64.zip.sha256",
+          "size": 97
+        }
+      ]
+    },
     {
       "tag_name": "stask-v2.0.7",
       "name": "Stask 2.0.7 Beta (macOS arm64)",
