@@ -1,8 +1,106 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-23T20:03:22.888Z",
+  "generated_at": "2026-12-23T20:33:26.451Z",
   "releases": [
+    {
+      "tag_name": "fukatoi-v1.9.0",
+      "name": "Fukatoi 1.9.0（Android）",
+      "published_at": "2026-12-23T20:32:54Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "appcat-backup-v1.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v1.9.0/appcat-backup-v1.json",
+          "size": 78
+        },
+        {
+          "name": "Fukatoi-1.9.0-android-universal.apk",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v1.9.0/Fukatoi-1.9.0-android-universal.apk",
+          "size": 71697006
+        },
+        {
+          "name": "Fukatoi-1.9.0-android-universal.apk.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v1.9.0/Fukatoi-1.9.0-android-universal.apk.sha256",
+          "size": 102
+        },
+        {
+          "name": "icon.png",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v1.9.0/icon.png",
+          "size": 28353
+        }
+      ]
+    },
+    {
+      "tag_name": "appcat-v0.4.47",
+      "name": "AppCat 0.4.47",
+      "published_at": "2026-12-23T20:32:34Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "appcat-0.4.47-darwin-amd64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.47/appcat-0.4.47-darwin-amd64.zip",
+          "size": 5816700
+        },
+        {
+          "name": "appcat-0.4.47-darwin-amd64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.47/appcat-0.4.47-darwin-amd64.zip.sha256",
+          "size": 97
+        },
+        {
+          "name": "appcat-0.4.47-darwin-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.47/appcat-0.4.47-darwin-arm64.zip",
+          "size": 5166315
+        },
+        {
+          "name": "appcat-0.4.47-darwin-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.47/appcat-0.4.47-darwin-arm64.zip.sha256",
+          "size": 97
+        },
+        {
+          "name": "AppCat-0.4.47-macos-amd64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.47/AppCat-0.4.47-macos-amd64.zip",
+          "size": 33670269
+        },
+        {
+          "name": "AppCat-0.4.47-macos-amd64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.47/AppCat-0.4.47-macos-amd64.zip.sha256",
+          "size": 96
+        },
+        {
+          "name": "AppCat-0.4.47-macos-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.47/AppCat-0.4.47-macos-arm64.zip",
+          "size": 32414991
+        },
+        {
+          "name": "AppCat-0.4.47-macos-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.47/AppCat-0.4.47-macos-arm64.zip.sha256",
+          "size": 96
+        },
+        {
+          "name": "appcat-0.4.47-windows-amd64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.47/appcat-0.4.47-windows-amd64.zip",
+          "size": 36086695
+        },
+        {
+          "name": "appcat-0.4.47-windows-amd64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.47/appcat-0.4.47-windows-amd64.zip.sha256",
+          "size": 98
+        },
+        {
+          "name": "appcat-0.4.47-windows-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.47/appcat-0.4.47-windows-arm64.zip",
+          "size": 34729973
+        },
+        {
+          "name": "appcat-0.4.47-windows-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.47/appcat-0.4.47-windows-arm64.zip.sha256",
+          "size": 98
+        }
+      ]
+    },
     {
       "tag_name": "svolti-v0.2.1",
       "name": "Svolti 0.2.1",
