@@ -1,22 +1,23 @@
 {
-  "version": "0.2.0",
+  "version": "0.2.1",
   "channel": "Beta",
-  "notesUrl": "https://github.com/yahright/downloads/releases/tag/svolti-v0.2.0",
-  "notes": "- 検索の作り直し: 空白区切りの AND、`\"...\"` の完全一致、`-語` の除外、`項目:値` と `year:N-M` の指定。ジャンル・作曲者・コメントも検索対象に\n- 選んだ曲のファイルの有無を確かめ、見つからない曲をライブラリから外せるように\n- AI アシスタントからライブラリとプレイリストを操作できる MCP サーバー `svolti-mcp` を追加\n- 右クリックメニュー・ドロップダウン・ツールチップなどがウィンドウの外まで表示されるように\n- 長時間再生の音切れを調べるための再生ログを記録\n- CPU やメモリが逼迫しているときの音切れを抑制（先読みを 2 秒から 12 秒に、先読み領域をメモリに固定）\n- 再生ログに出力の途切れ・過負荷・アプリの版（開発版は git の位置）を記録\n- macOS の既定の出力先を変えたときに追従するように\n- 再生待ち（Up Next）で再生中の印が 1 つだけ出るように\n- プレイリストと再生待ちでも検索の絞り込みが効くように\n- ホバー中の行の追従と、グループ見出しの高さを修正\n- ウィンドウのリサイズ中の表示崩れを修正（MoltenVK 1.4.2 に固定）\n- ダイアログ・表のセル・ラベルの配置崩れを修正\n- 外部からのライブラリ変更を検知したときに落ちることがある不具合を修正\n- 新しい版で更新されたライブラリを開いたとき、黙って終了せず理由を表示するように",
+  "minimumSystemVersion": "27.2",
+  "notesUrl": "https://github.com/yahright/downloads/releases/tag/svolti-v0.2.1",
+  "notes": "- 起動後などに曲の一覧を下へスクロールすると、先頭へ戻されることがある不具合を修正\n- フォルダのスキャン完了や外部からのライブラリ変更で一覧が更新されても、見ている位置を保つように\n- 保存済みのアルバムアートを、表示のたびに作り直すことがある不具合を修正",
   "downloads": [
     {
       "platform": "osx-arm64",
       "kind": "app-zip",
-      "url": "https://github.com/yahright/downloads/releases/download/svolti-v0.2.0/Svolti-0.2.0-macos-arm64-app.zip",
-      "sha256": "3f51ffe3b68693f458cfc935ea51a85074190c7f32658039fabc36f40fecbe2c",
-      "size": 40804227
+      "url": "https://github.com/yahright/downloads/releases/download/svolti-v0.2.1/Svolti-0.2.1-macos-arm64-app.zip",
+      "sha256": "1686328a989bb7fbfbdcbe55542fd9438323a5655c09a990cfc412234e203de7",
+      "size": 40804524
     },
     {
       "platform": "osx-arm64",
       "kind": "dmg",
-      "url": "https://github.com/yahright/downloads/releases/download/svolti-v0.2.0/Svolti-0.2.0-macos-arm64.dmg",
-      "sha256": "16810ea2cf8559d90f858494853c48373dde19a796388aff7508f73f3b7ae08a",
-      "size": 44823254
+      "url": "https://github.com/yahright/downloads/releases/download/svolti-v0.2.1/Svolti-0.2.1-macos-arm64.dmg",
+      "sha256": "9465a505eac5788497ad5fc7f6d5a08e0aebd6fc8b160d418f67da7e60f4a39e",
+      "size": 44808660
     }
   ]
 }
