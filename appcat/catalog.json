@@ -1151,7 +1151,7 @@
       "id": "reposynctool",
       "name": "RepoSyncTool",
       "type": "gui",
-      "latest": "0.29.47",
+      "latest": "0.29.48",
       "detect": {
         "darwin": {
           "bundle_id": "com.yahright.reposynctool"
@@ -1164,11 +1164,11 @@
         {
           "os": "darwin",
           "arch": "arm64",
-          "version": "0.29.46",
+          "version": "0.29.48",
           "kind": "zip",
-          "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.46/RepoSyncTool-0.29.46-osx-arm64.zip",
-          "sha256": "d37d6a120d1dc0f89bbaf1508e3f60c773c80dbc4e1a4fd5b556e60861a2c978",
-          "size": 49722866,
+          "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.48/RepoSyncTool-0.29.48-osx-arm64.zip",
+          "sha256": "f35b7bb2c183bff7519adadafb3e175904c3b909421152f1332c5eb4e8193763",
+          "size": 49712752,
           "strip_components": 0,
           "entry": "RepoSyncTool.app",
           "version_kind": "plist",
@@ -1177,11 +1177,11 @@
         {
           "os": "darwin",
           "arch": "amd64",
-          "version": "0.29.46",
+          "version": "0.29.48",
           "kind": "zip",
-          "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.46/RepoSyncTool-0.29.46-osx-x64.zip",
-          "sha256": "b664c220a2e481ea03b072bc7fc0c89c33500ca9ae311792d1bf47ff8e431ec8",
-          "size": 55440282,
+          "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.48/RepoSyncTool-0.29.48-osx-x64.zip",
+          "sha256": "350840af8bf66abbd1246a21818f9748b1f78e0afd3881ce30036f1543160272",
+          "size": 55429988,
           "strip_components": 0,
           "entry": "RepoSyncTool.app",
           "version_kind": "plist",
