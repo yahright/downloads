@@ -26,11 +26,11 @@
       "product": "SgrepVSIX",
       "platform": "x64",
       "kind": "vsix-zip",
-      "size": 4014457,
-      "sha256": "e61b3fb70321a79af414a4f7ffbc975758e2e023570f98a9380c93ddb43ca4bc",
-      "url": "https://github.com/yahright/downloads/releases/download/sgrep-vsix-v1.0.20261224.2/SgrepVSIX-1.0.20261224.2-x64.zip",
-      "vsixVersion": "1.0.20261224.2",
-      "version": "1.0.20261224.2"
+      "size": 4014571,
+      "sha256": "fa12ff0ef7e12ab5f53cc32743846b001390b97fe5befd03e2875fb8342eb780",
+      "url": "https://github.com/yahright/downloads/releases/download/sgrep-vsix-v1.0.20261224.4/SgrepVSIX-1.0.20261224.4-x64.zip",
+      "vsixVersion": "1.0.20261224.4",
+      "version": "1.0.20261224.4"
     },
     {
       "product": "Sg",
@@ -53,11 +53,11 @@
       "product": "SgrepVSIX",
       "platform": "ARM64",
       "kind": "vsix-zip",
-      "size": 4014422,
-      "sha256": "7300ca0aa57a323b1b33e40ea37f710b9908dc65429fce5332c17061e616aac3",
-      "url": "https://github.com/yahright/downloads/releases/download/sgrep-vsix-v1.0.20261224.2/SgrepVSIX-1.0.20261224.2-ARM64.zip",
-      "vsixVersion": "1.0.20261224.2",
-      "version": "1.0.20261224.2"
+      "size": 4014645,
+      "sha256": "3ebc045d66daa732a2f58964ae3c9f56b030fe9659319f0547a658ef10914a6e",
+      "url": "https://github.com/yahright/downloads/releases/download/sgrep-vsix-v1.0.20261224.4/SgrepVSIX-1.0.20261224.4-ARM64.zip",
+      "vsixVersion": "1.0.20261224.4",
+      "version": "1.0.20261224.4"
     },
     {
       "product": "Sg",
