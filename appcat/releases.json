@@ -1,15 +1,35 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-24T21:19:02.495Z",
+  "generated_at": "2026-12-24T21:35:29.625Z",
   "releases": [
     {
       "tag_name": "fukatoi-v2.3.0",
-      "name": "Fukatoi 2.3.0（Windows）",
+      "name": "Fukatoi 2.3.0（macOS・Windows）",
       "published_at": "2026-12-24T03:29:03Z",
       "draft": false,
       "prerelease": false,
       "assets": [
+        {
+          "name": "Fukatoi-2.3.0-macos-arm64-app.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v2.3.0/Fukatoi-2.3.0-macos-arm64-app.zip",
+          "size": 118104540
+        },
+        {
+          "name": "Fukatoi-2.3.0-macos-arm64-app.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v2.3.0/Fukatoi-2.3.0-macos-arm64-app.zip.sha256",
+          "size": 100
+        },
+        {
+          "name": "Fukatoi-2.3.0-macos-arm64.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v2.3.0/Fukatoi-2.3.0-macos-arm64.dmg",
+          "size": 128016141
+        },
+        {
+          "name": "Fukatoi-2.3.0-macos-arm64.dmg.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v2.3.0/Fukatoi-2.3.0-macos-arm64.dmg.sha256",
+          "size": 96
+        },
         {
           "name": "Fukatoi-2.3.0-windows-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v2.3.0/Fukatoi-2.3.0-windows-arm64.zip",
