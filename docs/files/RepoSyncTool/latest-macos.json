@@ -1,25 +1,25 @@
 {
-  "version": "0.29.46",
+  "version": "0.29.48",
   "channel": "Beta",
-  "releaseTag": "reposynctool-v0.29.46",
-  "sourceCommit": "c4e2ef126725a05f4e05a24b93f7719330eabea2",
-  "publishedAtUtc": "2026-12-17T08:57:32.4969880+00:00",
-  "notes": "# RepoSyncTool 0.29.46 macOS ベータ\n\n- 左バーのコミットブックマークに、対象コミットの日時を表示します。履歴を絞り込んでいるときも確認できます。\n- ファイル名で絞り込んだ履歴の更新と、連続してチェリーピックするときの待ち時間を短縮しました。\n- チェリーピックの計画画面で、一括変更や説明の編集を見つけやすくしました。ファイル表示で一括変更しても表示が戻らなくなりました。\n- タブが収まらないときは、左右のボタンとホイールで移動できます。\n- 「GitHubから探してクローン」を開くと、リポジトリ一覧を自動で取得します。\r\n",
+  "releaseTag": "reposynctool-v0.29.48",
+  "sourceCommit": "069cccbdc86fd35529e3199a87b42dae836b4879",
+  "publishedAtUtc": "2026-12-24T21:38:02.8186380+00:00",
+  "notes": "# RepoSyncTool 0.29.48 macOS ベータ\n\nWindows 版 0.29.47 の変更と、その後の改善をまとめて収録しています。\n\n- チェリーピックやマージの競合は、左右の原文と保存する内容を全文で見比べながら解消できます。箇所ごとに採用・手編集・取り消しができ、検索と行番号移動にも対応しました。\n- ブランチの切り替え時に「中断して切り替える…」を選ぶと、作業名と次の一手を残せます。使わないブランチは削除せずにアーカイブでき、あとから戻せます。\n- 大きい差分画面のツリー表示で、F7 を続けて押すと先頭に戻ったり、未コミットのファイルを飛ばしたりする問題を修正しました。\n- 一覧タブを常に左端に固定しました。左バーの「アクティブ」では、休眠中を除いたリポジトリだけを表示できます。\n- よく使うリポジトリのタブをピン留めできます。ピン留めしたタブは一覧の右に並び、次に開いたときも順番ごと復元されます。\n- 一覧で ⌘F を押すと、検索欄に移動します。\n- TaCM との連携と NOTE Issues の画面を廃止しました。GitHub の Issue と PR、Git のリモート操作はこれまでどおり使えます。\n",
   "downloads": [
     {
       "platform": "osx-arm64",
       "kind": "app-zip",
-      "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.46/RepoSyncTool-0.29.46-osx-arm64.zip",
-      "sha256": "d37d6a120d1dc0f89bbaf1508e3f60c773c80dbc4e1a4fd5b556e60861a2c978",
-      "size": 49722866,
+      "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.48/RepoSyncTool-0.29.48-osx-arm64.zip",
+      "sha256": "f35b7bb2c183bff7519adadafb3e175904c3b909421152f1332c5eb4e8193763",
+      "size": 49712752,
       "signed": true
     },
     {
       "platform": "osx-x64",
       "kind": "app-zip",
-      "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.46/RepoSyncTool-0.29.46-osx-x64.zip",
-      "sha256": "b664c220a2e481ea03b072bc7fc0c89c33500ca9ae311792d1bf47ff8e431ec8",
-      "size": 55440282,
+      "url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.48/RepoSyncTool-0.29.48-osx-x64.zip",
+      "sha256": "350840af8bf66abbd1246a21818f9748b1f78e0afd3881ce30036f1543160272",
+      "size": 55429988,
       "signed": true
     }
   ]
