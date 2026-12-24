@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-24T21:45:40.037Z",
+  "generated_at": "2026-12-24T22:58:04.084Z",
   "releases": [
     {
       "tag_name": "fukatoi-v2.3.0",
@@ -49,6 +49,40 @@
           "name": "Fukatoi-2.3.0-windows-x64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v2.3.0/Fukatoi-2.3.0-windows-x64.zip.sha256",
           "size": 97
+        }
+      ]
+    },
+    {
+      "tag_name": "disk-space-guard-v1.10.0",
+      "name": "Disk Space Guard 1.10.0 (Mac)",
+      "published_at": "2026-12-24T22:57:32Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "appcat-operations.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.10.0/appcat-operations.json",
+          "size": 558
+        },
+        {
+          "name": "DiskSpaceGuard-1.10.0-macos-arm64-app.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.10.0/DiskSpaceGuard-1.10.0-macos-arm64-app.zip",
+          "size": 30796416
+        },
+        {
+          "name": "DiskSpaceGuard-1.10.0-macos-arm64-app.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.10.0/DiskSpaceGuard-1.10.0-macos-arm64-app.zip.sha256",
+          "size": 108
+        },
+        {
+          "name": "DiskSpaceGuard-1.10.0-macos-x64-app.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.10.0/DiskSpaceGuard-1.10.0-macos-x64-app.zip",
+          "size": 33134947
+        },
+        {
+          "name": "DiskSpaceGuard-1.10.0-macos-x64-app.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.10.0/DiskSpaceGuard-1.10.0-macos-x64-app.zip.sha256",
+          "size": 106
         }
       ]
     },
