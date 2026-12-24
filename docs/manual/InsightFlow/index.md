@@ -47,12 +47,12 @@ InsightFlow の使い方をまとめたマニュアルです（試験公開中�
 <!-- insightflow-bundled-help:start -->
 ## 機能ガイド・AI向け説明書
 
-InsightFlow 0.10.74 向けのガイドです。OSごとの配布バージョンが異なる場合があります。HTMLはスクリーンショット付きで、保存すればオフラインでも読めます。
+InsightFlow 0.10.75 向けのガイドです。OSごとの配布バージョンが異なる場合があります。HTMLはスクリーンショット付きで、保存すればオフラインでも読めます。
 
-- [機能ガイド（日本語）](../../files/InsightFlow/help/InsightFlow-Feature-Guide-0.10.74.ja.html)
-- [Feature Guide (English)](../../files/InsightFlow/help/InsightFlow-Feature-Guide-0.10.74.en.html)
-- [AI用ヘルプ（日本語）](../../files/InsightFlow/help/InsightFlow-Help-0.10.74.ja.md)
-- [AI Help (English)](../../files/InsightFlow/help/InsightFlow-Help-0.10.74.en.md)
+- [機能ガイド（日本語）](../../files/InsightFlow/help/InsightFlow-Feature-Guide-0.10.75.ja.html)
+- [Feature Guide (English)](../../files/InsightFlow/help/InsightFlow-Feature-Guide-0.10.75.en.html)
+- [AI用ヘルプ（日本語）](../../files/InsightFlow/help/InsightFlow-Help-0.10.75.ja.md)
+- [AI Help (English)](../../files/InsightFlow/help/InsightFlow-Help-0.10.75.en.md)
 <!-- insightflow-bundled-help:end -->
 
 ---

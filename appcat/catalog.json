@@ -151,7 +151,7 @@
       "name": "InsightFlow",
       "type": "gui",
       "description": "Avalonia 製デスクトップアプリ",
-      "latest": "0.10.64",
+      "latest": "0.10.75",
       "detect": {
         "darwin": {
           "bundle_id": "io.github.yahright.insightflow"
@@ -164,11 +164,11 @@
         {
           "os": "darwin",
           "arch": "arm64",
-          "version": "0.10.64",
+          "version": "0.10.75",
           "kind": "zip",
-          "url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.64/InsightFlow-0.10.64-osx-arm64-app.zip",
-          "sha256": "5a052b40337789bb2800801a75f33ef504e800e411acdfdcda6ec2b399276fb9",
-          "size": 105557137,
+          "url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.75/InsightFlow-0.10.75-osx-arm64-app.zip",
+          "sha256": "67986ad249eb590134d02788320ea2233d4390dff184fbd6d645848f1096f91a",
+          "size": 105647594,
           "strip_components": 0,
           "entry": "InsightFlow.app",
           "version_kind": "plist",
