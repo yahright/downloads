@@ -1,8 +1,57 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-24T01:02:17.542Z",
+  "generated_at": "2026-12-24T01:45:18.367Z",
   "releases": [
+    {
+      "tag_name": "sgrep-vsix-v1.0.20261224.4",
+      "name": "Sgrep Visual Studio 1.0.20261224.4",
+      "published_at": "2026-12-24T01:43:59Z",
+      "draft": false,
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "SgrepVSIX-1.0.20261224.4-ARM64.vsix",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vsix-v1.0.20261224.4/SgrepVSIX-1.0.20261224.4-ARM64.vsix",
+          "size": 4022023
+        },
+        {
+          "name": "SgrepVSIX-1.0.20261224.4-ARM64.vsix.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vsix-v1.0.20261224.4/SgrepVSIX-1.0.20261224.4-ARM64.vsix.sha256",
+          "size": 102
+        },
+        {
+          "name": "SgrepVSIX-1.0.20261224.4-ARM64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vsix-v1.0.20261224.4/SgrepVSIX-1.0.20261224.4-ARM64.zip",
+          "size": 4014645
+        },
+        {
+          "name": "SgrepVSIX-1.0.20261224.4-ARM64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vsix-v1.0.20261224.4/SgrepVSIX-1.0.20261224.4-ARM64.zip.sha256",
+          "size": 101
+        },
+        {
+          "name": "SgrepVSIX-1.0.20261224.4-x64.vsix",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vsix-v1.0.20261224.4/SgrepVSIX-1.0.20261224.4-x64.vsix",
+          "size": 4022018
+        },
+        {
+          "name": "SgrepVSIX-1.0.20261224.4-x64.vsix.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vsix-v1.0.20261224.4/SgrepVSIX-1.0.20261224.4-x64.vsix.sha256",
+          "size": 100
+        },
+        {
+          "name": "SgrepVSIX-1.0.20261224.4-x64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vsix-v1.0.20261224.4/SgrepVSIX-1.0.20261224.4-x64.zip",
+          "size": 4014571
+        },
+        {
+          "name": "SgrepVSIX-1.0.20261224.4-x64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vsix-v1.0.20261224.4/SgrepVSIX-1.0.20261224.4-x64.zip.sha256",
+          "size": 99
+        }
+      ]
+    },
     {
       "tag_name": "fukatoi-v2.2.0",
       "name": "Fukatoi 2.2.0（macOS）",
