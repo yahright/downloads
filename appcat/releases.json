@@ -1,8 +1,62 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-24T22:58:04.084Z",
+  "generated_at": "2026-12-25T13:29:23.813Z",
   "releases": [
+    {
+      "tag_name": "sgrep-vscode-v0.0.49",
+      "name": "Sgrep VS Code 0.0.49",
+      "published_at": "2026-12-25T13:29:10Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "appcat.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vscode-v0.0.49/appcat.json",
+          "size": 665
+        },
+        {
+          "name": "sgrep-vscode-0.0.49-win32-arm64.vsix",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vscode-v0.0.49/sgrep-vscode-0.0.49-win32-arm64.vsix",
+          "size": 12973685
+        },
+        {
+          "name": "sgrep-vscode-0.0.49-win32-arm64.vsix.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vscode-v0.0.49/sgrep-vscode-0.0.49-win32-arm64.vsix.sha256",
+          "size": 104
+        },
+        {
+          "name": "sgrep-vscode-0.0.49-win32-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vscode-v0.0.49/sgrep-vscode-0.0.49-win32-arm64.zip",
+          "size": 12959011
+        },
+        {
+          "name": "sgrep-vscode-0.0.49-win32-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vscode-v0.0.49/sgrep-vscode-0.0.49-win32-arm64.zip.sha256",
+          "size": 103
+        },
+        {
+          "name": "sgrep-vscode-0.0.49-win32-x64.vsix",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vscode-v0.0.49/sgrep-vscode-0.0.49-win32-x64.vsix",
+          "size": 12973684
+        },
+        {
+          "name": "sgrep-vscode-0.0.49-win32-x64.vsix.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vscode-v0.0.49/sgrep-vscode-0.0.49-win32-x64.vsix.sha256",
+          "size": 102
+        },
+        {
+          "name": "sgrep-vscode-0.0.49-win32-x64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vscode-v0.0.49/sgrep-vscode-0.0.49-win32-x64.zip",
+          "size": 12959005
+        },
+        {
+          "name": "sgrep-vscode-0.0.49-win32-x64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vscode-v0.0.49/sgrep-vscode-0.0.49-win32-x64.zip.sha256",
+          "size": 101
+        }
+      ]
+    },
     {
       "tag_name": "fukatoi-v2.3.0",
       "name": "Fukatoi 2.3.0（macOS・Windows）",
@@ -111,6 +165,74 @@
       ]
     },
     {
+      "tag_name": "sgrepx-v0.10.4",
+      "name": "SgrepX 0.10.4 (Windows)",
+      "published_at": "2026-12-25T13:29:04Z",
+      "draft": false,
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "SgrepX-0.10.4-x64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrepx-v0.10.4/SgrepX-0.10.4-x64.zip",
+          "size": 27689623
+        },
+        {
+          "name": "SgrepX-0.10.4-x64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrepx-v0.10.4/SgrepX-0.10.4-x64.zip.sha256",
+          "size": 89
+        }
+      ]
+    },
+    {
+      "tag_name": "sgrep-vsix-v1.0.20261225.1",
+      "name": "Sgrep Visual Studio 1.0.20261225.1",
+      "published_at": "2026-12-25T13:28:55Z",
+      "draft": false,
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "SgrepVSIX-1.0.20261225.1-ARM64.vsix",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vsix-v1.0.20261225.1/SgrepVSIX-1.0.20261225.1-ARM64.vsix",
+          "size": 4045045
+        },
+        {
+          "name": "SgrepVSIX-1.0.20261225.1-ARM64.vsix.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vsix-v1.0.20261225.1/SgrepVSIX-1.0.20261225.1-ARM64.vsix.sha256",
+          "size": 103
+        },
+        {
+          "name": "SgrepVSIX-1.0.20261225.1-ARM64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vsix-v1.0.20261225.1/SgrepVSIX-1.0.20261225.1-ARM64.zip",
+          "size": 4037767
+        },
+        {
+          "name": "SgrepVSIX-1.0.20261225.1-ARM64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vsix-v1.0.20261225.1/SgrepVSIX-1.0.20261225.1-ARM64.zip.sha256",
+          "size": 102
+        },
+        {
+          "name": "SgrepVSIX-1.0.20261225.1-x64.vsix",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vsix-v1.0.20261225.1/SgrepVSIX-1.0.20261225.1-x64.vsix",
+          "size": 4045022
+        },
+        {
+          "name": "SgrepVSIX-1.0.20261225.1-x64.vsix.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vsix-v1.0.20261225.1/SgrepVSIX-1.0.20261225.1-x64.vsix.sha256",
+          "size": 101
+        },
+        {
+          "name": "SgrepVSIX-1.0.20261225.1-x64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vsix-v1.0.20261225.1/SgrepVSIX-1.0.20261225.1-x64.zip",
+          "size": 4037771
+        },
+        {
+          "name": "SgrepVSIX-1.0.20261225.1-x64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vsix-v1.0.20261225.1/SgrepVSIX-1.0.20261225.1-x64.zip.sha256",
+          "size": 100
+        }
+      ]
+    },
+    {
       "tag_name": "sgrep-vsix-v1.0.20261224.4",
       "name": "Sgrep Visual Studio 1.0.20261224.4",
       "published_at": "2026-12-24T01:43:59Z",
@@ -160,6 +282,103 @@
       ]
     },
     {
+      "tag_name": "sgrep-v0.11.5",
+      "name": "Sgrep / sg 0.11.5",
+      "published_at": "2026-12-25T13:28:52Z",
+      "draft": false,
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "Sg-0.11.5-ARM64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-v0.11.5/Sg-0.11.5-ARM64.zip",
+          "size": 1585178
+        },
+        {
+          "name": "Sg-0.11.5-ARM64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-v0.11.5/Sg-0.11.5-ARM64.zip.sha256",
+          "size": 87
+        },
+        {
+          "name": "Sg-0.11.5-x64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-v0.11.5/Sg-0.11.5-x64.zip",
+          "size": 1664519
+        },
+        {
+          "name": "Sg-0.11.5-x64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-v0.11.5/Sg-0.11.5-x64.zip.sha256",
+          "size": 85
+        },
+        {
+          "name": "SgrepGUI-0.11.5-ARM64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-v0.11.5/SgrepGUI-0.11.5-ARM64-portable.zip",
+          "size": 3745633
+        },
+        {
+          "name": "SgrepGUI-0.11.5-ARM64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-v0.11.5/SgrepGUI-0.11.5-ARM64-portable.zip.sha256",
+          "size": 102
+        },
+        {
+          "name": "SgrepGUI-0.11.5-x64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-v0.11.5/SgrepGUI-0.11.5-x64-portable.zip",
+          "size": 3383676
+        },
+        {
+          "name": "SgrepGUI-0.11.5-x64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-v0.11.5/SgrepGUI-0.11.5-x64-portable.zip.sha256",
+          "size": 100
+        }
+      ]
+    },
+    {
+      "tag_name": "sgrep-cache-v0.10.4",
+      "name": "Sgrep Cache Service / Manager 0.10.4",
+      "published_at": "2026-12-25T13:29:01Z",
+      "draft": false,
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "SgrepCacheService-0.10.4-x64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-cache-v0.10.4/SgrepCacheService-0.10.4-x64.zip",
+          "size": 26324596
+        },
+        {
+          "name": "SgrepCacheService-0.10.4-x64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-cache-v0.10.4/SgrepCacheService-0.10.4-x64.zip.sha256",
+          "size": 100
+        }
+      ]
+    },
+    {
+      "tag_name": "sga-v0.6.7",
+      "name": "SGA 0.6.7",
+      "published_at": "2026-12-25T13:28:58Z",
+      "draft": false,
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "SGA-0.6.7-ARM64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sga-v0.6.7/SGA-0.6.7-ARM64.zip",
+          "size": 5176735
+        },
+        {
+          "name": "SGA-0.6.7-ARM64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sga-v0.6.7/SGA-0.6.7-ARM64.zip.sha256",
+          "size": 87
+        },
+        {
+          "name": "SGA-0.6.7-x64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sga-v0.6.7/SGA-0.6.7-x64.zip",
+          "size": 5216617
+        },
+        {
+          "name": "SGA-0.6.7-x64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sga-v0.6.7/SGA-0.6.7-x64.zip.sha256",
+          "size": 85
+        }
+      ]
+    },
+    {
       "tag_name": "reposynctool-v0.29.48",
       "name": "RepoSyncTool 0.29.48 (macOS beta)",
       "published_at": "2026-12-24T21:41:23Z",
@@ -204,6 +423,35 @@
           "name": "oremerge-0.2.1-macos-arm64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/oremerge-v0.2.1/oremerge-0.2.1-macos-arm64.zip.sha256",
           "size": 97
+        }
+      ]
+    },
+    {
+      "tag_name": "logexplorer-v0.1.20",
+      "name": "LogExplorer 0.1.20",
+      "published_at": "2026-12-25T13:29:07Z",
+      "draft": false,
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "LogExplorer-0.1.20-x64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/logexplorer-v0.1.20/LogExplorer-0.1.20-x64.zip",
+          "size": 1486012
+        },
+        {
+          "name": "LogExplorer-0.1.20-x64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/logexplorer-v0.1.20/LogExplorer-0.1.20-x64.zip.sha256",
+          "size": 94
+        },
+        {
+          "name": "LogExplorer-GUI-0.1.20-x64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/logexplorer-v0.1.20/LogExplorer-GUI-0.1.20-x64.zip",
+          "size": 25070581
+        },
+        {
+          "name": "LogExplorer-GUI-0.1.20-x64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/logexplorer-v0.1.20/LogExplorer-GUI-0.1.20-x64.zip.sha256",
+          "size": 98
         }
       ]
     },
