@@ -1,18 +1,18 @@
 {
-  "version": "0.10.3",
+  "version": "0.10.4",
   "channel": "Beta",
-  "tag": "sgrepx-v0.10.3",
-  "releaseDateUtc": "2026-11-26T23:37:21Z",
-  "notesUrl": "https://github.com/yahright/downloads/releases/tag/sgrepx-v0.10.3",
+  "tag": "sgrepx-v0.10.4",
+  "releaseDateUtc": "2026-12-25T13:23:49Z",
+  "notesUrl": "https://github.com/yahright/downloads/releases/tag/sgrepx-v0.10.4",
   "downloads": [
     {
       "product": "SgrepX",
       "platform": "x64",
       "kind": "gui-zip",
-      "size": 27677321,
-      "sha256": "f7b4b3a0775c7141446704893a978c5ec06c6e90a90aee252737453e43cdaeb8",
-      "url": "https://github.com/yahright/downloads/releases/download/sgrepx-v0.10.3/SgrepX-0.10.3-x64.zip",
-      "version": "0.10.3"
+      "size": 27689623,
+      "sha256": "82dd795b2fa89865279f4683493e9d1465b1c788095e72800916510d7a5226c1",
+      "url": "https://github.com/yahright/downloads/releases/download/sgrepx-v0.10.4/SgrepX-0.10.4-x64.zip",
+      "version": "0.10.4"
     },
     {
       "product": "SgrepX",

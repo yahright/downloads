@@ -1,63 +1,63 @@
 {
-  "version": "0.11.4",
+  "version": "0.11.5",
   "channel": "Beta",
-  "tag": "sgrep-v0.11.4",
-  "releaseDateUtc": "2026-11-27T00:43:05Z",
-  "notesUrl": "https://github.com/yahright/downloads/releases/tag/sgrep-v0.11.4",
+  "tag": "sgrep-v0.11.5",
+  "releaseDateUtc": "2026-12-25T13:23:49Z",
+  "notesUrl": "https://github.com/yahright/downloads/releases/tag/sgrep-v0.11.5",
   "downloads": [
     {
       "product": "Sg",
       "platform": "x64",
       "kind": "cli-zip",
-      "size": 1703220,
-      "sha256": "7e41615bb3bcc49c6bb8cb46a05b908731d155dcd37db6e5551f1fc6e29dd45a",
-      "url": "https://github.com/yahright/downloads/releases/download/sgrep-v0.11.4/Sg-0.11.4-x64.zip"
+      "size": 1664519,
+      "sha256": "14b6495854a79b2aa2d71c7013a1943e375b0d2b7ea04c9f98e7decf998b11d6",
+      "url": "https://github.com/yahright/downloads/releases/download/sgrep-v0.11.5/Sg-0.11.5-x64.zip"
     },
     {
       "product": "SgrepGUI",
       "platform": "x64",
       "kind": "gui-portable-zip",
-      "size": 3370738,
-      "sha256": "0fdef685d976d5f825595fcfbdd6fd9e01d37761544c4711dccc94380e5dc861",
-      "url": "https://github.com/yahright/downloads/releases/download/sgrep-v0.11.3/SgrepGUI-0.11.3-x64-portable.zip",
-      "version": "0.11.3"
+      "size": 3383676,
+      "sha256": "c0d844faa9f8ff1df14dfb200374a1da8b4f77ffda5f96749f3e56d79e3ad440",
+      "url": "https://github.com/yahright/downloads/releases/download/sgrep-v0.11.5/SgrepGUI-0.11.5-x64-portable.zip",
+      "version": "0.11.5"
     },
     {
       "product": "SgrepVSIX",
       "platform": "x64",
       "kind": "vsix-zip",
-      "size": 4014571,
-      "sha256": "fa12ff0ef7e12ab5f53cc32743846b001390b97fe5befd03e2875fb8342eb780",
-      "url": "https://github.com/yahright/downloads/releases/download/sgrep-vsix-v1.0.20261224.4/SgrepVSIX-1.0.20261224.4-x64.zip",
-      "vsixVersion": "1.0.20261224.4",
-      "version": "1.0.20261224.4"
+      "size": 4037771,
+      "sha256": "e747b4bf35aa4e756603352acc585d9316b036c72883921af18a32ed1038eb07",
+      "url": "https://github.com/yahright/downloads/releases/download/sgrep-vsix-v1.0.20261225.1/SgrepVSIX-1.0.20261225.1-x64.zip",
+      "vsixVersion": "1.0.20261225.1",
+      "version": "1.0.20261225.1"
     },
     {
       "product": "Sg",
       "platform": "ARM64",
       "kind": "cli-zip",
-      "size": 1625404,
-      "sha256": "e2b90515b688d2cec98f2ece53f69c26721495ec3ba44aec21f08b40e36fd1e5",
-      "url": "https://github.com/yahright/downloads/releases/download/sgrep-v0.11.4/Sg-0.11.4-ARM64.zip"
+      "size": 1585178,
+      "sha256": "8118b4a265ef8bb1cef56ee576cd67f3175eb087c3866fd4172b2171ec140713",
+      "url": "https://github.com/yahright/downloads/releases/download/sgrep-v0.11.5/Sg-0.11.5-ARM64.zip"
     },
     {
       "product": "SgrepGUI",
       "platform": "ARM64",
       "kind": "gui-portable-zip",
-      "size": 3733865,
-      "sha256": "d8e049743ae8c05ed658ad6c940823c3e05471cc0c8795a83fd6848badc268e4",
-      "url": "https://github.com/yahright/downloads/releases/download/sgrep-v0.11.3/SgrepGUI-0.11.3-ARM64-portable.zip",
-      "version": "0.11.3"
+      "size": 3745633,
+      "sha256": "e0b27b0d2e8c36e3cc0a26e9fa1d3efb9e191061872b37af10a5850cbf1ebbe3",
+      "url": "https://github.com/yahright/downloads/releases/download/sgrep-v0.11.5/SgrepGUI-0.11.5-ARM64-portable.zip",
+      "version": "0.11.5"
     },
     {
       "product": "SgrepVSIX",
       "platform": "ARM64",
       "kind": "vsix-zip",
-      "size": 4014645,
-      "sha256": "3ebc045d66daa732a2f58964ae3c9f56b030fe9659319f0547a658ef10914a6e",
-      "url": "https://github.com/yahright/downloads/releases/download/sgrep-vsix-v1.0.20261224.4/SgrepVSIX-1.0.20261224.4-ARM64.zip",
-      "vsixVersion": "1.0.20261224.4",
-      "version": "1.0.20261224.4"
+      "size": 4037767,
+      "sha256": "c2a254c8de2e8a3b23dbc2722262dbcc6a0e51b7d8e9a1f120369b33c666bc72",
+      "url": "https://github.com/yahright/downloads/releases/download/sgrep-vsix-v1.0.20261225.1/SgrepVSIX-1.0.20261225.1-ARM64.zip",
+      "vsixVersion": "1.0.20261225.1",
+      "version": "1.0.20261225.1"
     },
     {
       "product": "Sg",

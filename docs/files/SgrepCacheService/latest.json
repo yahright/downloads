@@ -1,17 +1,17 @@
 {
-  "version": "0.10.3",
+  "version": "0.10.4",
   "channel": "Beta",
-  "tag": "sgrep-cache-v0.10.3",
-  "releaseDateUtc": "2026-11-26T23:37:21Z",
-  "notesUrl": "https://github.com/yahright/downloads/releases/tag/sgrep-cache-v0.10.3",
+  "tag": "sgrep-cache-v0.10.4",
+  "releaseDateUtc": "2026-12-25T13:23:49Z",
+  "notesUrl": "https://github.com/yahright/downloads/releases/tag/sgrep-cache-v0.10.4",
   "downloads": [
     {
       "product": "SgrepCacheService",
       "platform": "x64",
       "kind": "service-zip",
-      "size": 26310442,
-      "sha256": "e0ccaa6b2e825b4bc0b5e523fc1471591712a025de8f35efa61e2f5099605f66",
-      "url": "https://github.com/yahright/downloads/releases/download/sgrep-cache-v0.10.3/SgrepCacheService-0.10.3-x64.zip"
+      "size": 26324596,
+      "sha256": "9a268502d018ef07b5e56861b4bc9f26f3205ca7e660e46e7b524b81092d4fcf",
+      "url": "https://github.com/yahright/downloads/releases/download/sgrep-cache-v0.10.4/SgrepCacheService-0.10.4-x64.zip"
     },
     {
       "product": "SgrepCacheService",

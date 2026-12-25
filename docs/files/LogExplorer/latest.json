@@ -1,25 +1,25 @@
 {
-  "version": "0.1.19",
+  "version": "0.1.20",
   "channel": "Beta",
-  "tag": "logexplorer-v0.1.19",
-  "releaseDateUtc": "2026-11-26T23:37:21Z",
-  "notesUrl": "https://github.com/yahright/downloads/releases/tag/logexplorer-v0.1.19",
+  "tag": "logexplorer-v0.1.20",
+  "releaseDateUtc": "2026-12-25T13:23:49Z",
+  "notesUrl": "https://github.com/yahright/downloads/releases/tag/logexplorer-v0.1.20",
   "downloads": [
     {
       "product": "LogExplorer",
       "platform": "x64",
       "kind": "cli-zip",
       "size": 1486012,
-      "sha256": "ab07a46b9aac52d98d6ae6631cd79e1d60afb8eda4ac37eef92c5f4c4a25c03c",
-      "url": "https://github.com/yahright/downloads/releases/download/logexplorer-v0.1.19/LogExplorer-0.1.19-x64.zip"
+      "sha256": "2af7f73e936bfe7e23ec75e9111fe687f211f6b9bc656b9418fa57dad716fe98",
+      "url": "https://github.com/yahright/downloads/releases/download/logexplorer-v0.1.20/LogExplorer-0.1.20-x64.zip"
     },
     {
       "product": "LogExplorer",
       "platform": "x64",
       "kind": "gui-zip",
-      "size": 25070580,
-      "sha256": "04e1ef74aa1d7794fd687744591beab0bcce54b1d8adf33b13c71c1cc49be3e4",
-      "url": "https://github.com/yahright/downloads/releases/download/logexplorer-v0.1.19/LogExplorer-GUI-0.1.19-x64.zip"
+      "size": 25070581,
+      "sha256": "acb948d2dbbe84b85f1958362f2ba95b3cf4c701c338d27f80642473df401e7c",
+      "url": "https://github.com/yahright/downloads/releases/download/logexplorer-v0.1.20/LogExplorer-GUI-0.1.20-x64.zip"
     }
   ]
 }
