@@ -1,25 +1,25 @@
 {
-  "version": "0.6.7",
+  "version": "0.6.8",
   "channel": "Beta",
-  "tag": "sga-v0.6.7",
-  "releaseDateUtc": "2026-12-25T13:23:49Z",
-  "notesUrl": "https://github.com/yahright/downloads/releases/tag/sga-v0.6.7",
+  "tag": "sga-v0.6.8",
+  "releaseDateUtc": "2026-12-25T20:50:25Z",
+  "notesUrl": "https://github.com/yahright/downloads/releases/tag/sga-v0.6.8",
   "downloads": [
     {
       "product": "SGA",
       "platform": "x64",
       "kind": "cli-zip",
-      "size": 5216617,
-      "sha256": "f5ed1d2e65840ce56b0ef6e8e2071e601db577b0d91e45944b893223929c9ede",
-      "url": "https://github.com/yahright/downloads/releases/download/sga-v0.6.7/SGA-0.6.7-x64.zip"
+      "size": 5216712,
+      "sha256": "22986869785512c9b1cd6e140caad7dbeb124d28c40247edeb7b7b51ca9c4e3c",
+      "url": "https://github.com/yahright/downloads/releases/download/sga-v0.6.8/SGA-0.6.8-x64.zip"
     },
     {
       "product": "SGA",
       "platform": "ARM64",
       "kind": "cli-zip",
-      "size": 5176735,
-      "sha256": "daa5ecae03840176c89248b05751c6c6e5b72767f6563450105e4105149456a5",
-      "url": "https://github.com/yahright/downloads/releases/download/sga-v0.6.7/SGA-0.6.7-ARM64.zip"
+      "size": 5176734,
+      "sha256": "07d56b7a9bec2ddbd5b5fb1346ba11450e4799d3d9646ca8a2108ca4483a0ae9",
+      "url": "https://github.com/yahright/downloads/releases/download/sga-v0.6.8/SGA-0.6.8-ARM64.zip"
     },
     {
       "product": "SGA",
