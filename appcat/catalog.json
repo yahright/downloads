@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-26T02:47:55Z",
+  "generated_at": "2026-12-26T03:12:23Z",
   "packages": [
     {
       "id": "svolti",
@@ -14,8 +14,8 @@
         "プレイリスト",
         "CUE"
       ],
-      "latest": "0.2.2",
-      "icon_url": "https://github.com/yahright/downloads/releases/download/svolti-v0.2.2/icon.png",
+      "latest": "0.2.3",
+      "icon_url": "https://github.com/yahright/downloads/releases/download/svolti-v0.2.3/icon.png",
       "detect": {
         "darwin": {
           "bundle_id": "com.yahright.svolti"
@@ -34,11 +34,11 @@
           "os": "darwin",
           "arch": "arm64",
           "min_os": "27.2",
-          "version": "0.2.2",
+          "version": "0.2.3",
           "kind": "zip",
-          "url": "https://github.com/yahright/downloads/releases/download/svolti-v0.2.2/Svolti-0.2.2-macos-arm64-app.zip",
-          "sha256": "b0cc68262bc2735e2ff17a2f204acff40a937c63c85f26635898695e8dac4404",
-          "size": 40810872,
+          "url": "https://github.com/yahright/downloads/releases/download/svolti-v0.2.3/Svolti-0.2.3-macos-arm64-app.zip",
+          "sha256": "d7fc80379a6400ac60dd75925f6a38fa6fed25c82fe614a04650dd3ca84822e4",
+          "size": 40815214,
           "strip_components": 0,
           "entry": "Svolti.app",
           "version_kind": "plist",

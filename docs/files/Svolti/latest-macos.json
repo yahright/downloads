@@ -1,23 +1,23 @@
 {
-  "version": "0.2.2",
+  "version": "0.2.3",
   "channel": "Beta",
   "minimumSystemVersion": "27.2",
-  "notesUrl": "https://github.com/yahright/downloads/releases/tag/svolti-v0.2.2",
-  "notes": "- 再生バーの星で曲をお気に入りに登録できるようになりました。曲一覧の右クリックでは複数曲をまとめて登録・解除できます。\n- サイドバーの「お気に入り」で登録した曲を一覧表示し、その中から検索できます。\n- 検索欄や曲一覧で Esc を押すと、開いているプレイリストや選択中のアーティストを保ったまま検索を解除できます。\n- 再生位置と音量のスライダーを細いバーと丸いつまみに変更しました。",
+  "notesUrl": "https://github.com/yahright/downloads/releases/tag/svolti-v0.2.3",
+  "notes": "- タブの右にある「＋」または ⌘T で、今のタブを残したまま別のプレイリストを開いたり、新しく作成したりできます。\n- サイドバーでプレイリストを右クリックして「新しいタブで開く」を選べます。すでに開いている場合は、そのタブに切り替わります。\n- サイドバーの「プレイリスト」見出しにある新規作成ボタンの「＋」が見えるようにしました。",
   "downloads": [
     {
       "platform": "osx-arm64",
       "kind": "app-zip",
-      "url": "https://github.com/yahright/downloads/releases/download/svolti-v0.2.2/Svolti-0.2.2-macos-arm64-app.zip",
-      "sha256": "b0cc68262bc2735e2ff17a2f204acff40a937c63c85f26635898695e8dac4404",
-      "size": 40810872
+      "url": "https://github.com/yahright/downloads/releases/download/svolti-v0.2.3/Svolti-0.2.3-macos-arm64-app.zip",
+      "sha256": "d7fc80379a6400ac60dd75925f6a38fa6fed25c82fe614a04650dd3ca84822e4",
+      "size": 40815214
     },
     {
       "platform": "osx-arm64",
       "kind": "dmg",
-      "url": "https://github.com/yahright/downloads/releases/download/svolti-v0.2.2/Svolti-0.2.2-macos-arm64.dmg",
-      "sha256": "70d8539ec94c58060cb157e41677f10853be6f5f262b741b727d2ceab7c59c40",
-      "size": 44810246
+      "url": "https://github.com/yahright/downloads/releases/download/svolti-v0.2.3/Svolti-0.2.3-macos-arm64.dmg",
+      "sha256": "f71b319a814069d658d46eb60786620dac467e1d9113e847c53e9d121c5c0808",
+      "size": 44828072
     }
   ]
 }
