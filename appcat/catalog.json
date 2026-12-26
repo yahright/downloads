@@ -1,7 +1,69 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-24T22:58:08Z",
+  "generated_at": "2026-12-26T01:08:14Z",
   "packages": [
+    {
+      "id": "kumodana",
+      "name": "Kumodana",
+      "type": "gui",
+      "description": "PDF・EPUB・Web記事を読み、引用元に戻れるノートを作成。AI連携には別途Claude CodeまたはCodex CLIとログインが必要です。初回配布版ではDropbox接続は未設定です。",
+      "category": "education",
+      "secondary_category": "ai",
+      "tags": [
+        "PDF",
+        "EPUB",
+        "読書",
+        "ノート",
+        "Web記事"
+      ],
+      "latest": "0.1.0",
+      "published_at": "2026-12-26T01:07:52Z",
+      "icon_url": "https://github.com/yahright/downloads/releases/download/kumodana-v0.1.0/icon.png",
+      "detect": {
+        "darwin": {
+          "bundle_id": "dev.kumodana.mac"
+        }
+      },
+      "signer": {
+        "darwin_team_id": "529DV36G29"
+      },
+      "data_paths": {
+        "darwin": [
+          "~/Library/Application Support/Kumodana",
+          "~/Library/Preferences/dev.kumodana.mac.plist"
+        ]
+      },
+      "artifacts": [
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "min_os": "15.0",
+          "version": "0.1.0",
+          "kind": "zip",
+          "url": "https://github.com/yahright/downloads/releases/download/kumodana-v0.1.0/kumodana-0.1.0-macos-arm64.zip",
+          "sha256": "762afa6f7d7cc3a7fbd9f93757d62798289c4c1c3fd2f9ef37af49093ec573d3",
+          "size": 6269902,
+          "strip_components": 0,
+          "entry": "Kumodana.app",
+          "version_kind": "plist",
+          "version_field": "CFBundleShortVersionString",
+          "operations": {
+            "entry": "Kumodana.app",
+            "install_location": "applications",
+            "install": "place",
+            "uninstall": "owned",
+            "backup": {
+              "method": "paths",
+              "data_paths": [
+                "~/Library/Application Support/Kumodana",
+                "~/Library/Preferences/dev.kumodana.mac.plist"
+              ]
+            },
+            "restore": "paths"
+          }
+        }
+      ]
+    },
     {
       "id": "deckstudio",
       "name": "Deck Studio",
