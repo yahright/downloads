@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-26T22:34:21.660Z",
+  "generated_at": "2026-12-26T22:43:00.178Z",
   "releases": [
     {
       "tag_name": "orecam-v0.6.0",
@@ -87,6 +87,30 @@
           "name": "OreCam-0.4.0.dmg.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/orecam-v0.4.0/OreCam-0.4.0.dmg.sha256",
           "size": 83
+        }
+      ]
+    },
+    {
+      "tag_name": "kumodana-v1.7.0",
+      "name": "Kumodana 1.7.0 (Android)",
+      "published_at": "2026-12-26T22:42:22Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "icon.png",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.7.0/icon.png",
+          "size": 69079
+        },
+        {
+          "name": "kumodana-1.7.0-android-arm64.apk",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.7.0/kumodana-1.7.0-android-arm64.apk",
+          "size": 28681641
+        },
+        {
+          "name": "kumodana-1.7.0-android-arm64.apk.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.7.0/kumodana-1.7.0-android-arm64.apk.sha256",
+          "size": 99
         }
       ]
     },
