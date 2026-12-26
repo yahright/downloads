@@ -1,8 +1,47 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-26T01:09:10.377Z",
+  "generated_at": "2026-12-26T01:29:14.018Z",
   "releases": [
+    {
+      "tag_name": "svolti-v0.2.2",
+      "name": "Svolti 0.2.2",
+      "published_at": "2026-12-26T01:28:46Z",
+      "draft": false,
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "appcat-operations.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/svolti-v0.2.2/appcat-operations.json",
+          "size": 633
+        },
+        {
+          "name": "icon.png",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/svolti-v0.2.2/icon.png",
+          "size": 66618
+        },
+        {
+          "name": "Svolti-0.2.2-macos-arm64-app.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/svolti-v0.2.2/Svolti-0.2.2-macos-arm64-app.zip",
+          "size": 40810872
+        },
+        {
+          "name": "Svolti-0.2.2-macos-arm64-app.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/svolti-v0.2.2/Svolti-0.2.2-macos-arm64-app.zip.sha256",
+          "size": 99
+        },
+        {
+          "name": "Svolti-0.2.2-macos-arm64.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/svolti-v0.2.2/Svolti-0.2.2-macos-arm64.dmg",
+          "size": 44810246
+        },
+        {
+          "name": "Svolti-0.2.2-macos-arm64.dmg.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/svolti-v0.2.2/Svolti-0.2.2-macos-arm64.dmg.sha256",
+          "size": 95
+        }
+      ]
+    },
     {
       "tag_name": "kumodana-v0.1.0",
       "name": "Kumodana 0.1.0",
