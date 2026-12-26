@@ -5,11 +5,11 @@ title: OreCam
 
 # OreCam
 
-## macOS 版 0.5.0
+## macOS 版 0.6.0
 
 Apple Silicon 搭載の Mac（macOS 13 以降）向けです。Developer ID 署名済みで、Apple の公証を取得しています。
 
-**[DMG をダウンロード](https://github.com/yahright/downloads/releases/download/orecam-v0.5.0/OreCam-0.5.0.dmg)** · [SHA-256](https://github.com/yahright/downloads/releases/download/orecam-v0.5.0/OreCam-0.5.0.dmg.sha256)
+**[DMG をダウンロード](https://github.com/yahright/downloads/releases/download/orecam-v0.6.0/OreCam-0.6.0.dmg)** · [SHA-256](https://github.com/yahright/downloads/releases/download/orecam-v0.6.0/OreCam-0.6.0.dmg.sha256)
 
 DMG を開き、OreCam を「アプリケーション」にドラッグしてください。AppCat からは「OreCam」を検索してインストールできます。初回は macOS の画面収録と、マイクを使う場合はマイクのアクセスを許可してください。
 
@@ -21,7 +21,7 @@ DMG を開き、OreCam を「アプリケーション」にドラッグしてく
 
 録画前の音声は保存されません。待機中にウィンドウを閉じるか最小化すると計測が止まり、再表示すると再開します。
 
-録画中も、ミックス前の音量を左右のメーターで確認できます。マイクのメーターが赤く点灯し続けるときは、録画前にメーター横の「−」「＋」でマイクの音量を調整してください。
+録画中にマイクが切断されたときや、8秒以上まったく音が入らないときは警告を出します。メーターは、メニューバーの「メインウィンドウを表示」で確認できます。マイクのメーターが赤く点灯し続けるときは、録画前にメーター横の「−」「＋」でマイクの音量を調整してください。
 
 ### 時刻を決めて録画するには
 
@@ -29,13 +29,17 @@ DMG を開き、OreCam を「アプリケーション」にドラッグしてく
 2. 開始を指定したときは「予約する」を押します。領域録画は、範囲を選んで ● を押すと待機に入ります。
 3. 待機中は OreCam を起動したままにしてください。ウィンドウは閉じて構いません。ふたを閉じるなどして Mac がスリープしている間は、録画を開始できません。
 
-録画中も時計ボタンから、終了の時刻や分数を設定・変更・解除できます。「終了後」では、OreCam の終了、スリープ、シャットダウンを選べます。タイマーで終わったときだけ、60秒のカウントダウンの後に実行します。
+録画中も OreCam のウィンドウの時計ボタンから、終了の時刻や分数を設定・変更・解除できます。「終了後」では、OreCam の終了、スリープ、シャットダウンを選べます。タイマーで終わったときだけ、60秒のカウントダウンの後に実行します。
+
+### 録画中の操作
+
+録画中は、経過時間・一時停止・停止だけの小さなバーになります。領域録画では枠の右下の外側に出て、ドラッグで動かせます。設定の「録画開始時に最小化」がオンなら、領域録画以外ではバーを出さず、メニューバーから操作します。停止タイマーと静止画もメニューバーから使えます。
 
 ### 録画を確認・共有するには
 
 録画一覧で再生すると音量メーターが動き、録画に音が入っているかを確認できます。「共有…」で AirDrop やメールなどに送り、「フォルダを開く」で保存先を Finder に表示できます。
 
-[アプリの ZIP](https://github.com/yahright/downloads/releases/download/orecam-v0.5.0/OreCam-0.5.0-macos-arm64.zip) · [SHA-256](https://github.com/yahright/downloads/releases/download/orecam-v0.5.0/OreCam-0.5.0-macos-arm64.zip.sha256) · [リリースノート](https://github.com/yahright/downloads/releases/tag/orecam-v0.5.0) · [ダウンロード情報 JSON](latest-macos.json)
+[アプリの ZIP](https://github.com/yahright/downloads/releases/download/orecam-v0.6.0/OreCam-0.6.0-macos-arm64.zip) · [SHA-256](https://github.com/yahright/downloads/releases/download/orecam-v0.6.0/OreCam-0.6.0-macos-arm64.zip.sha256) · [リリースノート](https://github.com/yahright/downloads/releases/tag/orecam-v0.6.0) · [ダウンロード情報 JSON](latest-macos.json)
 
 ## Windows 版 0.2.0 Preview
 
