@@ -1,8 +1,37 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-26T03:13:02.427Z",
+  "generated_at": "2026-12-26T03:15:18Z",
   "releases": [
+    {
+      "tag_name": "kumodana-v1.2.1",
+      "name": "Kumodana 1.2.1",
+      "published_at": "2026-12-26T03:15:14Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "appcat-operations.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.2.1/appcat-operations.json",
+          "size": 880
+        },
+        {
+          "name": "icon.png",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.2.1/icon.png",
+          "size": 69079
+        },
+        {
+          "name": "kumodana-1.2.1-macos-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.2.1/kumodana-1.2.1-macos-arm64.zip",
+          "size": 6413715
+        },
+        {
+          "name": "kumodana-1.2.1-macos-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.2.1/kumodana-1.2.1-macos-arm64.zip.sha256",
+          "size": 97
+        }
+      ]
+    },
     {
       "tag_name": "kumodana-v1.2.0",
       "name": "Kumodana 1.2.0",
