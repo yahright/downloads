@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-26T01:57:31Z",
+  "generated_at": "2026-12-26T02:47:55Z",
   "packages": [
     {
       "id": "svolti",
@@ -62,7 +62,7 @@
       "id": "kumodana",
       "name": "Kumodana",
       "type": "gui",
-      "description": "PDF・EPUB・Web記事を読み、引用元に戻れるノートを作成。AI連携には別途Claude CodeまたはCodex CLIとログインが必要です。初回配布版ではDropbox接続は未設定です。",
+      "description": "MacのKumodana Managerで自分のDropbox専用フォルダにあるPDF・EPUBを整理し、Androidで読みたい本を取得。読書位置・印・ノートの同期は任意です。Dropboxの接続には利用許可または独自のApp keyが必要です。",
       "category": "education",
       "secondary_category": "ai",
       "tags": [
@@ -70,11 +70,11 @@
         "EPUB",
         "読書",
         "ノート",
-        "Web記事"
+        "Dropbox"
       ],
-      "latest": "0.1.0",
-      "published_at": "2026-12-26T01:07:52Z",
-      "icon_url": "https://github.com/yahright/downloads/releases/download/kumodana-v0.1.0/icon.png",
+      "latest": "1.2.0",
+      "published_at": "2026-12-26T02:47:20Z",
+      "icon_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.2.0/icon.png",
       "detect": {
         "darwin": {
           "bundle_id": "dev.kumodana.mac"
@@ -94,11 +94,11 @@
           "os": "darwin",
           "arch": "arm64",
           "min_os": "15.0",
-          "version": "0.1.0",
+          "version": "1.2.0",
           "kind": "zip",
-          "url": "https://github.com/yahright/downloads/releases/download/kumodana-v0.1.0/kumodana-0.1.0-macos-arm64.zip",
-          "sha256": "762afa6f7d7cc3a7fbd9f93757d62798289c4c1c3fd2f9ef37af49093ec573d3",
-          "size": 6269902,
+          "url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.2.0/kumodana-1.2.0-macos-arm64.zip",
+          "sha256": "630dfd1cf7b1cb7f90eaec249509c7a757ffb3e1154f25d125602f609f49b905",
+          "size": 6403093,
           "strip_components": 0,
           "entry": "Kumodana.app",
           "version_kind": "plist",
