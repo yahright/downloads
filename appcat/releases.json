@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-26T02:48:41.610Z",
+  "generated_at": "2026-12-26T03:13:02.427Z",
   "releases": [
     {
       "tag_name": "kumodana-v1.2.0",
@@ -39,6 +39,45 @@
           "name": "kumodana-1.2.0-macos-arm64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.2.0/kumodana-1.2.0-macos-arm64.zip.sha256",
           "size": 97
+        }
+      ]
+    },
+    {
+      "tag_name": "svolti-v0.2.3",
+      "name": "Svolti 0.2.3",
+      "published_at": "2026-12-26T03:12:11Z",
+      "draft": false,
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "appcat-operations.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/svolti-v0.2.3/appcat-operations.json",
+          "size": 633
+        },
+        {
+          "name": "icon.png",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/svolti-v0.2.3/icon.png",
+          "size": 66618
+        },
+        {
+          "name": "Svolti-0.2.3-macos-arm64-app.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/svolti-v0.2.3/Svolti-0.2.3-macos-arm64-app.zip",
+          "size": 40815214
+        },
+        {
+          "name": "Svolti-0.2.3-macos-arm64-app.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/svolti-v0.2.3/Svolti-0.2.3-macos-arm64-app.zip.sha256",
+          "size": 99
+        },
+        {
+          "name": "Svolti-0.2.3-macos-arm64.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/svolti-v0.2.3/Svolti-0.2.3-macos-arm64.dmg",
+          "size": 44828072
+        },
+        {
+          "name": "Svolti-0.2.3-macos-arm64.dmg.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/svolti-v0.2.3/Svolti-0.2.3-macos-arm64.dmg.sha256",
+          "size": 95
         }
       ]
     },
