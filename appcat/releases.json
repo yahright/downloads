@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-26T10:49:23.092Z",
+  "generated_at": "2026-12-26T13:39:43.693Z",
   "releases": [
     {
       "tag_name": "orecam-v0.4.0",
@@ -29,6 +29,45 @@
           "name": "OreCam-0.4.0.dmg.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/orecam-v0.4.0/OreCam-0.4.0.dmg.sha256",
           "size": 83
+        }
+      ]
+    },
+    {
+      "tag_name": "kumodana-v1.5.0",
+      "name": "Kumodana 1.5.0",
+      "published_at": "2026-12-26T13:39:06Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "appcat-operations.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.5.0/appcat-operations.json",
+          "size": 886
+        },
+        {
+          "name": "icon.png",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.5.0/icon.png",
+          "size": 69079
+        },
+        {
+          "name": "kumodana-1.5.0-android-arm64.apk",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.5.0/kumodana-1.5.0-android-arm64.apk",
+          "size": 28616029
+        },
+        {
+          "name": "kumodana-1.5.0-android-arm64.apk.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.5.0/kumodana-1.5.0-android-arm64.apk.sha256",
+          "size": 99
+        },
+        {
+          "name": "kumodana-1.5.0-macos-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.5.0/kumodana-1.5.0-macos-arm64.zip",
+          "size": 6597955
+        },
+        {
+          "name": "kumodana-1.5.0-macos-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.5.0/kumodana-1.5.0-macos-arm64.zip.sha256",
+          "size": 97
         }
       ]
     },
