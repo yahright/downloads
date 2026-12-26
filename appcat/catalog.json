@@ -1,7 +1,63 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-26T01:08:14Z",
+  "generated_at": "2026-12-26T01:28:58Z",
   "packages": [
+    {
+      "id": "svolti",
+      "name": "Svolti",
+      "type": "gui",
+      "description": "Mac 内の FLAC などの音楽ファイルを再生し、アルバムやアーティスト、フォルダ、お気に入りから曲を探せます。",
+      "category": "media",
+      "tags": [
+        "音楽",
+        "FLAC",
+        "プレイリスト",
+        "CUE"
+      ],
+      "latest": "0.2.2",
+      "icon_url": "https://github.com/yahright/downloads/releases/download/svolti-v0.2.2/icon.png",
+      "detect": {
+        "darwin": {
+          "bundle_id": "com.yahright.svolti"
+        }
+      },
+      "signer": {
+        "darwin_team_id": "529DV36G29"
+      },
+      "data_paths": {
+        "darwin": [
+          "~/Library/Application Support/svolti/library.db*"
+        ]
+      },
+      "artifacts": [
+        {
+          "os": "darwin",
+          "arch": "arm64",
+          "min_os": "27.2",
+          "version": "0.2.2",
+          "kind": "zip",
+          "url": "https://github.com/yahright/downloads/releases/download/svolti-v0.2.2/Svolti-0.2.2-macos-arm64-app.zip",
+          "sha256": "b0cc68262bc2735e2ff17a2f204acff40a937c63c85f26635898695e8dac4404",
+          "size": 40810872,
+          "strip_components": 0,
+          "entry": "Svolti.app",
+          "version_kind": "plist",
+          "version_field": "CFBundleShortVersionString",
+          "operations": {
+            "entry": "Svolti.app",
+            "install": "place",
+            "uninstall": "owned",
+            "backup": {
+              "method": "paths",
+              "data_paths": [
+                "~/Library/Application Support/svolti/library.db*"
+              ]
+            },
+            "restore": "paths"
+          }
+        }
+      ]
+    },
     {
       "id": "kumodana",
       "name": "Kumodana",
