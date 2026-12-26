@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-26T01:47:11Z",
+  "generated_at": "2026-12-26T01:57:31Z",
   "packages": [
     {
       "id": "svolti",
@@ -139,27 +139,27 @@
           "os": "windows",
           "arch": "amd64",
           "kind": "zip",
-          "url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.0/DeckStudio-0.18.0-win-x64-portable.zip",
-          "sha256": "77371abaf0a88937c70ca445d522c1bea754ad1cbf410639d6d9b21d99e01cbb",
-          "size": 23814480,
+          "url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.3/DeckStudio-0.18.3-win-x64-portable.zip",
+          "sha256": "b78e46ec3d40f60193e1ddea2f9edd2689fe3b78a75d750e764f4ad9b9ff6ac9",
+          "size": 23819696,
           "strip_components": 0,
           "entry": "Deck Studio.exe",
           "version_kind": "pe",
           "version_field": "FileVersion",
-          "version": "0.18.0"
+          "version": "0.18.3"
         },
         {
           "os": "windows",
           "arch": "arm64",
           "kind": "zip",
-          "url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.0/DeckStudio-0.18.0-win-arm64-portable.zip",
-          "sha256": "6a15d0f5f7b6600c710bb96933b5a6fd58783ec321f3ad941d11dd52da25f124",
-          "size": 23854360,
+          "url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.3/DeckStudio-0.18.3-win-arm64-portable.zip",
+          "sha256": "fc41d1967123e0e939cdab1b6d59b22b85f73dd22cde9b36f426c65b445237f1",
+          "size": 23853261,
           "strip_components": 0,
           "entry": "Deck Studio.exe",
           "version_kind": "pe",
           "version_field": "FileVersion",
-          "version": "0.18.0"
+          "version": "0.18.3"
         },
         {
           "os": "darwin",
