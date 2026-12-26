@@ -5,11 +5,11 @@ title: OreCam
 
 # OreCam
 
-## macOS 版 0.4.0
+## macOS 版 0.5.0
 
 Apple Silicon 搭載の Mac（macOS 13 以降）向けです。Developer ID 署名済みで、Apple の公証を取得しています。
 
-**[DMG をダウンロード](https://github.com/yahright/downloads/releases/download/orecam-v0.4.0/OreCam-0.4.0.dmg)** · [SHA-256](https://github.com/yahright/downloads/releases/download/orecam-v0.4.0/OreCam-0.4.0.dmg.sha256)
+**[DMG をダウンロード](https://github.com/yahright/downloads/releases/download/orecam-v0.5.0/OreCam-0.5.0.dmg)** · [SHA-256](https://github.com/yahright/downloads/releases/download/orecam-v0.5.0/OreCam-0.5.0.dmg.sha256)
 
 DMG を開き、OreCam を「アプリケーション」にドラッグしてください。AppCat からは「OreCam」を検索してインストールできます。初回は macOS の画面収録と、マイクを使う場合はマイクのアクセスを許可してください。
 
@@ -29,11 +29,13 @@ DMG を開き、OreCam を「アプリケーション」にドラッグしてく
 2. 開始を指定したときは「予約する」を押します。領域録画は、範囲を選んで ● を押すと待機に入ります。
 3. 待機中は OreCam を起動したままにしてください。ウィンドウは閉じて構いません。ふたを閉じるなどして Mac がスリープしている間は、録画を開始できません。
 
+録画中も時計ボタンから、終了の時刻や分数を設定・変更・解除できます。「終了後」では、OreCam の終了、スリープ、シャットダウンを選べます。タイマーで終わったときだけ、60秒のカウントダウンの後に実行します。
+
 ### 録画を確認・共有するには
 
 録画一覧で再生すると音量メーターが動き、録画に音が入っているかを確認できます。「共有…」で AirDrop やメールなどに送り、「フォルダを開く」で保存先を Finder に表示できます。
 
-[アプリの ZIP](https://github.com/yahright/downloads/releases/download/orecam-v0.4.0/OreCam-0.4.0-macos-arm64.zip) · [SHA-256](https://github.com/yahright/downloads/releases/download/orecam-v0.4.0/OreCam-0.4.0-macos-arm64.zip.sha256) · [リリースノート](https://github.com/yahright/downloads/releases/tag/orecam-v0.4.0) · [ダウンロード情報 JSON](latest-macos.json)
+[アプリの ZIP](https://github.com/yahright/downloads/releases/download/orecam-v0.5.0/OreCam-0.5.0-macos-arm64.zip) · [SHA-256](https://github.com/yahright/downloads/releases/download/orecam-v0.5.0/OreCam-0.5.0-macos-arm64.zip.sha256) · [リリースノート](https://github.com/yahright/downloads/releases/tag/orecam-v0.5.0) · [ダウンロード情報 JSON](latest-macos.json)
 
 ## Windows 版 0.2.0 Preview
 

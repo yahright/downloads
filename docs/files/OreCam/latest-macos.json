@@ -1,10 +1,15 @@
 {
-  "version": "0.4.0",
+  "version": "0.5.0",
   "channel": "Stable",
   "minimumMacOS": "13.0",
-  "notesUrl": "https://github.com/yahright/downloads/releases/tag/orecam-v0.4.0",
-  "notes": "開始・終了を時刻や分数で指定できる録画タイマーを追加しました。録画一覧では、再生中の音量メーター、共有、保存先フォルダを開く操作が使えます。録画前のマイク音量も 1 dB ずつ調整できます。",
+  "notesUrl": "https://github.com/yahright/downloads/releases/tag/orecam-v0.5.0",
+  "notes": "録画中でも、止める時刻や分数を設定・変更できます。タイマーで終わった後の動作を、何もしない・OreCam を終了・スリープ・シャットダウンから選べます。実行前に60秒のカウントダウンがあり、取り消せます。",
   "notesHistory": [
+    {
+      "version": "0.5.0",
+      "notes": "録画中でも、止める時刻や分数を設定・変更できます。タイマーで終わった後の動作を、何もしない・OreCam を終了・スリープ・シャットダウンから選べます。実行前に60秒のカウントダウンがあり、取り消せます。",
+      "publishedAtUtc": "2026-12-26T14:06:12Z"
+    },
     {
       "version": "0.4.0",
       "notes": "開始・終了を時刻や分数で指定できる録画タイマーを追加しました。録画一覧では、再生中の音量メーター、共有、保存先フォルダを開く操作が使えます。録画前のマイク音量も 1 dB ずつ調整できます。",
@@ -30,16 +35,16 @@
     {
       "platform": "osx-arm64",
       "kind": "app-zip",
-      "url": "https://github.com/yahright/downloads/releases/download/orecam-v0.4.0/OreCam-0.4.0-macos-arm64.zip",
-      "sha256": "5bef8f9be9ba492a1d132ca2733e425a5ee5474dbd75d51460e1308200076f01",
-      "size": 26671607
+      "url": "https://github.com/yahright/downloads/releases/download/orecam-v0.5.0/OreCam-0.5.0-macos-arm64.zip",
+      "sha256": "d8bae5fe6b51005e3411ba3a1fa0628b27aa501e3cb540571d05df901d63ed1b",
+      "size": 26681676
     },
     {
       "platform": "osx-arm64",
       "kind": "dmg",
-      "url": "https://github.com/yahright/downloads/releases/download/orecam-v0.4.0/OreCam-0.4.0.dmg",
-      "sha256": "b256ed892ee0dae9404c34919f936d237da1eed8dd202b3a735f671a3fa114c0",
-      "size": 29845008
+      "url": "https://github.com/yahright/downloads/releases/download/orecam-v0.5.0/OreCam-0.5.0.dmg",
+      "sha256": "2f51d53ba96d1c6c9d8525034a4e3d99513ee09e9afe2c44a0b813b43f60e0b1",
+      "size": 29853178
     }
   ]
 }
