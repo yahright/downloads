@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-26T09:08:11Z",
+  "generated_at": "2026-12-26T13:39:12Z",
   "packages": [
     {
       "id": "svolti",
@@ -72,9 +72,9 @@
         "ノート",
         "Dropbox"
       ],
-      "latest": "1.4.0",
-      "published_at": "2026-12-26T09:07:50Z",
-      "icon_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.4.0/icon.png",
+      "latest": "1.5.0",
+      "published_at": "2026-12-26T13:39:06Z",
+      "icon_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.5.0/icon.png",
       "detect": {
         "darwin": {
           "bundle_id": "dev.kumodana.mac"
@@ -94,11 +94,11 @@
           "os": "darwin",
           "arch": "arm64",
           "min_os": "15.0",
-          "version": "1.4.0",
+          "version": "1.5.0",
           "kind": "zip",
-          "url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.4.0/kumodana-1.4.0-macos-arm64.zip",
-          "sha256": "7b2be30aff9efc10f5324d7646b9f6d4cea241c8e49a5d34af0ef425ca95baca",
-          "size": 6535363,
+          "url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.5.0/kumodana-1.5.0-macos-arm64.zip",
+          "sha256": "d396259da15e085e3cad031d48a6e73a25651ee402cadb0a8c2f8230cd049b1d",
+          "size": 6597955,
           "strip_components": 0,
           "entry": "Kumodana.app",
           "version_kind": "plist",
