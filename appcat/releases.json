@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-26T09:08:51.857Z",
+  "generated_at": "2026-12-26T10:49:23.092Z",
   "releases": [
     {
       "tag_name": "orecam-v0.4.0",
@@ -252,6 +252,30 @@
         {
           "name": "Svolti-0.2.2-macos-arm64.dmg.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/svolti-v0.2.2/Svolti-0.2.2-macos-arm64.dmg.sha256",
+          "size": 95
+        }
+      ]
+    },
+    {
+      "tag_name": "stask-v2.0.20",
+      "name": "Stask 2.0.20 Beta (macOS arm64)",
+      "published_at": "2026-12-26T10:48:51Z",
+      "draft": false,
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "BUILD-INFO.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.0.20/BUILD-INFO.json",
+          "size": 251
+        },
+        {
+          "name": "Stask-2.0.20-macos-arm64.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.0.20/Stask-2.0.20-macos-arm64.dmg",
+          "size": 36680507
+        },
+        {
+          "name": "Stask-2.0.20-macos-arm64.dmg.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.0.20/Stask-2.0.20-macos-arm64.dmg.sha256",
           "size": 95
         }
       ]
