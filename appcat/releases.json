@@ -1,8 +1,37 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-26T13:40:16.971Z",
+  "generated_at": "2026-12-26T14:06:42.787Z",
   "releases": [
+    {
+      "tag_name": "orecam-v0.5.0",
+      "name": "OreCam 0.5.0 (macOS)",
+      "published_at": "2026-12-26T14:06:12Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "OreCam-0.5.0-macos-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/orecam-v0.5.0/OreCam-0.5.0-macos-arm64.zip",
+          "size": 26681676
+        },
+        {
+          "name": "OreCam-0.5.0-macos-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/orecam-v0.5.0/OreCam-0.5.0-macos-arm64.zip.sha256",
+          "size": 95
+        },
+        {
+          "name": "OreCam-0.5.0.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/orecam-v0.5.0/OreCam-0.5.0.dmg",
+          "size": 29853178
+        },
+        {
+          "name": "OreCam-0.5.0.dmg.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/orecam-v0.5.0/OreCam-0.5.0.dmg.sha256",
+          "size": 83
+        }
+      ]
+    },
     {
       "tag_name": "orecam-v0.4.0",
       "name": "OreCam 0.4.0 (macOS)",
