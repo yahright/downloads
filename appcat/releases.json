@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-26T01:29:14.018Z",
+  "generated_at": "2026-12-26T01:47:23.748Z",
   "releases": [
     {
       "tag_name": "svolti-v0.2.2",
@@ -39,6 +39,35 @@
           "name": "Svolti-0.2.2-macos-arm64.dmg.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/svolti-v0.2.2/Svolti-0.2.2-macos-arm64.dmg.sha256",
           "size": 95
+        }
+      ]
+    },
+    {
+      "tag_name": "deckstudio-v0.18.3",
+      "name": "Deck Studio 0.18.3 Beta",
+      "published_at": "2026-12-26T01:46:47Z",
+      "draft": false,
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "DeckStudio-0.18.3-macos-arm64-app.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.3/DeckStudio-0.18.3-macos-arm64-app.zip",
+          "size": 28718744
+        },
+        {
+          "name": "DeckStudio-0.18.3-macos-arm64-app.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.3/DeckStudio-0.18.3-macos-arm64-app.zip.sha256",
+          "size": 104
+        },
+        {
+          "name": "DeckStudio-0.18.3-macos-arm64.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.3/DeckStudio-0.18.3-macos-arm64.dmg",
+          "size": 31912239
+        },
+        {
+          "name": "DeckStudio-0.18.3-macos-arm64.dmg.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.3/DeckStudio-0.18.3-macos-arm64.dmg.sha256",
+          "size": 100
         }
       ]
     },
