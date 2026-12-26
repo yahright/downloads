@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-26T21:52:52.609Z",
+  "generated_at": "2026-12-26T22:08:58.398Z",
   "releases": [
     {
       "tag_name": "orecam-v0.5.0",
@@ -589,6 +589,35 @@
           "name": "DeckStudio-0.18.3-win-x64-portable.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.3/DeckStudio-0.18.3-win-x64-portable.zip.sha256",
           "size": 105
+        }
+      ]
+    },
+    {
+      "tag_name": "aiworkview-v0.1.10",
+      "name": "AI Work View 0.1.10 Beta",
+      "published_at": "2026-12-26T22:08:24Z",
+      "draft": false,
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "AIWorkView-mac-arm64-0.1.10.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.10/AIWorkView-mac-arm64-0.1.10.dmg",
+          "size": 33462443
+        },
+        {
+          "name": "AIWorkView-mac-arm64-0.1.10.dmg.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.10/AIWorkView-mac-arm64-0.1.10.dmg.sha256",
+          "size": 98
+        },
+        {
+          "name": "AIWorkView-mac-arm64-0.1.10.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.10/AIWorkView-mac-arm64-0.1.10.zip",
+          "size": 29344194
+        },
+        {
+          "name": "AIWorkView-mac-arm64-0.1.10.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.10/AIWorkView-mac-arm64-0.1.10.zip.sha256",
+          "size": 98
         }
       ]
     },
