@@ -1,10 +1,15 @@
 {
-  "version": "0.3.2",
+  "version": "0.4.0",
   "channel": "Stable",
   "minimumMacOS": "13.0",
-  "notesUrl": "https://github.com/yahright/downloads/releases/tag/orecam-v0.3.2",
-  "notes": "録画前から PC 音とマイクの音量を自動で確認できます。6秒の制限をなくしました。待機中の音声は保存せず、画面を閉じたり最小化したりすると計測を停止します。",
+  "notesUrl": "https://github.com/yahright/downloads/releases/tag/orecam-v0.4.0",
+  "notes": "開始・終了を時刻や分数で指定できる録画タイマーを追加しました。録画一覧では、再生中の音量メーター、共有、保存先フォルダを開く操作が使えます。録画前のマイク音量も 1 dB ずつ調整できます。",
   "notesHistory": [
+    {
+      "version": "0.4.0",
+      "notes": "開始・終了を時刻や分数で指定できる録画タイマーを追加しました。録画一覧では、再生中の音量メーター、共有、保存先フォルダを開く操作が使えます。録画前のマイク音量も 1 dB ずつ調整できます。",
+      "publishedAtUtc": "2026-12-26T09:08:10Z"
+    },
     {
       "version": "0.3.2",
       "notes": "録画前から PC 音とマイクの音量を自動で確認できます。6秒の制限をなくしました。待機中の音声は保存せず、画面を閉じたり最小化したりすると計測を停止します。",
@@ -25,16 +30,16 @@
     {
       "platform": "osx-arm64",
       "kind": "app-zip",
-      "url": "https://github.com/yahright/downloads/releases/download/orecam-v0.3.2/OreCam-0.3.2-macos-arm64.zip",
-      "sha256": "165fbf830bb0e42df28a2663f96d1060470ecf124f4ff5fdc228fbc91b8481b3",
-      "size": 26642539
+      "url": "https://github.com/yahright/downloads/releases/download/orecam-v0.4.0/OreCam-0.4.0-macos-arm64.zip",
+      "sha256": "5bef8f9be9ba492a1d132ca2733e425a5ee5474dbd75d51460e1308200076f01",
+      "size": 26671607
     },
     {
       "platform": "osx-arm64",
       "kind": "dmg",
-      "url": "https://github.com/yahright/downloads/releases/download/orecam-v0.3.2/OreCam-0.3.2.dmg",
-      "sha256": "f8206811d5d7f4f44ad4272ddd190de2757c9923b61beea10032701ca8385655",
-      "size": 29804817
+      "url": "https://github.com/yahright/downloads/releases/download/orecam-v0.4.0/OreCam-0.4.0.dmg",
+      "sha256": "b256ed892ee0dae9404c34919f936d237da1eed8dd202b3a735f671a3fa114c0",
+      "size": 29845008
     }
   ]
 }
