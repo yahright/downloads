@@ -1,8 +1,47 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-26T01:58:13.488Z",
+  "generated_at": "2026-12-26T02:47:59.061Z",
   "releases": [
+    {
+      "tag_name": "kumodana-v1.2.0",
+      "name": "Kumodana 1.2.0",
+      "published_at": "2026-12-26T02:47:20Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "appcat-operations.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.2.0/appcat-operations.json",
+          "size": 880
+        },
+        {
+          "name": "icon.png",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.2.0/icon.png",
+          "size": 69079
+        },
+        {
+          "name": "kumodana-1.2.0-android-arm64.apk",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.2.0/kumodana-1.2.0-android-arm64.apk",
+          "size": 28293073
+        },
+        {
+          "name": "kumodana-1.2.0-android-arm64.apk.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.2.0/kumodana-1.2.0-android-arm64.apk.sha256",
+          "size": 99
+        },
+        {
+          "name": "kumodana-1.2.0-macos-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.2.0/kumodana-1.2.0-macos-arm64.zip",
+          "size": 6403093
+        },
+        {
+          "name": "kumodana-1.2.0-macos-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.2.0/kumodana-1.2.0-macos-arm64.zip.sha256",
+          "size": 97
+        }
+      ]
+    },
     {
       "tag_name": "svolti-v0.2.2",
       "name": "Svolti 0.2.2",
