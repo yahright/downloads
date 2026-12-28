@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-27T22:33:54.608Z",
+  "generated_at": "2026-12-28T00:08:25.954Z",
   "releases": [
     {
       "tag_name": "mytimerreceiver-v1.1.0",
@@ -73,6 +73,25 @@
           "name": "icon.png",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v1.10.0/icon.png",
           "size": 17591
+        }
+      ]
+    },
+    {
+      "tag_name": "stask-v2.0.22",
+      "name": "Stask 2.0.22",
+      "published_at": "2026-12-28T00:07:53Z",
+      "draft": false,
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "Stask-2.0.22-macos-arm64.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.0.22/Stask-2.0.22-macos-arm64.dmg",
+          "size": 36685735
+        },
+        {
+          "name": "Stask-2.0.22-macos-arm64.dmg.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.0.22/Stask-2.0.22-macos-arm64.dmg.sha256",
+          "size": 95
         }
       ]
     },
