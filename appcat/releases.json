@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-28T21:53:55.368Z",
+  "generated_at": "2026-12-28T23:53:55.433Z",
   "releases": [
     {
       "tag_name": "xshare-v0.4.0",
@@ -135,6 +135,64 @@
           "name": "Orememo-0.0.1-windows-x64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/orememo-v0.0.1/Orememo-0.0.1-windows-x64.zip.sha256",
           "size": 96
+        }
+      ]
+    },
+    {
+      "tag_name": "fukatoi-v2.4.0",
+      "name": "Fukatoi 2.4.0（macOS）",
+      "published_at": "2026-12-28T23:53:29Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "Fukatoi-2.4.0-macos-arm64-app.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v2.4.0/Fukatoi-2.4.0-macos-arm64-app.zip",
+          "size": 117493159
+        },
+        {
+          "name": "Fukatoi-2.4.0-macos-arm64-app.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v2.4.0/Fukatoi-2.4.0-macos-arm64-app.zip.sha256",
+          "size": 100
+        },
+        {
+          "name": "Fukatoi-2.4.0-macos-arm64.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v2.4.0/Fukatoi-2.4.0-macos-arm64.dmg",
+          "size": 127414559
+        },
+        {
+          "name": "Fukatoi-2.4.0-macos-arm64.dmg.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v2.4.0/Fukatoi-2.4.0-macos-arm64.dmg.sha256",
+          "size": 96
+        }
+      ]
+    },
+    {
+      "tag_name": "fukatoi-v1.10.1",
+      "name": "Fukatoi 1.10.1（Android）",
+      "published_at": "2026-12-28T23:53:18Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "appcat-backup-v1.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v1.10.1/appcat-backup-v1.json",
+          "size": 78
+        },
+        {
+          "name": "Fukatoi-1.10.1-android-universal.apk",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v1.10.1/Fukatoi-1.10.1-android-universal.apk",
+          "size": 72045166
+        },
+        {
+          "name": "Fukatoi-1.10.1-android-universal.apk.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v1.10.1/Fukatoi-1.10.1-android-universal.apk.sha256",
+          "size": 103
+        },
+        {
+          "name": "icon.png",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v1.10.1/icon.png",
+          "size": 14496
         }
       ]
     },
