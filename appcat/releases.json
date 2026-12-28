@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-28T06:53:00.457Z",
+  "generated_at": "2026-12-28T08:02:33.107Z",
   "releases": [
     {
       "tag_name": "xshare-v0.3.1",
@@ -77,6 +77,40 @@
           "name": "xshare-0.2.0-macos-arm64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/xshare-v0.2.0/xshare-0.2.0-macos-arm64.zip.sha256",
           "size": 95
+        }
+      ]
+    },
+    {
+      "tag_name": "acros-v0.1.4",
+      "name": "acros 0.1.4 — macOS Beta",
+      "published_at": "2026-12-28T08:01:06Z",
+      "draft": false,
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "acros-0.1.4-macos.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/acros-v0.1.4/acros-0.1.4-macos.json",
+          "size": 2642
+        },
+        {
+          "name": "acros-0.1.4-osx-arm64-app.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/acros-v0.1.4/acros-0.1.4-osx-arm64-app.zip",
+          "size": 33345853
+        },
+        {
+          "name": "acros-0.1.4-osx-arm64-app.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/acros-v0.1.4/acros-0.1.4-osx-arm64-app.zip.sha256",
+          "size": 96
+        },
+        {
+          "name": "acros-0.1.4-osx-arm64.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/acros-v0.1.4/acros-0.1.4-osx-arm64.dmg",
+          "size": 36954711
+        },
+        {
+          "name": "acros-0.1.4-osx-arm64.dmg.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/acros-v0.1.4/acros-0.1.4-osx-arm64.dmg.sha256",
+          "size": 92
         }
       ]
     },
