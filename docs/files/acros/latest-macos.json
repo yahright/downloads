@@ -1,24 +1,24 @@
 {
-  "version": "0.1.3",
+  "version": "0.1.4",
   "channel": "Beta",
-  "notesUrl": "https://github.com/yahright/downloads/releases/tag/acros-v0.1.3",
-  "notes": "# acros 0.1.3 — macOS Beta\n\n「表示」メニューの「見開きでページ全体」で、左右のページを画面に収めて読めるようになりました。縦長と横長のページが混ざる文書では、見開きごとに倍率を調整します。\n\n- 見開き表示では、左右の矢印キーやツールバーの前後ボタンで見開き単位に移動できます。表紙を単独表示する設定にも対応します。\n- 単一ページと見開き表示では、ホイールや Page Up / Page Down でページをめくれます。拡大中はページの端までスクロールすると、次の操作でページが切り替わります。\n- PDFを指定せずに起動すると、空のウィンドウが開きます。サンプルPDFの自動表示をやめました。\n\n## 対象と更新方法\n\nApple Silicon（Mシリーズ）搭載のMac、macOS 26以降が対象です。Developer ID署名・Apple公証済みのDMGとZIPを配布します。\n\n作業中のPDFを保存してacrosを終了し、DMG内のacros.appを「アプリケーション」にドラッグして旧版と入れ替えてください。設定はアプリと別に保存されます。自動更新には対応していません。\n\n## 確認範囲と制限\n\n見開きの倍率とページ移動は自動テストで確認しています。実キーボードやトラックパッドでの操作確認は残っています。\nBeta版のため、大切なPDFは原本を保管してから編集してください。グループ内の文字編集、OCR、墨消し、電子署名の作成・検証、XFA、PDF内JavaScriptは未対応です。\n",
-  "publishedAtUtc": "2026-12-12T19:12:11.516472+00:00",
+  "notesUrl": "https://github.com/yahright/downloads/releases/tag/acros-v0.1.4",
+  "notes": "# acros 0.1.4 — macOS Beta\n\n漫画や縦書きの本など、右綴じのPDFを見開きで正しい順に読めるようになりました。\n\n- ツールバーの「左綴じ／右綴じ」で、見開きの左右を入れ替えられます。「表示」メニューの「左綴じ・右綴じを切り替え」（Command+5）でも切り替わります。\n- 設定はPDFごとに記憶し、次に開いたときも同じ向きで表示します。ファイルを移動・改名した場合は設定し直してください。\n- 右綴じでは、左矢印キーとツールバーの左ボタンで次の見開きへ進みます。横スワイプの向きも逆になります。ホイールと Page Up / Page Down は変わりません。\n- 同梱ライブラリの版を固定し、macOS 26向けにビルドする方式へ変更しました。\n\n## 対象と更新方法\n\nApple Silicon（Mシリーズ）搭載のMac、macOS 26以降が対象です。Developer ID署名・Apple公証済みのDMGとZIPを配布します。\n\n作業中のPDFを保存してacrosを終了し、DMG内のacros.appを「アプリケーション」にドラッグして旧版と入れ替えてください。設定はアプリと別に保存されます。自動更新には対応していません。\n\n## 確認範囲と制限\n\n右綴じの並びとページ移動は自動テストで確認しています。実キーボードやトラックパッドでの操作と、macOS 26の実機での動作の確認は残っています（ビルドと起動の確認はmacOS 27で行いました）。\nBeta版のため、大切なPDFは原本を保管してから編集してください。グループ内の文字編集、OCR、墨消し、電子署名の作成・検証、XFA、PDF内JavaScriptは未対応です。\n",
+  "publishedAtUtc": "2026-12-28T08:00:48.627474+00:00",
   "minimumSystemVersion": "26.0",
   "downloads": [
     {
       "platform": "osx-arm64",
       "kind": "app-zip",
-      "url": "https://github.com/yahright/downloads/releases/download/acros-v0.1.3/acros-0.1.3-osx-arm64-app.zip",
-      "sha256": "cf2e2391eb0c448e851dd026e4699c7518869f8b041dc6188e24df2462d0bb73",
-      "size": 37982037
+      "url": "https://github.com/yahright/downloads/releases/download/acros-v0.1.4/acros-0.1.4-osx-arm64-app.zip",
+      "sha256": "42d4e981583479aee4b206633d75ab5cbe0745296d6de88f366a9747f4c3e348",
+      "size": 33345853
     },
     {
       "platform": "osx-arm64",
       "kind": "dmg",
-      "url": "https://github.com/yahright/downloads/releases/download/acros-v0.1.3/acros-0.1.3-osx-arm64.dmg",
-      "sha256": "feb890e32041532d86d0575a50e305a1922f3daaf050819e5fc15310a77c356a",
-      "size": 41939396
+      "url": "https://github.com/yahright/downloads/releases/download/acros-v0.1.4/acros-0.1.4-osx-arm64.dmg",
+      "sha256": "6c9a8d78e49a237d3bf83d30f470877fad42c6d8ae2b52a30d6df16571cf9878",
+      "size": 36954711
     }
   ]
 }
