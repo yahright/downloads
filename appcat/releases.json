@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-28T21:05:55.044Z",
+  "generated_at": "2026-12-28T21:53:55.368Z",
   "releases": [
     {
       "tag_name": "xshare-v0.4.0",
@@ -135,6 +135,25 @@
           "name": "Orememo-0.0.1-windows-x64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/orememo-v0.0.1/Orememo-0.0.1-windows-x64.zip.sha256",
           "size": 96
+        }
+      ]
+    },
+    {
+      "tag_name": "stask-v2.1.0",
+      "name": "Stask 2.1.0 Beta (macOS arm64)",
+      "published_at": "2026-12-28T21:53:21Z",
+      "draft": false,
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "Stask-2.1.0-macos-arm64.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.1.0/Stask-2.1.0-macos-arm64.dmg",
+          "size": 37106589
+        },
+        {
+          "name": "Stask-2.1.0-macos-arm64.dmg.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.1.0/Stask-2.1.0-macos-arm64.dmg.sha256",
+          "size": 175
         }
       ]
     },
