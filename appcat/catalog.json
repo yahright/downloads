@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-28T01:07:24Z",
+  "generated_at": "2026-12-28T01:39:01Z",
   "packages": [
     {
       "id": "svolti",
@@ -1539,7 +1539,7 @@
       "name": "XShare",
       "type": "gui",
       "description": "近くの端末と同じ Wi-Fi でファイルを直接送受信",
-      "latest": "0.2.0",
+      "latest": "0.3.0",
       "detect": {
         "darwin": {
           "bundle_id": "local.xshare.mac"
@@ -1553,11 +1553,11 @@
           "os": "darwin",
           "arch": "arm64",
           "min_os": "14.0",
-          "version": "0.2.0",
+          "version": "0.3.0",
           "kind": "zip",
-          "url": "https://github.com/yahright/downloads/releases/download/xshare-v0.2.0/xshare-0.2.0-macos-arm64.zip",
-          "sha256": "ce9f5da8c7ef61d1db12b756731167bb5f9c21955d6cd4f9f65325904fdfd9f5",
-          "size": 7349454,
+          "url": "https://github.com/yahright/downloads/releases/download/xshare-v0.3.0/xshare-0.3.0-macos-arm64.zip",
+          "sha256": "06d9d54acaef8dc8ddc288f6fa4f0a39dd052e903f734d83272122d37fedb427",
+          "size": 7408595,
           "strip_components": 0,
           "entry": "xshare.app",
           "version_kind": "plist",
