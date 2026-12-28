@@ -1,8 +1,27 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-28T01:40:05.829Z",
+  "generated_at": "2026-12-28T06:53:00.457Z",
   "releases": [
+    {
+      "tag_name": "xshare-v0.3.1",
+      "name": "XShare 0.3.1（Android）",
+      "published_at": "2026-12-28T06:52:29Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "xshare-0.3.1-android-arm64.apk",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/xshare-v0.3.1/xshare-0.3.1-android-arm64.apk",
+          "size": 15216050
+        },
+        {
+          "name": "xshare-0.3.1-android-arm64.apk.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/xshare-v0.3.1/xshare-0.3.1-android-arm64.apk.sha256",
+          "size": 97
+        }
+      ]
+    },
     {
       "tag_name": "xshare-v0.3.0",
       "name": "XShare 0.3.0",
