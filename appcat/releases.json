@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-29T09:15:37.463Z",
+  "generated_at": "2026-12-29T09:49:14.977Z",
   "releases": [
     {
       "tag_name": "stask-v1.42.0",
@@ -29,6 +29,45 @@
           "name": "Stask-1.42.0-android.aab.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v1.42.0/Stask-1.42.0-android.aab.sha256",
           "size": 91
+        }
+      ]
+    },
+    {
+      "tag_name": "orememo-v0.0.3",
+      "name": "Orememo 0.0.3",
+      "published_at": "2026-12-29T09:48:30Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "Orememo-0.0.3-macos-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/orememo-v0.0.3/Orememo-0.0.3-macos-arm64.zip",
+          "size": 37814778
+        },
+        {
+          "name": "Orememo-0.0.3-macos-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/orememo-v0.0.3/Orememo-0.0.3-macos-arm64.zip.sha256",
+          "size": 96
+        },
+        {
+          "name": "Orememo-0.0.3-windows-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/orememo-v0.0.3/Orememo-0.0.3-windows-arm64.zip",
+          "size": 33447468
+        },
+        {
+          "name": "Orememo-0.0.3-windows-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/orememo-v0.0.3/Orememo-0.0.3-windows-arm64.zip.sha256",
+          "size": 98
+        },
+        {
+          "name": "Orememo-0.0.3-windows-x64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/orememo-v0.0.3/Orememo-0.0.3-windows-x64.zip",
+          "size": 33573954
+        },
+        {
+          "name": "Orememo-0.0.3-windows-x64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/orememo-v0.0.3/Orememo-0.0.3-windows-x64.zip.sha256",
+          "size": 96
         }
       ]
     },
