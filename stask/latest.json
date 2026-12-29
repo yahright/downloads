@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "version": "1.42.0",
-  "build": 48,
-  "releasedAt": "2026-12-29",
-  "notesUrl": "https://github.com/yahright/downloads/releases/tag/stask-v1.42.0",
-  "notes": "Windows 2.0.x と同期する場合は更新をお待ちください。DB35 に移行すると旧版と同期できません。更新前にバックアップしてください。タスクを作らず一言を通知するリマインダーを追加しました。Mac 2.1.1・Android 1.42.0 以降で文面と日時を同期し、通知は端末別に選べます。",
+  "version": "1.43.0",
+  "build": 49,
+  "releasedAt": "2026-12-30",
+  "notesUrl": "https://github.com/yahright/downloads/releases/tag/stask-v1.43.0",
+  "notes": "Inbox には、プロジェクト・エリア・Today・予定日のどれも決まっていないタスクだけを表示するようにしました。外れたタスクは「すべてのタスク」などで見られます。1.41.0 以前や Windows・Mac 2.0.x と同期している場合は、更新前にバックアップし、全端末を更新してから同期を再開してください。",
   "minSupported": "1.0.0",
   "artifacts": [
     {
       "platform": "android-arm64",
       "kind": "apk",
-      "url": "https://github.com/yahright/downloads/releases/download/stask-v1.42.0/Stask-1.42.0-android-arm64.apk",
-      "sha256": "1de814f9ad6c840dcfe063b6f35c1c50cc1baac65790b4a7e57175a9e856d2fd",
+      "url": "https://github.com/yahright/downloads/releases/download/stask-v1.43.0/Stask-1.43.0-android-arm64.apk",
+      "sha256": "8e266bfbd3bc9afa6cf276bd62b83ef99e747ad8f0a0e6dc031823a2b8715851",
       "size": 31689828,
       "os": "android",
       "arch": "arm64"
