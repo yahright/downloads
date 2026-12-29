@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-29T03:00:41.713Z",
+  "generated_at": "2026-12-29T08:31:54.710Z",
   "releases": [
     {
       "tag_name": "stask-v1.42.0",
@@ -58,6 +58,35 @@
           "name": "icon.png",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v1.10.2/icon.png",
           "size": 14496
+        }
+      ]
+    },
+    {
+      "tag_name": "coffeelog-v1.1.0",
+      "name": "CoffeeLog 1.1.0 (Android)",
+      "published_at": "2026-12-29T08:31:23Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "appcat-backup-v1.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/coffeelog-v1.1.0/appcat-backup-v1.json",
+          "size": 84
+        },
+        {
+          "name": "CoffeeLog-1.1.0-android-universal.apk",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/coffeelog-v1.1.0/CoffeeLog-1.1.0-android-universal.apk",
+          "size": 68946905
+        },
+        {
+          "name": "CoffeeLog-1.1.0-android-universal.apk.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/coffeelog-v1.1.0/CoffeeLog-1.1.0-android-universal.apk.sha256",
+          "size": 104
+        },
+        {
+          "name": "icon.png",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/coffeelog-v1.1.0/icon.png",
+          "size": 5276
         }
       ]
     },
