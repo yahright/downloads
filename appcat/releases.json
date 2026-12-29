@@ -1,8 +1,37 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-29T00:21:42.594Z",
+  "generated_at": "2026-12-29T03:00:04.309Z",
   "releases": [
+    {
+      "tag_name": "stask-v1.42.0",
+      "name": "Stask 1.42.0（Android）",
+      "published_at": "2026-12-29T02:59:30Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "Stask-1.42.0-android-arm64.apk",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v1.42.0/Stask-1.42.0-android-arm64.apk",
+          "size": 31689828
+        },
+        {
+          "name": "Stask-1.42.0-android-arm64.apk.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v1.42.0/Stask-1.42.0-android-arm64.apk.sha256",
+          "size": 97
+        },
+        {
+          "name": "Stask-1.42.0-android.aab",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v1.42.0/Stask-1.42.0-android.aab",
+          "size": 77634368
+        },
+        {
+          "name": "Stask-1.42.0-android.aab.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v1.42.0/Stask-1.42.0-android.aab.sha256",
+          "size": 91
+        }
+      ]
+    },
     {
       "tag_name": "fukatoi-v1.10.2",
       "name": "Fukatoi 1.10.2（Android）",
@@ -29,6 +58,25 @@
           "name": "icon.png",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v1.10.2/icon.png",
           "size": 14496
+        }
+      ]
+    },
+    {
+      "tag_name": "stask-v2.1.1",
+      "name": "Stask 2.1.1 Beta (macOS arm64)",
+      "published_at": "2026-12-29T02:59:28Z",
+      "draft": false,
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "Stask-2.1.1-macos-arm64.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.1.1/Stask-2.1.1-macos-arm64.dmg",
+          "size": 37174378
+        },
+        {
+          "name": "Stask-2.1.1-macos-arm64.dmg.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.1.1/Stask-2.1.1-macos-arm64.dmg.sha256",
+          "size": 94
         }
       ]
     },
