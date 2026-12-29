@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "1.41.0",
-  "build": 47,
-  "releasedAt": "2026-12-23",
-  "notesUrl": "https://github.com/yahright/downloads/releases/tag/stask-v1.41.0",
-  "notes": "毎日同じ手順をチェックする「デイリータスク」を追加しました。シートは複数作れ、チェックは毎日午前4時に外れます。同期している場合は、すべての端末を更新してからシートを作ってください（デスクトップは2.0.6以降）。",
+  "version": "1.42.0",
+  "build": 48,
+  "releasedAt": "2026-12-29",
+  "notesUrl": "https://github.com/yahright/downloads/releases/tag/stask-v1.42.0",
+  "notes": "Windows 2.0.x と同期する場合は更新をお待ちください。DB35 に移行すると旧版と同期できません。更新前にバックアップしてください。タスクを作らず一言を通知するリマインダーを追加しました。Mac 2.1.1・Android 1.42.0 以降で文面と日時を同期し、通知は端末別に選べます。",
   "minSupported": "1.0.0",
   "artifacts": [
     {
       "platform": "android-arm64",
       "kind": "apk",
-      "url": "https://github.com/yahright/downloads/releases/download/stask-v1.41.0/Stask-1.41.0-android-arm64.apk",
-      "sha256": "d724534596c149860c9cf2dd49adb66e444860bbca8de4fa9dec228ac3a25710",
-      "size": 31165060,
+      "url": "https://github.com/yahright/downloads/releases/download/stask-v1.42.0/Stask-1.42.0-android-arm64.apk",
+      "sha256": "1de814f9ad6c840dcfe063b6f35c1c50cc1baac65790b4a7e57175a9e856d2fd",
+      "size": 31689828,
       "os": "android",
       "arch": "arm64"
     }
@@ -27,5 +27,6 @@
       "mac-dev"
     ],
     "targets": {}
-  }
+  },
+  "dataSchema": 35
 }
