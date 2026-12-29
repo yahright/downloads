@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-29T08:31:54.710Z",
+  "generated_at": "2026-12-29T08:45:13.278Z",
   "releases": [
     {
       "tag_name": "stask-v1.42.0",
@@ -87,6 +87,40 @@
           "name": "icon.png",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/coffeelog-v1.1.0/icon.png",
           "size": 5276
+        }
+      ]
+    },
+    {
+      "tag_name": "stask-v2.1.2",
+      "name": "Stask 2.1.2 Beta (Windows x64)",
+      "published_at": "2026-12-29T08:44:42Z",
+      "draft": false,
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "BUILD-INFO.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.1.2/BUILD-INFO.json",
+          "size": 740
+        },
+        {
+          "name": "Stask-2.1.2-windows-x64-setup.exe",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.1.2/Stask-2.1.2-windows-x64-setup.exe",
+          "size": 31729390
+        },
+        {
+          "name": "Stask-2.1.2-windows-x64-setup.exe.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.1.2/Stask-2.1.2-windows-x64-setup.exe.sha256",
+          "size": 101
+        },
+        {
+          "name": "Stask-2.1.2-windows-x64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.1.2/Stask-2.1.2-windows-x64.zip",
+          "size": 44588980
+        },
+        {
+          "name": "Stask-2.1.2-windows-x64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.1.2/Stask-2.1.2-windows-x64.zip.sha256",
+          "size": 95
         }
       ]
     },
