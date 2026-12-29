@@ -1,37 +1,8 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-29T10:15:27Z",
+  "generated_at": "2026-12-29T10:16:31.658Z",
   "releases": [
-    {
-      "tag_name": "kumodana-v1.8.0",
-      "name": "Kumodana 1.8.0",
-      "published_at": "2026-12-29T10:15:22Z",
-      "draft": false,
-      "prerelease": false,
-      "assets": [
-        {
-          "name": "appcat-operations.json",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.0/appcat-operations.json",
-          "size": 886
-        },
-        {
-          "name": "icon.png",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.0/icon.png",
-          "size": 69079
-        },
-        {
-          "name": "kumodana-1.8.0-macos-arm64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.0/kumodana-1.8.0-macos-arm64.zip",
-          "size": 6736941
-        },
-        {
-          "name": "kumodana-1.8.0-macos-arm64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.0/kumodana-1.8.0-macos-arm64.zip.sha256",
-          "size": 97
-        }
-      ]
-    },
     {
       "tag_name": "stask-v1.42.0",
       "name": "Stask 1.42.0（Android）",
@@ -136,6 +107,35 @@
           "name": "Orememo-0.0.2-windows-x64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/orememo-v0.0.2/Orememo-0.0.2-windows-x64.zip.sha256",
           "size": 96
+        }
+      ]
+    },
+    {
+      "tag_name": "kumodana-v1.8.0",
+      "name": "Kumodana 1.8.0",
+      "published_at": "2026-12-29T10:15:22Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "appcat-operations.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.0/appcat-operations.json",
+          "size": 886
+        },
+        {
+          "name": "icon.png",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.0/icon.png",
+          "size": 69079
+        },
+        {
+          "name": "kumodana-1.8.0-macos-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.0/kumodana-1.8.0-macos-arm64.zip",
+          "size": 6736941
+        },
+        {
+          "name": "kumodana-1.8.0-macos-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.0/kumodana-1.8.0-macos-arm64.zip.sha256",
+          "size": 97
         }
       ]
     },
