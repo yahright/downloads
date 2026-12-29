@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-29T08:45:13.278Z",
+  "generated_at": "2026-12-29T09:08:28.870Z",
   "releases": [
     {
       "tag_name": "stask-v1.42.0",
@@ -140,6 +140,35 @@
           "name": "Stask-2.1.1-macos-arm64.dmg.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.1.1/Stask-2.1.1-macos-arm64.dmg.sha256",
           "size": 94
+        }
+      ]
+    },
+    {
+      "tag_name": "oredit-v0.1.85",
+      "name": "oredit 0.1.85 macOS beta",
+      "published_at": "2026-12-29T09:07:59Z",
+      "draft": false,
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "oredit-0.1.85-macos-arm64.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.85/oredit-0.1.85-macos-arm64.dmg",
+          "size": 5063141
+        },
+        {
+          "name": "oredit-0.1.85-macos-arm64.dmg.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.85/oredit-0.1.85-macos-arm64.dmg.sha256",
+          "size": 96
+        },
+        {
+          "name": "oredit-0.1.85-macos-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.85/oredit-0.1.85-macos-arm64.zip",
+          "size": 4746579
+        },
+        {
+          "name": "oredit-0.1.85-macos-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.85/oredit-0.1.85-macos-arm64.zip.sha256",
+          "size": 96
         }
       ]
     },
