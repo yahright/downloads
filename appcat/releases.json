@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-29T21:47:28.494Z",
+  "generated_at": "2026-12-30T00:23:42.046Z",
   "releases": [
     {
       "tag_name": "stask-v1.43.0",
@@ -432,6 +432,55 @@
           "name": "oredit-0.1.85-macos-arm64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.85/oredit-0.1.85-macos-arm64.zip.sha256",
           "size": 96
+        }
+      ]
+    },
+    {
+      "tag_name": "deckstudio-v0.19.0",
+      "name": "Deck Studio 0.19.0 Beta",
+      "published_at": "2026-12-30T00:23:05Z",
+      "draft": false,
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "DeckStudio-0.19.0-macos-arm64-app.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.19.0/DeckStudio-0.19.0-macos-arm64-app.zip",
+          "size": 28812351
+        },
+        {
+          "name": "DeckStudio-0.19.0-macos-arm64-app.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.19.0/DeckStudio-0.19.0-macos-arm64-app.zip.sha256",
+          "size": 104
+        },
+        {
+          "name": "DeckStudio-0.19.0-macos-arm64.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.19.0/DeckStudio-0.19.0-macos-arm64.dmg",
+          "size": 32013770
+        },
+        {
+          "name": "DeckStudio-0.19.0-macos-arm64.dmg.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.19.0/DeckStudio-0.19.0-macos-arm64.dmg.sha256",
+          "size": 100
+        },
+        {
+          "name": "DeckStudio-0.19.0-win-arm64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.19.0/DeckStudio-0.19.0-win-arm64-portable.zip",
+          "size": 23870569
+        },
+        {
+          "name": "DeckStudio-0.19.0-win-arm64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.19.0/DeckStudio-0.19.0-win-arm64-portable.zip.sha256",
+          "size": 107
+        },
+        {
+          "name": "DeckStudio-0.19.0-win-x64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.19.0/DeckStudio-0.19.0-win-x64-portable.zip",
+          "size": 23837355
+        },
+        {
+          "name": "DeckStudio-0.19.0-win-x64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.19.0/DeckStudio-0.19.0-win-x64-portable.zip.sha256",
+          "size": 105
         }
       ]
     },
