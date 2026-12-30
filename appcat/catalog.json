@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-30T11:26:33Z",
+  "generated_at": "2026-12-30T20:58:26Z",
   "packages": [
     {
       "id": "svolti",
@@ -1466,9 +1466,9 @@
       "name": "Disk Space Guard",
       "type": "gui",
       "kind": "app",
-      "description": "Mac と Windows で複数ドライブの空きを監視。Mac は開発キャッシュの定期整理・続きの自動再開・プロジェクト別の選択整理に対応し、Dropbox のファイルをクラウドに残してローカルだけ解放できます。初期設定は監視のみ。Mac は macOS 14 以降、Windows は .NET 10 Desktop Runtime が必要です。",
+      "description": "Mac と Windows で複数ドライブの空きを監視。Mac は開発キャッシュの定期・手動整理、言語別の生成物・休眠プロジェクト判定、未判定フォルダーの容量順表示に対応し、Dropbox のファイルをクラウドに残してローカルだけ解放できます。初期設定は監視のみ。Mac は macOS 14 以降、Windows は .NET 10 Desktop Runtime が必要です。",
       "icon_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.8.0/icon.png",
-      "latest": "1.12.0",
+      "latest": "1.13.0",
       "artifacts": [
         {
           "os": "windows",
@@ -1499,11 +1499,11 @@
         {
           "os": "darwin",
           "arch": "arm64",
-          "version": "1.12.0",
+          "version": "1.13.0",
           "kind": "zip",
-          "url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.12.0/DiskSpaceGuard-1.12.0-macos-arm64-app.zip",
-          "sha256": "a5fd7c75082f4904f464b8b33952a439af8fd7d8e465dd684066632fd654f202",
-          "size": 30942538,
+          "url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.13.0/DiskSpaceGuard-1.13.0-macos-arm64-app.zip",
+          "sha256": "0cd61e273323f02775e4010ce874e6aefa4c8cb30ab69959054c4d05ffd50f21",
+          "size": 31060192,
           "strip_components": 0,
           "entry": "Disk Space Guard.app",
           "version_kind": "plist",
@@ -1513,11 +1513,11 @@
         {
           "os": "darwin",
           "arch": "amd64",
-          "version": "1.12.0",
+          "version": "1.13.0",
           "kind": "zip",
-          "url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.12.0/DiskSpaceGuard-1.12.0-macos-x64-app.zip",
-          "sha256": "e7718c4d842c698e9bc3e63e1fec76fec240866be5310523246af875b11c3ad0",
-          "size": 33291729,
+          "url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.13.0/DiskSpaceGuard-1.13.0-macos-x64-app.zip",
+          "sha256": "b4cbafe1650476b2f73d821d21f9aa37e670e3b6c67b20c3d5262dc42b4094de",
+          "size": 33416572,
           "strip_components": 0,
           "entry": "Disk Space Guard.app",
           "version_kind": "plist",
