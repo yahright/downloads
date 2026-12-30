@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-30T07:41:28.014Z",
+  "generated_at": "2026-12-30T10:43:11.295Z",
   "releases": [
     {
       "tag_name": "stask-v1.44.0",
@@ -68,6 +68,40 @@
           "name": "Orememo-0.0.6-windows-x64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/orememo-v0.0.6/Orememo-0.0.6-windows-x64.zip.sha256",
           "size": 96
+        }
+      ]
+    },
+    {
+      "tag_name": "disk-space-guard-v1.11.0",
+      "name": "Disk Space Guard 1.11.0 (Mac)",
+      "published_at": "2026-12-30T10:42:40Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "appcat-operations.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.11.0/appcat-operations.json",
+          "size": 558
+        },
+        {
+          "name": "DiskSpaceGuard-1.11.0-macos-arm64-app.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.11.0/DiskSpaceGuard-1.11.0-macos-arm64-app.zip",
+          "size": 30845605
+        },
+        {
+          "name": "DiskSpaceGuard-1.11.0-macos-arm64-app.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.11.0/DiskSpaceGuard-1.11.0-macos-arm64-app.zip.sha256",
+          "size": 108
+        },
+        {
+          "name": "DiskSpaceGuard-1.11.0-macos-x64-app.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.11.0/DiskSpaceGuard-1.11.0-macos-x64-app.zip",
+          "size": 33192191
+        },
+        {
+          "name": "DiskSpaceGuard-1.11.0-macos-x64-app.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.11.0/DiskSpaceGuard-1.11.0-macos-x64-app.zip.sha256",
+          "size": 106
         }
       ]
     },
