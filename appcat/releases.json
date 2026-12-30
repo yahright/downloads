@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-30T21:22:41.440Z",
+  "generated_at": "2026-12-30T21:25:08.614Z",
   "releases": [
     {
       "tag_name": "stask-v1.44.0",
@@ -69,6 +69,45 @@
           "name": "Orememo-0.0.6-windows-x64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/orememo-v0.0.6/Orememo-0.0.6-windows-x64.zip.sha256",
           "size": 96
+        }
+      ]
+    },
+    {
+      "tag_name": "kumodana-v1.8.1",
+      "name": "Kumodana 1.8.1 (Windows)",
+      "published_at": "2026-12-30T21:24:35Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "appcat-operations.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.1/appcat-operations.json",
+          "size": 1399
+        },
+        {
+          "name": "icon.png",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.1/icon.png",
+          "size": 69079
+        },
+        {
+          "name": "kumodana-1.8.1-windows-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.1/kumodana-1.8.1-windows-arm64.zip",
+          "size": 65426859
+        },
+        {
+          "name": "kumodana-1.8.1-windows-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.1/kumodana-1.8.1-windows-arm64.zip.sha256",
+          "size": 99
+        },
+        {
+          "name": "kumodana-1.8.1-windows-x64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.1/kumodana-1.8.1-windows-x64.zip",
+          "size": 70645706
+        },
+        {
+          "name": "kumodana-1.8.1-windows-x64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.1/kumodana-1.8.1-windows-x64.zip.sha256",
+          "size": 97
         }
       ]
     },
