@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-30T20:58:49.677Z",
+  "generated_at": "2026-12-30T21:22:41.440Z",
   "releases": [
     {
       "tag_name": "stask-v1.44.0",
@@ -42,7 +42,8 @@
         {
           "name": "Orememo-0.0.6-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/orememo-v0.0.6/Orememo-0.0.6-macos-arm64.zip",
-          "size": 39727569
+          "size": 39727569,
+          "min_os": ""
         },
         {
           "name": "Orememo-0.0.6-macos-arm64.zip.sha256",
@@ -86,7 +87,8 @@
         {
           "name": "DiskSpaceGuard-1.13.0-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.13.0/DiskSpaceGuard-1.13.0-macos-arm64-app.zip",
-          "size": 31060192
+          "size": 31060192,
+          "min_os": "14.0"
         },
         {
           "name": "DiskSpaceGuard-1.13.0-macos-arm64-app.zip.sha256",
@@ -96,7 +98,8 @@
         {
           "name": "DiskSpaceGuard-1.13.0-macos-x64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.13.0/DiskSpaceGuard-1.13.0-macos-x64-app.zip",
-          "size": 33416572
+          "size": 33416572,
+          "min_os": "14.0"
         },
         {
           "name": "DiskSpaceGuard-1.13.0-macos-x64-app.zip.sha256",
@@ -120,7 +123,8 @@
         {
           "name": "DiskSpaceGuard-1.12.0-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.12.0/DiskSpaceGuard-1.12.0-macos-arm64-app.zip",
-          "size": 30942538
+          "size": 30942538,
+          "min_os": "14.0"
         },
         {
           "name": "DiskSpaceGuard-1.12.0-macos-arm64-app.zip.sha256",
@@ -130,7 +134,8 @@
         {
           "name": "DiskSpaceGuard-1.12.0-macos-x64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.12.0/DiskSpaceGuard-1.12.0-macos-x64-app.zip",
-          "size": 33291729
+          "size": 33291729,
+          "min_os": "14.0"
         },
         {
           "name": "DiskSpaceGuard-1.12.0-macos-x64-app.zip.sha256",
@@ -154,7 +159,8 @@
         {
           "name": "DiskSpaceGuard-1.11.1-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.11.1/DiskSpaceGuard-1.11.1-macos-arm64-app.zip",
-          "size": 30846558
+          "size": 30846558,
+          "min_os": "14.0"
         },
         {
           "name": "DiskSpaceGuard-1.11.1-macos-arm64-app.zip.sha256",
@@ -164,7 +170,8 @@
         {
           "name": "DiskSpaceGuard-1.11.1-macos-x64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.11.1/DiskSpaceGuard-1.11.1-macos-x64-app.zip",
-          "size": 33192479
+          "size": 33192479,
+          "min_os": "14.0"
         },
         {
           "name": "DiskSpaceGuard-1.11.1-macos-x64-app.zip.sha256",
@@ -188,7 +195,8 @@
         {
           "name": "DiskSpaceGuard-1.11.0-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.11.0/DiskSpaceGuard-1.11.0-macos-arm64-app.zip",
-          "size": 30845605
+          "size": 30845605,
+          "min_os": "14.0"
         },
         {
           "name": "DiskSpaceGuard-1.11.0-macos-arm64-app.zip.sha256",
@@ -198,7 +206,8 @@
         {
           "name": "DiskSpaceGuard-1.11.0-macos-x64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.11.0/DiskSpaceGuard-1.11.0-macos-x64-app.zip",
-          "size": 33192191
+          "size": 33192191,
+          "min_os": "14.0"
         },
         {
           "name": "DiskSpaceGuard-1.11.0-macos-x64-app.zip.sha256",
@@ -227,7 +236,8 @@
         {
           "name": "Stask-2.1.4-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.1.4/Stask-2.1.4-macos-arm64.zip",
-          "size": 33403969
+          "size": 33403969,
+          "min_os": "26.0"
         },
         {
           "name": "Stask-2.1.4-macos-arm64.zip.sha256",
@@ -324,7 +334,8 @@
         {
           "name": "Orememo-0.0.5-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/orememo-v0.0.5/Orememo-0.0.5-macos-arm64.zip",
-          "size": 39688748
+          "size": 39688748,
+          "min_os": ""
         },
         {
           "name": "Orememo-0.0.5-macos-arm64.zip.sha256",
@@ -363,7 +374,8 @@
         {
           "name": "Orememo-0.0.4-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/orememo-v0.0.4/Orememo-0.0.4-macos-arm64.zip",
-          "size": 38005309
+          "size": 38005309,
+          "min_os": ""
         },
         {
           "name": "Orememo-0.0.4-macos-arm64.zip.sha256",
@@ -402,7 +414,8 @@
         {
           "name": "Orememo-0.0.3-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/orememo-v0.0.3/Orememo-0.0.3-macos-arm64.zip",
-          "size": 37814778
+          "size": 37814778,
+          "min_os": ""
         },
         {
           "name": "Orememo-0.0.3-macos-arm64.zip.sha256",
@@ -441,7 +454,8 @@
         {
           "name": "Orememo-0.0.2-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/orememo-v0.0.2/Orememo-0.0.2-macos-arm64.zip",
-          "size": 37799550
+          "size": 37799550,
+          "min_os": ""
         },
         {
           "name": "Orememo-0.0.2-macos-arm64.zip.sha256",
@@ -490,7 +504,8 @@
         {
           "name": "kumodana-1.8.0-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.0/kumodana-1.8.0-macos-arm64.zip",
-          "size": 6736941
+          "size": 6736941,
+          "min_os": "15.0"
         },
         {
           "name": "kumodana-1.8.0-macos-arm64.zip.sha256",
@@ -577,7 +592,8 @@
         {
           "name": "Stask-2.1.3-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.1.3/Stask-2.1.3-macos-arm64.zip",
-          "size": 33402353
+          "size": 33402353,
+          "min_os": "26.0"
         },
         {
           "name": "Stask-2.1.3-macos-arm64.zip.sha256",
@@ -679,7 +695,8 @@
         {
           "name": "oredit-0.1.85-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.85/oredit-0.1.85-macos-arm64.zip",
-          "size": 4746579
+          "size": 4746579,
+          "min_os": "13.0"
         },
         {
           "name": "oredit-0.1.85-macos-arm64.zip.sha256",
@@ -698,7 +715,8 @@
         {
           "name": "DeckStudio-0.19.0-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.19.0/DeckStudio-0.19.0-macos-arm64-app.zip",
-          "size": 28812351
+          "size": 28812351,
+          "min_os": "26.0"
         },
         {
           "name": "DeckStudio-0.19.0-macos-arm64-app.zip.sha256",
@@ -747,7 +765,8 @@
         {
           "name": "DeckStudio-0.18.9-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.9/DeckStudio-0.18.9-macos-arm64-app.zip",
-          "size": 28801952
+          "size": 28801952,
+          "min_os": "26.0"
         },
         {
           "name": "DeckStudio-0.18.9-macos-arm64-app.zip.sha256",
@@ -796,7 +815,8 @@
         {
           "name": "xshare-0.4.0-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/xshare-v0.4.0/xshare-0.4.0-macos-arm64.zip",
-          "size": 7421613
+          "size": 7421613,
+          "min_os": ""
         },
         {
           "name": "xshare-0.4.0-macos-arm64.zip.sha256",
@@ -844,7 +864,8 @@
         {
           "name": "xshare-0.3.0-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/xshare-v0.3.0/xshare-0.3.0-macos-arm64.zip",
-          "size": 7408595
+          "size": 7408595,
+          "min_os": ""
         },
         {
           "name": "xshare-0.3.0-macos-arm64.zip.sha256",
@@ -873,7 +894,8 @@
         {
           "name": "xshare-0.2.0-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/xshare-v0.2.0/xshare-0.2.0-macos-arm64.zip",
-          "size": 7349454
+          "size": 7349454,
+          "min_os": ""
         },
         {
           "name": "xshare-0.2.0-macos-arm64.zip.sha256",
@@ -892,7 +914,8 @@
         {
           "name": "Orememo-0.0.1-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/orememo-v0.0.1/Orememo-0.0.1-macos-arm64.zip",
-          "size": 28342338
+          "size": 28342338,
+          "min_os": ""
         },
         {
           "name": "Orememo-0.0.1-macos-arm64.zip.sha256",
@@ -931,7 +954,8 @@
         {
           "name": "Fukatoi-2.4.0-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v2.4.0/Fukatoi-2.4.0-macos-arm64-app.zip",
-          "size": 117493159
+          "size": 117493159,
+          "min_os": "12.0"
         },
         {
           "name": "Fukatoi-2.4.0-macos-arm64-app.zip.sha256",
@@ -989,7 +1013,8 @@
         {
           "name": "appcat-0.4.48-darwin-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.48/appcat-0.4.48-darwin-amd64.zip",
-          "size": 6149141
+          "size": 6149141,
+          "min_os": ""
         },
         {
           "name": "appcat-0.4.48-darwin-amd64.zip.sha256",
@@ -999,7 +1024,8 @@
         {
           "name": "appcat-0.4.48-darwin-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.48/appcat-0.4.48-darwin-arm64.zip",
-          "size": 5454295
+          "size": 5454295,
+          "min_os": ""
         },
         {
           "name": "appcat-0.4.48-darwin-arm64.zip.sha256",
@@ -1009,7 +1035,8 @@
         {
           "name": "AppCat-0.4.48-macos-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.48/AppCat-0.4.48-macos-amd64.zip",
-          "size": 34002477
+          "size": 34002477,
+          "min_os": "13.0"
         },
         {
           "name": "AppCat-0.4.48-macos-amd64.zip.sha256",
@@ -1019,7 +1046,8 @@
         {
           "name": "AppCat-0.4.48-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.48/AppCat-0.4.48-macos-arm64.zip",
-          "size": 32702710
+          "size": 32702710,
+          "min_os": "13.0"
         },
         {
           "name": "AppCat-0.4.48-macos-arm64.zip.sha256",
@@ -1082,7 +1110,8 @@
         {
           "name": "acros-0.1.4-osx-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/acros-v0.1.4/acros-0.1.4-osx-arm64-app.zip",
-          "size": 33345853
+          "size": 33345853,
+          "min_os": "26.0"
         },
         {
           "name": "acros-0.1.4-osx-arm64-app.zip.sha256",
@@ -1116,7 +1145,8 @@
         {
           "name": "MyTimerReceiver-1.1.0-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/mytimerreceiver-v1.1.0/MyTimerReceiver-1.1.0-macos-arm64.zip",
-          "size": 1205860
+          "size": 1205860,
+          "min_os": "13.0"
         },
         {
           "name": "MyTimerReceiver-1.1.0-macos-arm64.zip.sha256",
@@ -1126,7 +1156,8 @@
         {
           "name": "MyTimerReceiver-1.1.0-macos-x64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/mytimerreceiver-v1.1.0/MyTimerReceiver-1.1.0-macos-x64.zip",
-          "size": 1209497
+          "size": 1209497,
+          "min_os": "13.0"
         },
         {
           "name": "MyTimerReceiver-1.1.0-macos-x64.zip.sha256",
@@ -1203,7 +1234,8 @@
         {
           "name": "DeckStudio-0.18.8-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.8/DeckStudio-0.18.8-macos-arm64-app.zip",
-          "size": 28802003
+          "size": 28802003,
+          "min_os": "26.0"
         },
         {
           "name": "DeckStudio-0.18.8-macos-arm64-app.zip.sha256",
@@ -1252,7 +1284,8 @@
         {
           "name": "OreCam-0.6.1-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/orecam-v0.6.1/OreCam-0.6.1-macos-arm64.zip",
-          "size": 26700158
+          "size": 26700158,
+          "min_os": "13.0"
         },
         {
           "name": "OreCam-0.6.1-macos-arm64.zip.sha256",
@@ -1281,7 +1314,8 @@
         {
           "name": "OreCam-0.6.0-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/orecam-v0.6.0/OreCam-0.6.0-macos-arm64.zip",
-          "size": 26688195
+          "size": 26688195,
+          "min_os": "13.0"
         },
         {
           "name": "OreCam-0.6.0-macos-arm64.zip.sha256",
@@ -1310,7 +1344,8 @@
         {
           "name": "OreCam-0.5.0-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/orecam-v0.5.0/OreCam-0.5.0-macos-arm64.zip",
-          "size": 26681676
+          "size": 26681676,
+          "min_os": "13.0"
         },
         {
           "name": "OreCam-0.5.0-macos-arm64.zip.sha256",
@@ -1339,7 +1374,8 @@
         {
           "name": "OreCam-0.4.0-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/orecam-v0.4.0/OreCam-0.4.0-macos-arm64.zip",
-          "size": 26671607
+          "size": 26671607,
+          "min_os": "13.0"
         },
         {
           "name": "OreCam-0.4.0-macos-arm64.zip.sha256",
@@ -1412,7 +1448,8 @@
         {
           "name": "kumodana-1.5.0-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.5.0/kumodana-1.5.0-macos-arm64.zip",
-          "size": 6597955
+          "size": 6597955,
+          "min_os": "15.0"
         },
         {
           "name": "kumodana-1.5.0-macos-arm64.zip.sha256",
@@ -1451,7 +1488,8 @@
         {
           "name": "kumodana-1.4.0-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.4.0/kumodana-1.4.0-macos-arm64.zip",
-          "size": 6535363
+          "size": 6535363,
+          "min_os": "15.0"
         },
         {
           "name": "kumodana-1.4.0-macos-arm64.zip.sha256",
@@ -1490,7 +1528,8 @@
         {
           "name": "kumodana-1.3.0-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.3.0/kumodana-1.3.0-macos-arm64.zip",
-          "size": 6517708
+          "size": 6517708,
+          "min_os": "15.0"
         },
         {
           "name": "kumodana-1.3.0-macos-arm64.zip.sha256",
@@ -1519,7 +1558,8 @@
         {
           "name": "kumodana-1.2.1-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.2.1/kumodana-1.2.1-macos-arm64.zip",
-          "size": 6413715
+          "size": 6413715,
+          "min_os": "15.0"
         },
         {
           "name": "kumodana-1.2.1-macos-arm64.zip.sha256",
@@ -1558,7 +1598,8 @@
         {
           "name": "kumodana-1.2.0-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.2.0/kumodana-1.2.0-macos-arm64.zip",
-          "size": 6403093
+          "size": 6403093,
+          "min_os": "15.0"
         },
         {
           "name": "kumodana-1.2.0-macos-arm64.zip.sha256",
@@ -1587,7 +1628,8 @@
         {
           "name": "Svolti-0.2.3-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/svolti-v0.2.3/Svolti-0.2.3-macos-arm64-app.zip",
-          "size": 40815214
+          "size": 40815214,
+          "min_os": "27.2"
         },
         {
           "name": "Svolti-0.2.3-macos-arm64-app.zip.sha256",
@@ -1626,7 +1668,8 @@
         {
           "name": "Svolti-0.2.2-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/svolti-v0.2.2/Svolti-0.2.2-macos-arm64-app.zip",
-          "size": 40810872
+          "size": 40810872,
+          "min_os": "27.2"
         },
         {
           "name": "Svolti-0.2.2-macos-arm64-app.zip.sha256",
@@ -1727,7 +1770,8 @@
         {
           "name": "DeckStudio-0.18.7-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.7/DeckStudio-0.18.7-macos-arm64-app.zip",
-          "size": 28802900
+          "size": 28802900,
+          "min_os": "26.0"
         },
         {
           "name": "DeckStudio-0.18.7-macos-arm64-app.zip.sha256",
@@ -1776,7 +1820,8 @@
         {
           "name": "DeckStudio-0.18.6-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.6/DeckStudio-0.18.6-macos-arm64-app.zip",
-          "size": 28802348
+          "size": 28802348,
+          "min_os": "26.0"
         },
         {
           "name": "DeckStudio-0.18.6-macos-arm64-app.zip.sha256",
@@ -1825,7 +1870,8 @@
         {
           "name": "DeckStudio-0.18.5-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.5/DeckStudio-0.18.5-macos-arm64-app.zip",
-          "size": 28795063
+          "size": 28795063,
+          "min_os": "26.0"
         },
         {
           "name": "DeckStudio-0.18.5-macos-arm64-app.zip.sha256",
@@ -1874,7 +1920,8 @@
         {
           "name": "DeckStudio-0.18.4-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.4/DeckStudio-0.18.4-macos-arm64-app.zip",
-          "size": 28794611
+          "size": 28794611,
+          "min_os": "26.0"
         },
         {
           "name": "DeckStudio-0.18.4-macos-arm64-app.zip.sha256",
@@ -1923,7 +1970,8 @@
         {
           "name": "DeckStudio-0.18.3-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.3/DeckStudio-0.18.3-macos-arm64-app.zip",
-          "size": 28718744
+          "size": 28718744,
+          "min_os": "26.0"
         },
         {
           "name": "DeckStudio-0.18.3-macos-arm64-app.zip.sha256",
@@ -1992,7 +2040,8 @@
         {
           "name": "AIWorkView-mac-arm64-0.1.10.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.10/AIWorkView-mac-arm64-0.1.10.zip",
-          "size": 29344194
+          "size": 29344194,
+          "min_os": "26.0"
         },
         {
           "name": "AIWorkView-mac-arm64-0.1.10.zip.sha256",
@@ -2021,7 +2070,8 @@
         {
           "name": "kumodana-0.1.0-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v0.1.0/kumodana-0.1.0-macos-arm64.zip",
-          "size": 6269902
+          "size": 6269902,
+          "min_os": "15.0"
         },
         {
           "name": "kumodana-0.1.0-macos-arm64.zip.sha256",
@@ -2123,7 +2173,8 @@
         {
           "name": "Fukatoi-2.3.0-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v2.3.0/Fukatoi-2.3.0-macos-arm64-app.zip",
-          "size": 118104540
+          "size": 118104540,
+          "min_os": "12.0"
         },
         {
           "name": "Fukatoi-2.3.0-macos-arm64-app.zip.sha256",
@@ -2177,7 +2228,8 @@
         {
           "name": "DiskSpaceGuard-1.10.0-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.10.0/DiskSpaceGuard-1.10.0-macos-arm64-app.zip",
-          "size": 30796416
+          "size": 30796416,
+          "min_os": "14.0"
         },
         {
           "name": "DiskSpaceGuard-1.10.0-macos-arm64-app.zip.sha256",
@@ -2187,7 +2239,8 @@
         {
           "name": "DiskSpaceGuard-1.10.0-macos-x64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.10.0/DiskSpaceGuard-1.10.0-macos-x64-app.zip",
-          "size": 33134947
+          "size": 33134947,
+          "min_os": "14.0"
         },
         {
           "name": "DiskSpaceGuard-1.10.0-macos-x64-app.zip.sha256",
@@ -2444,7 +2497,8 @@
         {
           "name": "RepoSyncTool-0.29.48-osx-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.48/RepoSyncTool-0.29.48-osx-arm64.zip",
-          "size": 49712752
+          "size": 49712752,
+          "min_os": "14.0"
         },
         {
           "name": "RepoSyncTool-0.29.48-osx-arm64.zip.sha256",
@@ -2454,7 +2508,8 @@
         {
           "name": "RepoSyncTool-0.29.48-osx-x64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.48/RepoSyncTool-0.29.48-osx-x64.zip",
-          "size": 55429988
+          "size": 55429988,
+          "min_os": "14.0"
         },
         {
           "name": "RepoSyncTool-0.29.48-osx-x64.zip.sha256",
@@ -2473,7 +2528,8 @@
         {
           "name": "oremerge-0.2.1-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/oremerge-v0.2.1/oremerge-0.2.1-macos-arm64.zip",
-          "size": 22584247
+          "size": 22584247,
+          "min_os": "26.0"
         },
         {
           "name": "oremerge-0.2.1-macos-arm64.zip.sha256",
@@ -2521,7 +2577,8 @@
         {
           "name": "InsightFlow-0.10.75-osx-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.75/InsightFlow-0.10.75-osx-arm64-app.zip",
-          "size": 105647594
+          "size": 105647594,
+          "min_os": ""
         },
         {
           "name": "InsightFlow-0.10.75-osx-arm64-app.zip.sha256",
@@ -2550,7 +2607,8 @@
         {
           "name": "DeckStudio-0.18.2-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.2/DeckStudio-0.18.2-macos-arm64-app.zip",
-          "size": 28713356
+          "size": 28713356,
+          "min_os": "26.0"
         },
         {
           "name": "DeckStudio-0.18.2-macos-arm64-app.zip.sha256",
@@ -2579,7 +2637,8 @@
         {
           "name": "DeckStudio-0.18.1-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.1/DeckStudio-0.18.1-macos-arm64-app.zip",
-          "size": 28712472
+          "size": 28712472,
+          "min_os": "26.0"
         },
         {
           "name": "DeckStudio-0.18.1-macos-arm64-app.zip.sha256",
@@ -2608,7 +2667,8 @@
         {
           "name": "Fukatoi-2.2.0-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v2.2.0/Fukatoi-2.2.0-macos-arm64-app.zip",
-          "size": 118104611
+          "size": 118104611,
+          "min_os": "12.0"
         },
         {
           "name": "Fukatoi-2.2.0-macos-arm64-app.zip.sha256",
@@ -2671,7 +2731,8 @@
         {
           "name": "DiskSpaceGuard-1.9.0-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.9.0/DiskSpaceGuard-1.9.0-macos-arm64-app.zip",
-          "size": 30782879
+          "size": 30782879,
+          "min_os": "14.0"
         },
         {
           "name": "DiskSpaceGuard-1.9.0-macos-arm64-app.zip.sha256",
@@ -2681,7 +2742,8 @@
         {
           "name": "DiskSpaceGuard-1.9.0-macos-x64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.9.0/DiskSpaceGuard-1.9.0-macos-x64-app.zip",
-          "size": 33117508
+          "size": 33117508,
+          "min_os": "14.0"
         },
         {
           "name": "DiskSpaceGuard-1.9.0-macos-x64-app.zip.sha256",
@@ -2700,7 +2762,8 @@
         {
           "name": "appcat-0.4.47-darwin-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.47/appcat-0.4.47-darwin-amd64.zip",
-          "size": 5816700
+          "size": 5816700,
+          "min_os": ""
         },
         {
           "name": "appcat-0.4.47-darwin-amd64.zip.sha256",
@@ -2710,7 +2773,8 @@
         {
           "name": "appcat-0.4.47-darwin-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.47/appcat-0.4.47-darwin-arm64.zip",
-          "size": 5166315
+          "size": 5166315,
+          "min_os": ""
         },
         {
           "name": "appcat-0.4.47-darwin-arm64.zip.sha256",
@@ -2720,7 +2784,8 @@
         {
           "name": "AppCat-0.4.47-macos-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.47/AppCat-0.4.47-macos-amd64.zip",
-          "size": 33670269
+          "size": 33670269,
+          "min_os": "13.0"
         },
         {
           "name": "AppCat-0.4.47-macos-amd64.zip.sha256",
@@ -2730,7 +2795,8 @@
         {
           "name": "AppCat-0.4.47-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.47/AppCat-0.4.47-macos-arm64.zip",
-          "size": 32414991
+          "size": 32414991,
+          "min_os": "13.0"
         },
         {
           "name": "AppCat-0.4.47-macos-arm64.zip.sha256",
@@ -2769,7 +2835,8 @@
         {
           "name": "Svolti-0.2.1-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/svolti-v0.2.1/Svolti-0.2.1-macos-arm64-app.zip",
-          "size": 40804524
+          "size": 40804524,
+          "min_os": "27.2"
         },
         {
           "name": "Svolti-0.2.1-macos-arm64-app.zip.sha256",
@@ -2881,7 +2948,8 @@
         {
           "name": "oredit-0.1.84-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.84/oredit-0.1.84-macos-arm64.zip",
-          "size": 4727132
+          "size": 4727132,
+          "min_os": "13.0"
         },
         {
           "name": "oredit-0.1.84-macos-arm64.zip.sha256",
@@ -3119,7 +3187,8 @@
         {
           "name": "MyTimerReceiver-1.0.2-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/mytimerreceiver-v1.0.2/MyTimerReceiver-1.0.2-macos-arm64.zip",
-          "size": 1204330
+          "size": 1204330,
+          "min_os": "13.0"
         },
         {
           "name": "MyTimerReceiver-1.0.2-macos-arm64.zip.sha256",
@@ -3129,7 +3198,8 @@
         {
           "name": "MyTimerReceiver-1.0.2-macos-x64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/mytimerreceiver-v1.0.2/MyTimerReceiver-1.0.2-macos-x64.zip",
-          "size": 1208095
+          "size": 1208095,
+          "min_os": "13.0"
         },
         {
           "name": "MyTimerReceiver-1.0.2-macos-x64.zip.sha256",
@@ -3163,7 +3233,8 @@
         {
           "name": "MyTimerReceiver-1.0.1-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/mytimerreceiver-v1.0.1/MyTimerReceiver-1.0.1-macos-arm64.zip",
-          "size": 1204327
+          "size": 1204327,
+          "min_os": "13.0"
         },
         {
           "name": "MyTimerReceiver-1.0.1-macos-arm64.zip.sha256",
@@ -3173,7 +3244,8 @@
         {
           "name": "MyTimerReceiver-1.0.1-macos-x64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/mytimerreceiver-v1.0.1/MyTimerReceiver-1.0.1-macos-x64.zip",
-          "size": 1208084
+          "size": 1208084,
+          "min_os": "13.0"
         },
         {
           "name": "MyTimerReceiver-1.0.1-macos-x64.zip.sha256",
@@ -3207,7 +3279,8 @@
         {
           "name": "MyTimerReceiver-1.0.0-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/mytimerreceiver-v1.0.0/MyTimerReceiver-1.0.0-macos-arm64.zip",
-          "size": 1178699
+          "size": 1178699,
+          "min_os": "13.0"
         },
         {
           "name": "MyTimerReceiver-1.0.0-macos-arm64.zip.sha256",
@@ -3217,7 +3290,8 @@
         {
           "name": "MyTimerReceiver-1.0.0-macos-x64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/mytimerreceiver-v1.0.0/MyTimerReceiver-1.0.0-macos-x64.zip",
-          "size": 1180487
+          "size": 1180487,
+          "min_os": "13.0"
         },
         {
           "name": "MyTimerReceiver-1.0.0-macos-x64.zip.sha256",
@@ -3309,7 +3383,8 @@
         {
           "name": "DiskSpaceGuard-1.8.0-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.8.0/DiskSpaceGuard-1.8.0-macos-arm64-app.zip",
-          "size": 30766091
+          "size": 30766091,
+          "min_os": "14.0"
         },
         {
           "name": "DiskSpaceGuard-1.8.0-macos-arm64-app.zip.sha256",
@@ -3319,7 +3394,8 @@
         {
           "name": "DiskSpaceGuard-1.8.0-macos-x64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.8.0/DiskSpaceGuard-1.8.0-macos-x64-app.zip",
-          "size": 33099794
+          "size": 33099794,
+          "min_os": "14.0"
         },
         {
           "name": "DiskSpaceGuard-1.8.0-macos-x64-app.zip.sha256",
@@ -3522,7 +3598,8 @@
         {
           "name": "DeckStudio-0.18.0-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.0/DeckStudio-0.18.0-macos-arm64-app.zip",
-          "size": 28712573
+          "size": 28712573,
+          "min_os": "26.0"
         },
         {
           "name": "DeckStudio-0.18.0-macos-arm64-app.zip.sha256",
@@ -3967,7 +4044,8 @@
         {
           "name": "AIWorkView-mac-arm64-0.1.9.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.9/AIWorkView-mac-arm64-0.1.9.zip",
-          "size": 30329294
+          "size": 30329294,
+          "min_os": "26.0"
         },
         {
           "name": "AIWorkView-mac-arm64-0.1.9.zip.sha256",
@@ -3996,7 +4074,8 @@
         {
           "name": "xshare-0.1.2-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/xshare-v0.1.2/xshare-0.1.2-macos-arm64.zip",
-          "size": 5705519
+          "size": 5705519,
+          "min_os": ""
         },
         {
           "name": "xshare-0.1.2-macos-arm64.zip.sha256",
@@ -4025,7 +4104,8 @@
         {
           "name": "xshare-0.1.1-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/xshare-v0.1.1/xshare-0.1.1-macos-arm64.zip",
-          "size": 5648157
+          "size": 5648157,
+          "min_os": ""
         },
         {
           "name": "xshare-0.1.1-macos-arm64.zip.sha256",
@@ -4088,7 +4168,8 @@
         {
           "name": "OreCam-0.3.2-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/orecam-v0.3.2/OreCam-0.3.2-macos-arm64.zip",
-          "size": 26642539
+          "size": 26642539,
+          "min_os": "13.0"
         },
         {
           "name": "OreCam-0.3.2-macos-arm64.zip.sha256",
@@ -4117,7 +4198,8 @@
         {
           "name": "OreCam-0.3.1-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/orecam-v0.3.1/OreCam-0.3.1-macos-arm64.zip",
-          "size": 26638779
+          "size": 26638779,
+          "min_os": "13.0"
         },
         {
           "name": "OreCam-0.3.1-macos-arm64.zip.sha256",
@@ -4146,7 +4228,8 @@
         {
           "name": "OreCam-0.3.0-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/orecam-v0.3.0/OreCam-0.3.0-macos-arm64.zip",
-          "size": 26635331
+          "size": 26635331,
+          "min_os": "13.0"
         },
         {
           "name": "OreCam-0.3.0-macos-arm64.zip.sha256",
@@ -4291,7 +4374,8 @@
         {
           "name": "appcat-0.4.44-darwin-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.44/appcat-0.4.44-darwin-amd64.zip",
-          "size": 6096855
+          "size": 6096855,
+          "min_os": ""
         },
         {
           "name": "appcat-0.4.44-darwin-amd64.zip.sha256",
@@ -4301,7 +4385,8 @@
         {
           "name": "appcat-0.4.44-darwin-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.44/appcat-0.4.44-darwin-arm64.zip",
-          "size": 5403830
+          "size": 5403830,
+          "min_os": ""
         },
         {
           "name": "appcat-0.4.44-darwin-arm64.zip.sha256",
@@ -4311,7 +4396,8 @@
         {
           "name": "AppCat-0.4.44-macos-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.44/AppCat-0.4.44-macos-amd64.zip",
-          "size": 33941764
+          "size": 33941764,
+          "min_os": "13.0"
         },
         {
           "name": "AppCat-0.4.44-macos-amd64.zip.sha256",
@@ -4321,7 +4407,8 @@
         {
           "name": "AppCat-0.4.44-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.44/AppCat-0.4.44-macos-arm64.zip",
-          "size": 32644787
+          "size": 32644787,
+          "min_os": "13.0"
         },
         {
           "name": "AppCat-0.4.44-macos-arm64.zip.sha256",
@@ -4461,7 +4548,8 @@
         {
           "name": "AIWorkView-mac-arm64-0.1.8.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.8/AIWorkView-mac-arm64-0.1.8.zip",
-          "size": 30288399
+          "size": 30288399,
+          "min_os": "26.0"
         },
         {
           "name": "AIWorkView-mac-arm64-0.1.8.zip.sha256",
@@ -4490,7 +4578,8 @@
         {
           "name": "xshare-0.1.0-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/xshare-v0.1.0/xshare-0.1.0-macos-arm64.zip",
-          "size": 5605920
+          "size": 5605920,
+          "min_os": ""
         },
         {
           "name": "xshare-0.1.0-macos-arm64.zip.sha256",
@@ -4721,7 +4810,8 @@
         {
           "name": "oredit-0.1.81-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.81/oredit-0.1.81-macos-arm64.zip",
-          "size": 4708538
+          "size": 4708538,
+          "min_os": "13.0"
         },
         {
           "name": "oredit-0.1.81-macos-arm64.zip.sha256",
@@ -4759,7 +4849,8 @@
         {
           "name": "InsightFlow-0.10.71-osx-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.71/InsightFlow-0.10.71-osx-arm64-app.zip",
-          "size": 105640348
+          "size": 105640348,
+          "min_os": ""
         },
         {
           "name": "InsightFlow-0.10.71-osx-arm64-app.zip.sha256",
@@ -4933,7 +5024,8 @@
         {
           "name": "AIWorkView-mac-arm64-0.1.7.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.7/AIWorkView-mac-arm64-0.1.7.zip",
-          "size": 30203276
+          "size": 30203276,
+          "min_os": "26.0"
         },
         {
           "name": "AIWorkView-mac-arm64-0.1.7.zip.sha256",
@@ -4991,7 +5083,8 @@
         {
           "name": "appcat-0.4.43-darwin-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.43/appcat-0.4.43-darwin-amd64.zip",
-          "size": 5687177
+          "size": 5687177,
+          "min_os": ""
         },
         {
           "name": "appcat-0.4.43-darwin-amd64.zip.sha256",
@@ -5001,7 +5094,8 @@
         {
           "name": "appcat-0.4.43-darwin-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.43/appcat-0.4.43-darwin-arm64.zip",
-          "size": 5047319
+          "size": 5047319,
+          "min_os": ""
         },
         {
           "name": "appcat-0.4.43-darwin-arm64.zip.sha256",
@@ -5011,7 +5105,8 @@
         {
           "name": "AppCat-0.4.43-macos-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.43/AppCat-0.4.43-macos-amd64.zip",
-          "size": 33502899
+          "size": 33502899,
+          "min_os": "13.0"
         },
         {
           "name": "AppCat-0.4.43-macos-amd64.zip.sha256",
@@ -5021,7 +5116,8 @@
         {
           "name": "AppCat-0.4.43-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.43/AppCat-0.4.43-macos-arm64.zip",
-          "size": 32264103
+          "size": 32264103,
+          "min_os": "13.0"
         },
         {
           "name": "AppCat-0.4.43-macos-arm64.zip.sha256",
@@ -5060,7 +5156,8 @@
         {
           "name": "appcat-0.4.42-darwin-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.42/appcat-0.4.42-darwin-amd64.zip",
-          "size": 5687173
+          "size": 5687173,
+          "min_os": ""
         },
         {
           "name": "appcat-0.4.42-darwin-amd64.zip.sha256",
@@ -5070,7 +5167,8 @@
         {
           "name": "appcat-0.4.42-darwin-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.42/appcat-0.4.42-darwin-arm64.zip",
-          "size": 5047315
+          "size": 5047315,
+          "min_os": ""
         },
         {
           "name": "appcat-0.4.42-darwin-arm64.zip.sha256",
@@ -5080,7 +5178,8 @@
         {
           "name": "AppCat-0.4.42-macos-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.42/AppCat-0.4.42-macos-amd64.zip",
-          "size": 33499085
+          "size": 33499085,
+          "min_os": "13.0"
         },
         {
           "name": "AppCat-0.4.42-macos-amd64.zip.sha256",
@@ -5090,7 +5189,8 @@
         {
           "name": "AppCat-0.4.42-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.42/AppCat-0.4.42-macos-arm64.zip",
-          "size": 32260895
+          "size": 32260895,
+          "min_os": "13.0"
         },
         {
           "name": "AppCat-0.4.42-macos-arm64.zip.sha256",
@@ -5129,7 +5229,8 @@
         {
           "name": "Svolti-0.2.0-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/svolti-v0.2.0/Svolti-0.2.0-macos-arm64-app.zip",
-          "size": 40804227
+          "size": 40804227,
+          "min_os": "27.2"
         },
         {
           "name": "Svolti-0.2.0-macos-arm64-app.zip.sha256",
@@ -5187,7 +5288,8 @@
         {
           "name": "RepoSyncTool-0.29.46-osx-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.46/RepoSyncTool-0.29.46-osx-arm64.zip",
-          "size": 49722866
+          "size": 49722866,
+          "min_os": "14.0"
         },
         {
           "name": "RepoSyncTool-0.29.46-osx-arm64.zip.sha256",
@@ -5197,7 +5299,8 @@
         {
           "name": "RepoSyncTool-0.29.46-osx-x64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.46/RepoSyncTool-0.29.46-osx-x64.zip",
-          "size": 55440282
+          "size": 55440282,
+          "min_os": "14.0"
         },
         {
           "name": "RepoSyncTool-0.29.46-osx-x64.zip.sha256",
@@ -5331,7 +5434,8 @@
         {
           "name": "InsightFlow-0.10.66-osx-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.66/InsightFlow-0.10.66-osx-arm64-app.zip",
-          "size": 105657841
+          "size": 105657841,
+          "min_os": ""
         },
         {
           "name": "InsightFlow-0.10.66-osx-arm64-app.zip.sha256",
@@ -5360,7 +5464,8 @@
         {
           "name": "InsightFlow-0.10.65-osx-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.65/InsightFlow-0.10.65-osx-arm64-app.zip",
-          "size": 105590548
+          "size": 105590548,
+          "min_os": ""
         },
         {
           "name": "InsightFlow-0.10.65-osx-arm64-app.zip.sha256",
@@ -5429,7 +5534,8 @@
         {
           "name": "AIWorkView-mac-arm64-0.1.6.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.6/AIWorkView-mac-arm64-0.1.6.zip",
-          "size": 30216618
+          "size": 30216618,
+          "min_os": ""
         },
         {
           "name": "AIWorkView-mac-arm64-0.1.6.zip.sha256",
@@ -5468,7 +5574,8 @@
         {
           "name": "AIWorkView-mac-arm64-0.1.5.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.5/AIWorkView-mac-arm64-0.1.5.zip",
-          "size": 29979635
+          "size": 29979635,
+          "min_os": ""
         },
         {
           "name": "AIWorkView-mac-arm64-0.1.5.zip.sha256",
@@ -5545,7 +5652,8 @@
         {
           "name": "appcat-0.4.41-darwin-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.41/appcat-0.4.41-darwin-amd64.zip",
-          "size": 5681278
+          "size": 5681278,
+          "min_os": ""
         },
         {
           "name": "appcat-0.4.41-darwin-amd64.zip.sha256",
@@ -5555,7 +5663,8 @@
         {
           "name": "appcat-0.4.41-darwin-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.41/appcat-0.4.41-darwin-arm64.zip",
-          "size": 5040045
+          "size": 5040045,
+          "min_os": ""
         },
         {
           "name": "appcat-0.4.41-darwin-arm64.zip.sha256",
@@ -5565,7 +5674,8 @@
         {
           "name": "AppCat-0.4.41-macos-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.41/AppCat-0.4.41-macos-amd64.zip",
-          "size": 33490695
+          "size": 33490695,
+          "min_os": "13.0"
         },
         {
           "name": "AppCat-0.4.41-macos-amd64.zip.sha256",
@@ -5575,7 +5685,8 @@
         {
           "name": "AppCat-0.4.41-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.41/AppCat-0.4.41-macos-arm64.zip",
-          "size": 32247642
+          "size": 32247642,
+          "min_os": "13.0"
         },
         {
           "name": "AppCat-0.4.41-macos-arm64.zip.sha256",
@@ -5713,7 +5824,8 @@
         {
           "name": "appcat-0.4.40-darwin-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.40/appcat-0.4.40-darwin-amd64.zip",
-          "size": 5633298
+          "size": 5633298,
+          "min_os": ""
         },
         {
           "name": "appcat-0.4.40-darwin-amd64.zip.sha256",
@@ -5723,7 +5835,8 @@
         {
           "name": "appcat-0.4.40-darwin-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.40/appcat-0.4.40-darwin-arm64.zip",
-          "size": 4996622
+          "size": 4996622,
+          "min_os": ""
         },
         {
           "name": "appcat-0.4.40-darwin-arm64.zip.sha256",
@@ -5733,7 +5846,8 @@
         {
           "name": "AppCat-0.4.40-macos-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.40/AppCat-0.4.40-macos-amd64.zip",
-          "size": 33442436
+          "size": 33442436,
+          "min_os": "13.0"
         },
         {
           "name": "AppCat-0.4.40-macos-amd64.zip.sha256",
@@ -5743,7 +5857,8 @@
         {
           "name": "AppCat-0.4.40-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.40/AppCat-0.4.40-macos-arm64.zip",
-          "size": 32201456
+          "size": 32201456,
+          "min_os": "13.0"
         },
         {
           "name": "AppCat-0.4.40-macos-arm64.zip.sha256",
@@ -5887,7 +6002,8 @@
         {
           "name": "InsightFlow-0.10.64-osx-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.64/InsightFlow-0.10.64-osx-arm64-app.zip",
-          "size": 105557137
+          "size": 105557137,
+          "min_os": ""
         },
         {
           "name": "InsightFlow-0.10.64-osx-arm64-app.zip.sha256",
@@ -5994,7 +6110,8 @@
         {
           "name": "DeckStudio-0.17.1-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.17.1/DeckStudio-0.17.1-macos-arm64-app.zip",
-          "size": 28687408
+          "size": 28687408,
+          "min_os": "26.0"
         },
         {
           "name": "DeckStudio-0.17.1-macos-arm64-app.zip.sha256",
@@ -6159,7 +6276,8 @@
         {
           "name": "appcat-0.4.38-darwin-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.38/appcat-0.4.38-darwin-amd64.zip",
-          "size": 5627979
+          "size": 5627979,
+          "min_os": ""
         },
         {
           "name": "appcat-0.4.38-darwin-amd64.zip.sha256",
@@ -6169,7 +6287,8 @@
         {
           "name": "appcat-0.4.38-darwin-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.38/appcat-0.4.38-darwin-arm64.zip",
-          "size": 4990860
+          "size": 4990860,
+          "min_os": ""
         },
         {
           "name": "appcat-0.4.38-darwin-arm64.zip.sha256",
@@ -6179,7 +6298,8 @@
         {
           "name": "AppCat-0.4.38-macos-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.38/AppCat-0.4.38-macos-amd64.zip",
-          "size": 33437183
+          "size": 33437183,
+          "min_os": "13.0"
         },
         {
           "name": "AppCat-0.4.38-macos-amd64.zip.sha256",
@@ -6189,7 +6309,8 @@
         {
           "name": "AppCat-0.4.38-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.38/AppCat-0.4.38-macos-arm64.zip",
-          "size": 32195802
+          "size": 32195802,
+          "min_os": "13.0"
         },
         {
           "name": "AppCat-0.4.38-macos-arm64.zip.sha256",
@@ -6208,7 +6329,8 @@
         {
           "name": "appcat-0.4.37-darwin-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.37/appcat-0.4.37-darwin-amd64.zip",
-          "size": 5619789
+          "size": 5619789,
+          "min_os": ""
         },
         {
           "name": "appcat-0.4.37-darwin-amd64.zip.sha256",
@@ -6218,7 +6340,8 @@
         {
           "name": "appcat-0.4.37-darwin-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.37/appcat-0.4.37-darwin-arm64.zip",
-          "size": 4985615
+          "size": 4985615,
+          "min_os": ""
         },
         {
           "name": "appcat-0.4.37-darwin-arm64.zip.sha256",
@@ -6228,7 +6351,8 @@
         {
           "name": "AppCat-0.4.37-macos-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.37/AppCat-0.4.37-macos-amd64.zip",
-          "size": 33428971
+          "size": 33428971,
+          "min_os": "13.0"
         },
         {
           "name": "AppCat-0.4.37-macos-amd64.zip.sha256",
@@ -6238,7 +6362,8 @@
         {
           "name": "AppCat-0.4.37-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.37/AppCat-0.4.37-macos-arm64.zip",
-          "size": 32190564
+          "size": 32190564,
+          "min_os": "13.0"
         },
         {
           "name": "AppCat-0.4.37-macos-arm64.zip.sha256",
@@ -6349,7 +6474,8 @@
         {
           "name": "RepoSyncTool-0.29.45-osx-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.45/RepoSyncTool-0.29.45-osx-arm64.zip",
-          "size": 49706182
+          "size": 49706182,
+          "min_os": "14.0"
         },
         {
           "name": "RepoSyncTool-0.29.45-osx-arm64.zip.sha256",
@@ -6359,7 +6485,8 @@
         {
           "name": "RepoSyncTool-0.29.45-osx-x64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.45/RepoSyncTool-0.29.45-osx-x64.zip",
-          "size": 55423451
+          "size": 55423451,
+          "min_os": "14.0"
         },
         {
           "name": "RepoSyncTool-0.29.45-osx-x64.zip.sha256",
@@ -6505,7 +6632,8 @@
         {
           "name": "oredit-0.1.80-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.80/oredit-0.1.80-macos-arm64.zip",
-          "size": 4699832
+          "size": 4699832,
+          "min_os": "13.0"
         },
         {
           "name": "oredit-0.1.80-macos-arm64.zip.sha256",
@@ -6592,7 +6720,8 @@
         {
           "name": "DeckStudio-0.16.0-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.16.0/DeckStudio-0.16.0-macos-arm64-app.zip",
-          "size": 28677060
+          "size": 28677060,
+          "min_os": "26.0"
         },
         {
           "name": "DeckStudio-0.16.0-macos-arm64-app.zip.sha256",
@@ -6738,7 +6867,8 @@
         {
           "name": "VaydeerConfigurator-0.2.0-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/vaydeer-configurator-v0.2.0/VaydeerConfigurator-0.2.0-macos-arm64-app.zip",
-          "size": 41596481
+          "size": 41596481,
+          "min_os": ""
         },
         {
           "name": "VaydeerConfigurator-0.2.0-macos-arm64-app.zip.sha256",
@@ -6830,7 +6960,8 @@
         {
           "name": "appcat-0.4.31-darwin-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.31/appcat-0.4.31-darwin-amd64.zip",
-          "size": 5600667
+          "size": 5600667,
+          "min_os": ""
         },
         {
           "name": "appcat-0.4.31-darwin-amd64.zip.sha256",
@@ -6840,7 +6971,8 @@
         {
           "name": "appcat-0.4.31-darwin-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.31/appcat-0.4.31-darwin-arm64.zip",
-          "size": 4968760
+          "size": 4968760,
+          "min_os": ""
         },
         {
           "name": "appcat-0.4.31-darwin-arm64.zip.sha256",
@@ -6850,7 +6982,8 @@
         {
           "name": "AppCat-0.4.31-macos-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.31/AppCat-0.4.31-macos-amd64.zip",
-          "size": 33398950
+          "size": 33398950,
+          "min_os": "13.0"
         },
         {
           "name": "AppCat-0.4.31-macos-amd64.zip.sha256",
@@ -6860,7 +6993,8 @@
         {
           "name": "AppCat-0.4.31-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.31/AppCat-0.4.31-macos-arm64.zip",
-          "size": 32154419
+          "size": 32154419,
+          "min_os": "13.0"
         },
         {
           "name": "AppCat-0.4.31-macos-arm64.zip.sha256",
@@ -6899,7 +7033,8 @@
         {
           "name": "appcat-0.4.30-darwin-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.30/appcat-0.4.30-darwin-amd64.zip",
-          "size": 5526613
+          "size": 5526613,
+          "min_os": ""
         },
         {
           "name": "appcat-0.4.30-darwin-amd64.zip.sha256",
@@ -6909,7 +7044,8 @@
         {
           "name": "appcat-0.4.30-darwin-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.30/appcat-0.4.30-darwin-arm64.zip",
-          "size": 4899681
+          "size": 4899681,
+          "min_os": ""
         },
         {
           "name": "appcat-0.4.30-darwin-arm64.zip.sha256",
@@ -6919,7 +7055,8 @@
         {
           "name": "AppCat-0.4.30-macos-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.30/AppCat-0.4.30-macos-amd64.zip",
-          "size": 33272138
+          "size": 33272138,
+          "min_os": "13.0"
         },
         {
           "name": "AppCat-0.4.30-macos-amd64.zip.sha256",
@@ -6929,7 +7066,8 @@
         {
           "name": "AppCat-0.4.30-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.30/AppCat-0.4.30-macos-arm64.zip",
-          "size": 32048922
+          "size": 32048922,
+          "min_os": "13.0"
         },
         {
           "name": "AppCat-0.4.30-macos-arm64.zip.sha256",
@@ -6997,7 +7135,8 @@
         {
           "name": "appcat-0.4.28-darwin-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.28/appcat-0.4.28-darwin-amd64.zip",
-          "size": 5495065
+          "size": 5495065,
+          "min_os": ""
         },
         {
           "name": "appcat-0.4.28-darwin-amd64.zip.sha256",
@@ -7007,7 +7146,8 @@
         {
           "name": "appcat-0.4.28-darwin-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.28/appcat-0.4.28-darwin-arm64.zip",
-          "size": 4874388
+          "size": 4874388,
+          "min_os": ""
         },
         {
           "name": "appcat-0.4.28-darwin-arm64.zip.sha256",
@@ -7017,7 +7157,8 @@
         {
           "name": "AppCat-0.4.28-macos-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.28/AppCat-0.4.28-macos-amd64.zip",
-          "size": 33218298
+          "size": 33218298,
+          "min_os": "13.0"
         },
         {
           "name": "AppCat-0.4.28-macos-amd64.zip.sha256",
@@ -7027,7 +7168,8 @@
         {
           "name": "AppCat-0.4.28-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.28/AppCat-0.4.28-macos-arm64.zip",
-          "size": 32001471
+          "size": 32001471,
+          "min_os": "13.0"
         },
         {
           "name": "AppCat-0.4.28-macos-arm64.zip.sha256",
@@ -7066,7 +7208,8 @@
         {
           "name": "appcat-0.4.27-darwin-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.27/appcat-0.4.27-darwin-amd64.zip",
-          "size": 5495069
+          "size": 5495069,
+          "min_os": ""
         },
         {
           "name": "appcat-0.4.27-darwin-amd64.zip.sha256",
@@ -7076,7 +7219,8 @@
         {
           "name": "appcat-0.4.27-darwin-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.27/appcat-0.4.27-darwin-arm64.zip",
-          "size": 4874387
+          "size": 4874387,
+          "min_os": ""
         },
         {
           "name": "appcat-0.4.27-darwin-arm64.zip.sha256",
@@ -7086,7 +7230,8 @@
         {
           "name": "AppCat-0.4.27-macos-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.27/AppCat-0.4.27-macos-amd64.zip",
-          "size": 33218272
+          "size": 33218272,
+          "min_os": "13.0"
         },
         {
           "name": "AppCat-0.4.27-macos-amd64.zip.sha256",
@@ -7096,7 +7241,8 @@
         {
           "name": "AppCat-0.4.27-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.27/AppCat-0.4.27-macos-arm64.zip",
-          "size": 32001476
+          "size": 32001476,
+          "min_os": "13.0"
         },
         {
           "name": "AppCat-0.4.27-macos-arm64.zip.sha256",
@@ -7135,7 +7281,8 @@
         {
           "name": "appcat-0.4.26-darwin-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.26/appcat-0.4.26-darwin-amd64.zip",
-          "size": 5495061
+          "size": 5495061,
+          "min_os": ""
         },
         {
           "name": "appcat-0.4.26-darwin-amd64.zip.sha256",
@@ -7145,7 +7292,8 @@
         {
           "name": "appcat-0.4.26-darwin-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.26/appcat-0.4.26-darwin-arm64.zip",
-          "size": 4874384
+          "size": 4874384,
+          "min_os": ""
         },
         {
           "name": "appcat-0.4.26-darwin-arm64.zip.sha256",
@@ -7155,7 +7303,8 @@
         {
           "name": "AppCat-0.4.26-macos-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.26/AppCat-0.4.26-macos-amd64.zip",
-          "size": 33355506
+          "size": 33355506,
+          "min_os": "13.0"
         },
         {
           "name": "AppCat-0.4.26-macos-amd64.zip.sha256",
@@ -7165,7 +7314,8 @@
         {
           "name": "AppCat-0.4.26-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.26/AppCat-0.4.26-macos-arm64.zip",
-          "size": 32139028
+          "size": 32139028,
+          "min_os": "13.0"
         },
         {
           "name": "AppCat-0.4.26-macos-arm64.zip.sha256",
@@ -7204,7 +7354,8 @@
         {
           "name": "RepoSyncTool-0.29.41-osx-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.41/RepoSyncTool-0.29.41-osx-arm64.zip",
-          "size": 49682379
+          "size": 49682379,
+          "min_os": "14.0"
         },
         {
           "name": "RepoSyncTool-0.29.41-osx-arm64.zip.sha256",
@@ -7214,7 +7365,8 @@
         {
           "name": "RepoSyncTool-0.29.41-osx-x64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.41/RepoSyncTool-0.29.41-osx-x64.zip",
-          "size": 55399620
+          "size": 55399620,
+          "min_os": "14.0"
         },
         {
           "name": "RepoSyncTool-0.29.41-osx-x64.zip.sha256",
@@ -7258,7 +7410,8 @@
         {
           "name": "oredit-0.1.79-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.79/oredit-0.1.79-macos-arm64.zip",
-          "size": 4699783
+          "size": 4699783,
+          "min_os": "13.0"
         }
       ]
     },
@@ -7272,7 +7425,8 @@
         {
           "name": "InsightFlow-0.10.61-osx-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.61/InsightFlow-0.10.61-osx-arm64-app.zip",
-          "size": 104557667
+          "size": 104557667,
+          "min_os": ""
         },
         {
           "name": "InsightFlow-0.10.61-osx-arm64-app.zip.sha256",
@@ -7350,7 +7504,8 @@
         {
           "name": "DeckStudio-0.15.0-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.15.0/DeckStudio-0.15.0-macos-arm64-app.zip",
-          "size": 28663979
+          "size": 28663979,
+          "min_os": ""
         },
         {
           "name": "DeckStudio-0.15.0-macos-arm64-app.zip.sha256",
@@ -7399,7 +7554,8 @@
         {
           "name": "DeckStudio-0.14.0-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.14.0/DeckStudio-0.14.0-macos-arm64-app.zip",
-          "size": 28563804
+          "size": 28563804,
+          "min_os": ""
         },
         {
           "name": "DeckStudio-0.14.0-macos-arm64-app.zip.sha256",
@@ -7448,7 +7604,8 @@
         {
           "name": "DeckStudio-0.13.4-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.13.4/DeckStudio-0.13.4-macos-arm64-app.zip",
-          "size": 28497259
+          "size": 28497259,
+          "min_os": ""
         },
         {
           "name": "DeckStudio-0.13.4-macos-arm64-app.zip.sha256",
@@ -7497,7 +7654,8 @@
         {
           "name": "DeckStudio-0.13.3-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.13.3/DeckStudio-0.13.3-macos-arm64-app.zip",
-          "size": 28481262
+          "size": 28481262,
+          "min_os": ""
         },
         {
           "name": "DeckStudio-0.13.3-macos-arm64-app.zip.sha256",
@@ -7566,7 +7724,8 @@
         {
           "name": "AIWorkView-mac-arm64-0.1.4.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.4/AIWorkView-mac-arm64-0.1.4.zip",
-          "size": 29775100
+          "size": 29775100,
+          "min_os": ""
         },
         {
           "name": "AIWorkView-mac-arm64-0.1.4.zip.sha256",
@@ -7585,7 +7744,8 @@
         {
           "name": "AI-Session-Observer-0.3.0-mac-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/ai-session-observer-v0.3.0/AI-Session-Observer-0.3.0-mac-arm64.zip",
-          "size": 1118252
+          "size": 1118252,
+          "min_os": ""
         },
         {
           "name": "AI-Session-Observer-0.3.0-mac-arm64.zip.sha256",
@@ -7619,7 +7779,8 @@
         {
           "name": "acros-0.1.3-osx-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/acros-v0.1.3/acros-0.1.3-osx-arm64-app.zip",
-          "size": 37982037
+          "size": 37982037,
+          "min_os": "26.0"
         },
         {
           "name": "acros-0.1.3-osx-arm64-app.zip.sha256",
@@ -7648,7 +7809,8 @@
         {
           "name": "ScreenSlit-0.1.0-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/screenslit-v0.1.0/ScreenSlit-0.1.0-macos-arm64-app.zip",
-          "size": 26727330
+          "size": 26727330,
+          "min_os": "26.0"
         },
         {
           "name": "ScreenSlit-0.1.0-macos-arm64-app.zip.sha256",
@@ -7677,7 +7839,8 @@
         {
           "name": "appcat-0.4.25-darwin-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.25/appcat-0.4.25-darwin-amd64.zip",
-          "size": 5486520
+          "size": 5486520,
+          "min_os": ""
         },
         {
           "name": "appcat-0.4.25-darwin-amd64.zip.sha256",
@@ -7687,7 +7850,8 @@
         {
           "name": "appcat-0.4.25-darwin-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.25/appcat-0.4.25-darwin-arm64.zip",
-          "size": 4867280
+          "size": 4867280,
+          "min_os": ""
         },
         {
           "name": "appcat-0.4.25-darwin-arm64.zip.sha256",
@@ -7697,7 +7861,8 @@
         {
           "name": "AppCat-0.4.25-macos-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.25/AppCat-0.4.25-macos-amd64.zip",
-          "size": 33345613
+          "size": 33345613,
+          "min_os": "13.0"
         },
         {
           "name": "AppCat-0.4.25-macos-amd64.zip.sha256",
@@ -7707,7 +7872,8 @@
         {
           "name": "AppCat-0.4.25-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.25/AppCat-0.4.25-macos-arm64.zip",
-          "size": 32131673
+          "size": 32131673,
+          "min_os": "13.0"
         },
         {
           "name": "AppCat-0.4.25-macos-arm64.zip.sha256",
@@ -7746,7 +7912,8 @@
         {
           "name": "appcat-0.4.24-darwin-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.24/appcat-0.4.24-darwin-amd64.zip",
-          "size": 4723927
+          "size": 4723927,
+          "min_os": ""
         },
         {
           "name": "appcat-0.4.24-darwin-amd64.zip.sha256",
@@ -7756,7 +7923,8 @@
         {
           "name": "appcat-0.4.24-darwin-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.24/appcat-0.4.24-darwin-arm64.zip",
-          "size": 4195624
+          "size": 4195624,
+          "min_os": ""
         },
         {
           "name": "appcat-0.4.24-darwin-arm64.zip.sha256",
@@ -7766,7 +7934,8 @@
         {
           "name": "AppCat-0.4.24-macos-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.24/AppCat-0.4.24-macos-amd64.zip",
-          "size": 32544791
+          "size": 32544791,
+          "min_os": "13.0"
         },
         {
           "name": "AppCat-0.4.24-macos-amd64.zip.sha256",
@@ -7776,7 +7945,8 @@
         {
           "name": "AppCat-0.4.24-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.24/AppCat-0.4.24-macos-arm64.zip",
-          "size": 31423931
+          "size": 31423931,
+          "min_os": "13.0"
         },
         {
           "name": "AppCat-0.4.24-macos-arm64.zip.sha256",
@@ -7844,7 +8014,8 @@
         {
           "name": "ScreenPort-0.2.5-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/screenport-v0.2.5/ScreenPort-0.2.5-macos-arm64-app.zip",
-          "size": 1553252
+          "size": 1553252,
+          "min_os": "14.0"
         },
         {
           "name": "ScreenPort-0.2.5-macos-arm64-app.zip.sha256",
@@ -7863,7 +8034,8 @@
         {
           "name": "RepoSyncTool-0.29.40-osx-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.40/RepoSyncTool-0.29.40-osx-arm64.zip",
-          "size": 49676589
+          "size": 49676589,
+          "min_os": "14.0"
         },
         {
           "name": "RepoSyncTool-0.29.40-osx-arm64.zip.sha256",
@@ -7873,7 +8045,8 @@
         {
           "name": "RepoSyncTool-0.29.40-osx-x64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.40/RepoSyncTool-0.29.40-osx-x64.zip",
-          "size": 55393906
+          "size": 55393906,
+          "min_os": "14.0"
         },
         {
           "name": "RepoSyncTool-0.29.40-osx-x64.zip.sha256",
@@ -8014,7 +8187,8 @@
         {
           "name": "oredit-0.1.78-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.78/oredit-0.1.78-macos-arm64.zip",
-          "size": 4698350
+          "size": 4698350,
+          "min_os": "13.0"
         },
         {
           "name": "oredit-0.1.78-macos-arm64.zip.sha256",
@@ -8053,7 +8227,8 @@
         {
           "name": "DeckStudio-0.13.2-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.13.2/DeckStudio-0.13.2-macos-arm64-app.zip",
-          "size": 28479161
+          "size": 28479161,
+          "min_os": ""
         },
         {
           "name": "DeckStudio-0.13.2-macos-arm64-app.zip.sha256",
@@ -8082,7 +8257,8 @@
         {
           "name": "DeckStudio-0.13.1-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.13.1/DeckStudio-0.13.1-macos-arm64-app.zip",
-          "size": 28422018
+          "size": 28422018,
+          "min_os": ""
         },
         {
           "name": "DeckStudio-0.13.1-macos-arm64-app.zip.sha256",
@@ -8111,7 +8287,8 @@
         {
           "name": "DeckStudio-0.13.0-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.13.0/DeckStudio-0.13.0-macos-arm64-app.zip",
-          "size": 28479102
+          "size": 28479102,
+          "min_os": ""
         },
         {
           "name": "DeckStudio-0.13.0-macos-arm64-app.zip.sha256",
@@ -8189,7 +8366,8 @@
         {
           "name": "AIWorkView-0.1.3-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.3/AIWorkView-0.1.3-macos-arm64-app.zip",
-          "size": 29775080
+          "size": 29775080,
+          "min_os": ""
         },
         {
           "name": "AIWorkView-0.1.3-macos-arm64-app.zip.sha256",
@@ -8512,7 +8690,8 @@
         {
           "name": "appcat-0.4.21-darwin-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.21/appcat-0.4.21-darwin-amd64.zip",
-          "size": 3867545
+          "size": 3867545,
+          "min_os": ""
         },
         {
           "name": "appcat-0.4.21-darwin-amd64.zip.sha256",
@@ -8522,7 +8701,8 @@
         {
           "name": "appcat-0.4.21-darwin-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.21/appcat-0.4.21-darwin-arm64.zip",
-          "size": 3437294
+          "size": 3437294,
+          "min_os": ""
         },
         {
           "name": "appcat-0.4.21-darwin-arm64.zip.sha256",
@@ -8532,7 +8712,8 @@
         {
           "name": "AppCat-0.4.21-macos-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.21/AppCat-0.4.21-macos-amd64.zip",
-          "size": 31681134
+          "size": 31681134,
+          "min_os": "13.0"
         },
         {
           "name": "AppCat-0.4.21-macos-amd64.zip.sha256",
@@ -8542,7 +8723,8 @@
         {
           "name": "AppCat-0.4.21-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.21/AppCat-0.4.21-macos-arm64.zip",
-          "size": 30657527
+          "size": 30657527,
+          "min_os": "13.0"
         },
         {
           "name": "AppCat-0.4.21-macos-arm64.zip.sha256",
@@ -8668,7 +8850,8 @@
         {
           "name": "AIWorkView-0.1.2-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.2/AIWorkView-0.1.2-macos-arm64-app.zip",
-          "size": 29763503
+          "size": 29763503,
+          "min_os": ""
         },
         {
           "name": "AIWorkView-0.1.2-macos-arm64-app.zip.sha256",
@@ -9169,7 +9352,8 @@
         {
           "name": "appcat-0.4.16-darwin-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.16/appcat-0.4.16-darwin-amd64.zip",
-          "size": 3842898
+          "size": 3842898,
+          "min_os": ""
         },
         {
           "name": "appcat-0.4.16-darwin-amd64.zip.sha256",
@@ -9179,7 +9363,8 @@
         {
           "name": "appcat-0.4.16-darwin-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.16/appcat-0.4.16-darwin-arm64.zip",
-          "size": 3414442
+          "size": 3414442,
+          "min_os": ""
         },
         {
           "name": "appcat-0.4.16-darwin-arm64.zip.sha256",
@@ -9189,7 +9374,8 @@
         {
           "name": "AppCat-0.4.16-macos-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.16/AppCat-0.4.16-macos-amd64.zip",
-          "size": 31648186
+          "size": 31648186,
+          "min_os": "13.0"
         },
         {
           "name": "AppCat-0.4.16-macos-amd64.zip.sha256",
@@ -9199,7 +9385,8 @@
         {
           "name": "AppCat-0.4.16-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.16/AppCat-0.4.16-macos-arm64.zip",
-          "size": 30630447
+          "size": 30630447,
+          "min_os": "13.0"
         },
         {
           "name": "AppCat-0.4.16-macos-arm64.zip.sha256",
@@ -9437,7 +9624,8 @@
         {
           "name": "appcat-0.4.15-darwin-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.15/appcat-0.4.15-darwin-amd64.zip",
-          "size": 3842234
+          "size": 3842234,
+          "min_os": ""
         },
         {
           "name": "appcat-0.4.15-darwin-amd64.zip.sha256",
@@ -9447,7 +9635,8 @@
         {
           "name": "appcat-0.4.15-darwin-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.15/appcat-0.4.15-darwin-arm64.zip",
-          "size": 3414150
+          "size": 3414150,
+          "min_os": ""
         },
         {
           "name": "appcat-0.4.15-darwin-arm64.zip.sha256",
@@ -9457,7 +9646,8 @@
         {
           "name": "AppCat-0.4.15-macos-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.15/AppCat-0.4.15-macos-amd64.zip",
-          "size": 31647558
+          "size": 31647558,
+          "min_os": "13.0"
         },
         {
           "name": "AppCat-0.4.15-macos-amd64.zip.sha256",
@@ -9467,7 +9657,8 @@
         {
           "name": "AppCat-0.4.15-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.15/AppCat-0.4.15-macos-arm64.zip",
-          "size": 30628972
+          "size": 30628972,
+          "min_os": "13.0"
         },
         {
           "name": "AppCat-0.4.15-macos-arm64.zip.sha256",
@@ -9506,7 +9697,8 @@
         {
           "name": "appcat-0.4.14-darwin-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.14/appcat-0.4.14-darwin-amd64.zip",
-          "size": 3842322
+          "size": 3842322,
+          "min_os": ""
         },
         {
           "name": "appcat-0.4.14-darwin-amd64.zip.sha256",
@@ -9516,7 +9708,8 @@
         {
           "name": "appcat-0.4.14-darwin-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.14/appcat-0.4.14-darwin-arm64.zip",
-          "size": 3413410
+          "size": 3413410,
+          "min_os": ""
         },
         {
           "name": "appcat-0.4.14-darwin-arm64.zip.sha256",
@@ -9526,7 +9719,8 @@
         {
           "name": "AppCat-0.4.14-macos-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.14/AppCat-0.4.14-macos-amd64.zip",
-          "size": 31619817
+          "size": 31619817,
+          "min_os": "13.0"
         },
         {
           "name": "AppCat-0.4.14-macos-amd64.zip.sha256",
@@ -9536,7 +9730,8 @@
         {
           "name": "AppCat-0.4.14-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.14/AppCat-0.4.14-macos-arm64.zip",
-          "size": 30603014
+          "size": 30603014,
+          "min_os": "13.0"
         },
         {
           "name": "AppCat-0.4.14-macos-arm64.zip.sha256",
@@ -9613,7 +9808,8 @@
         {
           "name": "IconLabo-0.1.0-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/iconlab-v0.1.0/IconLabo-0.1.0-macos-arm64.zip",
-          "size": 128134835
+          "size": 128134835,
+          "min_os": "12.0"
         },
         {
           "name": "IconLabo-0.1.0-macos-arm64.zip.sha256",
@@ -9632,7 +9828,8 @@
         {
           "name": "appcat-0.4.13-darwin-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.13/appcat-0.4.13-darwin-amd64.zip",
-          "size": 3838532
+          "size": 3838532,
+          "min_os": ""
         },
         {
           "name": "appcat-0.4.13-darwin-amd64.zip.sha256",
@@ -9642,7 +9839,8 @@
         {
           "name": "appcat-0.4.13-darwin-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.13/appcat-0.4.13-darwin-arm64.zip",
-          "size": 3411946
+          "size": 3411946,
+          "min_os": ""
         },
         {
           "name": "appcat-0.4.13-darwin-arm64.zip.sha256",
@@ -9652,7 +9850,8 @@
         {
           "name": "AppCat-0.4.13-macos-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.13/AppCat-0.4.13-macos-amd64.zip",
-          "size": 31613175
+          "size": 31613175,
+          "min_os": "13.0"
         },
         {
           "name": "AppCat-0.4.13-macos-amd64.zip.sha256",
@@ -9662,7 +9861,8 @@
         {
           "name": "AppCat-0.4.13-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.13/AppCat-0.4.13-macos-arm64.zip",
-          "size": 30597810
+          "size": 30597810,
+          "min_os": "13.0"
         },
         {
           "name": "AppCat-0.4.13-macos-arm64.zip.sha256",
@@ -9700,7 +9900,8 @@
         {
           "name": "RepoSyncTool-0.29.32-osx-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.32/RepoSyncTool-0.29.32-osx-arm64.zip",
-          "size": 49658182
+          "size": 49658182,
+          "min_os": "14.0"
         },
         {
           "name": "RepoSyncTool-0.29.32-osx-arm64.zip.sha256",
@@ -9710,7 +9911,8 @@
         {
           "name": "RepoSyncTool-0.29.32-osx-x64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.32/RepoSyncTool-0.29.32-osx-x64.zip",
-          "size": 55375552
+          "size": 55375552,
+          "min_os": "14.0"
         },
         {
           "name": "RepoSyncTool-0.29.32-osx-x64.zip.sha256",
@@ -9754,7 +9956,8 @@
         {
           "name": "oredit-0.1.76-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.76/oredit-0.1.76-macos-arm64.zip",
-          "size": 4696456
+          "size": 4696456,
+          "min_os": "13.0"
         }
       ]
     },
@@ -9773,7 +9976,8 @@
         {
           "name": "oredit-0.1.75-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.75/oredit-0.1.75-macos-arm64.zip",
-          "size": 4695825
+          "size": 4695825,
+          "min_os": "13.0"
         }
       ]
     },
@@ -9792,7 +9996,8 @@
         {
           "name": "oredit-0.1.74-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.74/oredit-0.1.74-macos-arm64.zip",
-          "size": 4657268
+          "size": 4657268,
+          "min_os": "13.0"
         }
       ]
     },
@@ -9806,7 +10011,8 @@
         {
           "name": "DeckStudio-0.7.2-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.7.2/DeckStudio-0.7.2-macos-arm64-app.zip",
-          "size": 27530121
+          "size": 27530121,
+          "min_os": ""
         },
         {
           "name": "DeckStudio-0.7.2-macos-arm64-app.zip.sha256",
@@ -9835,7 +10041,8 @@
         {
           "name": "DeckStudio-0.7.1-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.7.1/DeckStudio-0.7.1-macos-arm64-app.zip",
-          "size": 27522710
+          "size": 27522710,
+          "min_os": ""
         },
         {
           "name": "DeckStudio-0.7.1-macos-arm64-app.zip.sha256",
@@ -9864,7 +10071,8 @@
         {
           "name": "appcat-0.4.9-darwin-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.9/appcat-0.4.9-darwin-amd64.zip",
-          "size": 3837502
+          "size": 3837502,
+          "min_os": ""
         },
         {
           "name": "appcat-0.4.9-darwin-amd64.zip.sha256",
@@ -9874,7 +10082,8 @@
         {
           "name": "appcat-0.4.9-darwin-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.9/appcat-0.4.9-darwin-arm64.zip",
-          "size": 3411551
+          "size": 3411551,
+          "min_os": ""
         },
         {
           "name": "appcat-0.4.9-darwin-arm64.zip.sha256",
@@ -9884,7 +10093,8 @@
         {
           "name": "AppCat-0.4.9-macos-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.9/AppCat-0.4.9-macos-amd64.zip",
-          "size": 31611192
+          "size": 31611192,
+          "min_os": "13.0"
         },
         {
           "name": "AppCat-0.4.9-macos-amd64.zip.sha256",
@@ -9894,7 +10104,8 @@
         {
           "name": "AppCat-0.4.9-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.9/AppCat-0.4.9-macos-arm64.zip",
-          "size": 30595968
+          "size": 30595968,
+          "min_os": "13.0"
         },
         {
           "name": "AppCat-0.4.9-macos-arm64.zip.sha256",
@@ -9913,7 +10124,8 @@
         {
           "name": "appcat-0.4.8-darwin-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.8/appcat-0.4.8-darwin-amd64.zip",
-          "size": 3837506
+          "size": 3837506,
+          "min_os": ""
         },
         {
           "name": "appcat-0.4.8-darwin-amd64.zip.sha256",
@@ -9923,7 +10135,8 @@
         {
           "name": "appcat-0.4.8-darwin-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.8/appcat-0.4.8-darwin-arm64.zip",
-          "size": 3411554
+          "size": 3411554,
+          "min_os": ""
         },
         {
           "name": "appcat-0.4.8-darwin-arm64.zip.sha256",
@@ -9933,7 +10146,8 @@
         {
           "name": "AppCat-0.4.8-macos-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.8/AppCat-0.4.8-macos-amd64.zip",
-          "size": 31595048
+          "size": 31595048,
+          "min_os": "13.0"
         },
         {
           "name": "AppCat-0.4.8-macos-amd64.zip.sha256",
@@ -9943,7 +10157,8 @@
         {
           "name": "AppCat-0.4.8-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.8/AppCat-0.4.8-macos-arm64.zip",
-          "size": 30581641
+          "size": 30581641,
+          "min_os": "13.0"
         },
         {
           "name": "AppCat-0.4.8-macos-arm64.zip.sha256",
@@ -9962,7 +10177,8 @@
         {
           "name": "appcat-0.4.7-darwin-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.7/appcat-0.4.7-darwin-amd64.zip",
-          "size": 3845457
+          "size": 3845457,
+          "min_os": ""
         },
         {
           "name": "appcat-0.4.7-darwin-amd64.zip.sha256",
@@ -9972,7 +10188,8 @@
         {
           "name": "appcat-0.4.7-darwin-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.7/appcat-0.4.7-darwin-arm64.zip",
-          "size": 3418193
+          "size": 3418193,
+          "min_os": ""
         },
         {
           "name": "appcat-0.4.7-darwin-arm64.zip.sha256",
@@ -9982,7 +10199,8 @@
         {
           "name": "AppCat-0.4.7-macos-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.7/AppCat-0.4.7-macos-amd64.zip",
-          "size": 31595056
+          "size": 31595056,
+          "min_os": "13.0"
         },
         {
           "name": "AppCat-0.4.7-macos-amd64.zip.sha256",
@@ -9992,7 +10210,8 @@
         {
           "name": "AppCat-0.4.7-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.7/AppCat-0.4.7-macos-arm64.zip",
-          "size": 30581642
+          "size": 30581642,
+          "min_os": "13.0"
         },
         {
           "name": "AppCat-0.4.7-macos-arm64.zip.sha256",
@@ -10060,7 +10279,8 @@
         {
           "name": "appcat-0.4.12-darwin-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.12/appcat-0.4.12-darwin-amd64.zip",
-          "size": 3838242
+          "size": 3838242,
+          "min_os": ""
         },
         {
           "name": "appcat-0.4.12-darwin-amd64.zip.sha256",
@@ -10070,7 +10290,8 @@
         {
           "name": "appcat-0.4.12-darwin-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.12/appcat-0.4.12-darwin-arm64.zip",
-          "size": 3412012
+          "size": 3412012,
+          "min_os": ""
         },
         {
           "name": "appcat-0.4.12-darwin-arm64.zip.sha256",
@@ -10080,7 +10301,8 @@
         {
           "name": "AppCat-0.4.12-macos-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.12/AppCat-0.4.12-macos-amd64.zip",
-          "size": 31612187
+          "size": 31612187,
+          "min_os": "13.0"
         },
         {
           "name": "AppCat-0.4.12-macos-amd64.zip.sha256",
@@ -10090,7 +10312,8 @@
         {
           "name": "AppCat-0.4.12-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.12/AppCat-0.4.12-macos-arm64.zip",
-          "size": 30597022
+          "size": 30597022,
+          "min_os": "13.0"
         },
         {
           "name": "AppCat-0.4.12-macos-arm64.zip.sha256",
@@ -10109,7 +10332,8 @@
         {
           "name": "appcat-0.4.11-darwin-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.11/appcat-0.4.11-darwin-amd64.zip",
-          "size": 3838245
+          "size": 3838245,
+          "min_os": ""
         },
         {
           "name": "appcat-0.4.11-darwin-amd64.zip.sha256",
@@ -10119,7 +10343,8 @@
         {
           "name": "appcat-0.4.11-darwin-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.11/appcat-0.4.11-darwin-arm64.zip",
-          "size": 3412018
+          "size": 3412018,
+          "min_os": ""
         },
         {
           "name": "appcat-0.4.11-darwin-arm64.zip.sha256",
@@ -10129,7 +10354,8 @@
         {
           "name": "AppCat-0.4.11-macos-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.11/AppCat-0.4.11-macos-amd64.zip",
-          "size": 31611992
+          "size": 31611992,
+          "min_os": "13.0"
         },
         {
           "name": "AppCat-0.4.11-macos-amd64.zip.sha256",
@@ -10139,7 +10365,8 @@
         {
           "name": "AppCat-0.4.11-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.11/AppCat-0.4.11-macos-arm64.zip",
-          "size": 30596100
+          "size": 30596100,
+          "min_os": "13.0"
         },
         {
           "name": "AppCat-0.4.11-macos-arm64.zip.sha256",
@@ -10158,7 +10385,8 @@
         {
           "name": "appcat-0.4.10-darwin-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.10/appcat-0.4.10-darwin-amd64.zip",
-          "size": 3837834
+          "size": 3837834,
+          "min_os": ""
         },
         {
           "name": "appcat-0.4.10-darwin-amd64.zip.sha256",
@@ -10168,7 +10396,8 @@
         {
           "name": "appcat-0.4.10-darwin-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.10/appcat-0.4.10-darwin-arm64.zip",
-          "size": 3411953
+          "size": 3411953,
+          "min_os": ""
         },
         {
           "name": "appcat-0.4.10-darwin-arm64.zip.sha256",
@@ -10178,7 +10407,8 @@
         {
           "name": "AppCat-0.4.10-macos-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.10/AppCat-0.4.10-macos-amd64.zip",
-          "size": 31611251
+          "size": 31611251,
+          "min_os": "13.0"
         },
         {
           "name": "AppCat-0.4.10-macos-amd64.zip.sha256",
@@ -10188,7 +10418,8 @@
         {
           "name": "AppCat-0.4.10-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.10/AppCat-0.4.10-macos-arm64.zip",
-          "size": 30596103
+          "size": 30596103,
+          "min_os": "13.0"
         },
         {
           "name": "AppCat-0.4.10-macos-arm64.zip.sha256",
@@ -10294,7 +10525,8 @@
         {
           "name": "oremerge-0.1.1-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/oremerge-v0.1.1/oremerge-0.1.1-macos-arm64.zip",
-          "size": 21906185
+          "size": 21906185,
+          "min_os": "26.0"
         },
         {
           "name": "oremerge-0.1.1-macos-arm64.zip.sha256",
@@ -10438,7 +10670,8 @@
         {
           "name": "DeckStudio-0.7.0-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.7.0/DeckStudio-0.7.0-macos-arm64-app.zip",
-          "size": 27519724
+          "size": 27519724,
+          "min_os": ""
         },
         {
           "name": "DeckStudio-0.7.0-macos-arm64-app.zip.sha256",
@@ -10539,7 +10772,8 @@
         {
           "name": "RepoSyncTool-0.29.28-osx-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.28/RepoSyncTool-0.29.28-osx-arm64.zip",
-          "size": 49616080
+          "size": 49616080,
+          "min_os": "14.0"
         },
         {
           "name": "RepoSyncTool-0.29.28-osx-arm64.zip.sha256",
@@ -10549,7 +10783,8 @@
         {
           "name": "RepoSyncTool-0.29.28-osx-x64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.28/RepoSyncTool-0.29.28-osx-x64.zip",
-          "size": 55333145
+          "size": 55333145,
+          "min_os": "14.0"
         },
         {
           "name": "RepoSyncTool-0.29.28-osx-x64.zip.sha256",
@@ -10684,7 +10919,8 @@
         {
           "name": "AIWorkView-0.1.1-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.1/AIWorkView-0.1.1-macos-arm64-app.zip",
-          "size": 29748643
+          "size": 29748643,
+          "min_os": ""
         },
         {
           "name": "AIWorkView-0.1.1-macos-arm64-app.zip.sha256",
@@ -10723,7 +10959,8 @@
         {
           "name": "AIWorkView-0.1.0-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.0/AIWorkView-0.1.0-macos-arm64-app.zip",
-          "size": 29740757
+          "size": 29740757,
+          "min_os": ""
         },
         {
           "name": "AIWorkView-0.1.0-macos-arm64-app.zip.sha256",
@@ -10948,7 +11185,8 @@
         {
           "name": "BenchPort-0.1.0-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/benchport-v0.1.0/BenchPort-0.1.0-macos-arm64.zip",
-          "size": 24846539
+          "size": 24846539,
+          "min_os": ""
         },
         {
           "name": "BenchPort-0.1.0-macos-arm64.zip.sha256",
@@ -10987,7 +11225,8 @@
         {
           "name": "RepoSyncTool-0.29.25-osx-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.25/RepoSyncTool-0.29.25-osx-arm64.zip",
-          "size": 49606984
+          "size": 49606984,
+          "min_os": "14.0"
         },
         {
           "name": "RepoSyncTool-0.29.25-osx-arm64.zip.sha256",
@@ -10997,7 +11236,8 @@
         {
           "name": "RepoSyncTool-0.29.25-osx-x64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.25/RepoSyncTool-0.29.25-osx-x64.zip",
-          "size": 55324299
+          "size": 55324299,
+          "min_os": "14.0"
         },
         {
           "name": "RepoSyncTool-0.29.25-osx-x64.zip.sha256",
@@ -11016,7 +11256,8 @@
         {
           "name": "appcat-0.4.3-darwin-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.3/appcat-0.4.3-darwin-amd64.zip",
-          "size": 3829379
+          "size": 3829379,
+          "min_os": ""
         },
         {
           "name": "appcat-0.4.3-darwin-amd64.zip.sha256",
@@ -11026,7 +11267,8 @@
         {
           "name": "appcat-0.4.3-darwin-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.3/appcat-0.4.3-darwin-arm64.zip",
-          "size": 3404782
+          "size": 3404782,
+          "min_os": ""
         },
         {
           "name": "appcat-0.4.3-darwin-arm64.zip.sha256",
@@ -11036,7 +11278,8 @@
         {
           "name": "AppCat-0.4.3-macos-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.3/AppCat-0.4.3-macos-amd64.zip",
-          "size": 31585123
+          "size": 31585123,
+          "min_os": "13.0"
         },
         {
           "name": "AppCat-0.4.3-macos-amd64.zip.sha256",
@@ -11046,7 +11289,8 @@
         {
           "name": "AppCat-0.4.3-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.3/AppCat-0.4.3-macos-arm64.zip",
-          "size": 30572538
+          "size": 30572538,
+          "min_os": "13.0"
         },
         {
           "name": "AppCat-0.4.3-macos-arm64.zip.sha256",
@@ -11172,7 +11416,8 @@
         {
           "name": "ScreenPort-0.2.4-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/screenport-v0.2.4/ScreenPort-0.2.4-macos-arm64-app.zip",
-          "size": 623451
+          "size": 623451,
+          "min_os": "14.0"
         },
         {
           "name": "ScreenPort-0.2.4-macos-arm64-app.zip.sha256",
@@ -11210,7 +11455,8 @@
         {
           "name": "DeckStudio-0.5.1-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.5.1/DeckStudio-0.5.1-macos-arm64-app.zip",
-          "size": 25728226
+          "size": 25728226,
+          "min_os": ""
         },
         {
           "name": "DeckStudio-0.5.1-macos-arm64-app.zip.sha256",
@@ -11268,7 +11514,8 @@
         {
           "name": "RepoSyncTool-0.29.24-osx-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.24/RepoSyncTool-0.29.24-osx-arm64.zip",
-          "size": 49606430
+          "size": 49606430,
+          "min_os": "14.0"
         },
         {
           "name": "RepoSyncTool-0.29.24-osx-arm64.zip.sha256",
@@ -11278,7 +11525,8 @@
         {
           "name": "RepoSyncTool-0.29.24-osx-x64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.24/RepoSyncTool-0.29.24-osx-x64.zip",
-          "size": 55323652
+          "size": 55323652,
+          "min_os": "14.0"
         },
         {
           "name": "RepoSyncTool-0.29.24-osx-x64.zip.sha256",
@@ -11442,7 +11690,8 @@
         {
           "name": "RepoSyncTool-0.29.22-osx-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.22/RepoSyncTool-0.29.22-osx-arm64.zip",
-          "size": 49602132
+          "size": 49602132,
+          "min_os": "14.0"
         },
         {
           "name": "RepoSyncTool-0.29.22-osx-arm64.zip.sha256",
@@ -11452,7 +11701,8 @@
         {
           "name": "RepoSyncTool-0.29.22-osx-x64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.22/RepoSyncTool-0.29.22-osx-x64.zip",
-          "size": 55319460
+          "size": 55319460,
+          "min_os": "14.0"
         },
         {
           "name": "RepoSyncTool-0.29.22-osx-x64.zip.sha256",
@@ -11471,7 +11721,8 @@
         {
           "name": "InsightFlow-0.10.57-osx-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.57/InsightFlow-0.10.57-osx-arm64-app.zip",
-          "size": 104529545
+          "size": 104529545,
+          "min_os": ""
         },
         {
           "name": "InsightFlow-0.10.57-osx-arm64-app.zip.sha256",
@@ -11723,7 +11974,8 @@
         {
           "name": "InsightFlow-0.10.56-osx-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.56/InsightFlow-0.10.56-osx-arm64-app.zip",
-          "size": 104211826
+          "size": 104211826,
+          "min_os": ""
         },
         {
           "name": "InsightFlow-0.10.56-osx-arm64-app.zip.sha256",
@@ -12742,7 +12994,8 @@
         {
           "name": "appcat-0.2.0-darwin-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.2.0/appcat-0.2.0-darwin-amd64.zip",
-          "size": 3658701
+          "size": 3658701,
+          "min_os": ""
         },
         {
           "name": "appcat-0.2.0-darwin-amd64.zip.sha256",
@@ -12752,7 +13005,8 @@
         {
           "name": "appcat-0.2.0-darwin-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.2.0/appcat-0.2.0-darwin-arm64.zip",
-          "size": 3253368
+          "size": 3253368,
+          "min_os": ""
         },
         {
           "name": "appcat-0.2.0-darwin-arm64.zip.sha256",
@@ -12762,7 +13016,8 @@
         {
           "name": "AppCat-0.2.0-macos-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.2.0/AppCat-0.2.0-macos-amd64.zip",
-          "size": 31313322
+          "size": 31313322,
+          "min_os": "13.0"
         },
         {
           "name": "AppCat-0.2.0-macos-amd64.zip.sha256",
@@ -12772,7 +13027,8 @@
         {
           "name": "AppCat-0.2.0-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.2.0/AppCat-0.2.0-macos-arm64.zip",
-          "size": 30332819
+          "size": 30332819,
+          "min_os": "13.0"
         },
         {
           "name": "AppCat-0.2.0-macos-arm64.zip.sha256",
@@ -13230,7 +13486,8 @@
         {
           "name": "RepoSyncTool-0.29.14-osx-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.14/RepoSyncTool-0.29.14-osx-arm64.zip",
-          "size": 49441903
+          "size": 49441903,
+          "min_os": "14.0"
         },
         {
           "name": "RepoSyncTool-0.29.14-osx-arm64.zip.sha256",
@@ -13240,7 +13497,8 @@
         {
           "name": "RepoSyncTool-0.29.14-osx-x64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.14/RepoSyncTool-0.29.14-osx-x64.zip",
-          "size": 55159237
+          "size": 55159237,
+          "min_os": "14.0"
         },
         {
           "name": "RepoSyncTool-0.29.14-osx-x64.zip.sha256",
@@ -13394,7 +13652,8 @@
         {
           "name": "InsightFlow-0.10.54-osx-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.54/InsightFlow-0.10.54-osx-arm64-app.zip",
-          "size": 104168588
+          "size": 104168588,
+          "min_os": ""
         },
         {
           "name": "InsightFlow-0.10.54-osx-arm64-app.zip.sha256",
@@ -13443,7 +13702,8 @@
         {
           "name": "RepoSyncTool-0.29.12-osx-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.12/RepoSyncTool-0.29.12-osx-arm64.zip",
-          "size": 49440923
+          "size": 49440923,
+          "min_os": "14.0"
         },
         {
           "name": "RepoSyncTool-0.29.12-osx-arm64.zip.sha256",
@@ -13453,7 +13713,8 @@
         {
           "name": "RepoSyncTool-0.29.12-osx-x64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.12/RepoSyncTool-0.29.12-osx-x64.zip",
-          "size": 55157808
+          "size": 55157808,
+          "min_os": "14.0"
         },
         {
           "name": "RepoSyncTool-0.29.12-osx-x64.zip.sha256",
@@ -13492,7 +13753,8 @@
         {
           "name": "RepoSyncTool-0.29.11-osx-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.11/RepoSyncTool-0.29.11-osx-arm64.zip",
-          "size": 49410777
+          "size": 49410777,
+          "min_os": "14.0"
         },
         {
           "name": "RepoSyncTool-0.29.11-osx-arm64.zip.sha256",
@@ -13502,7 +13764,8 @@
         {
           "name": "RepoSyncTool-0.29.11-osx-x64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.11/RepoSyncTool-0.29.11-osx-x64.zip",
-          "size": 55127982
+          "size": 55127982,
+          "min_os": "14.0"
         },
         {
           "name": "RepoSyncTool-0.29.11-osx-x64.zip.sha256",
@@ -13541,7 +13804,8 @@
         {
           "name": "RepoSyncTool-0.29.10-osx-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.10/RepoSyncTool-0.29.10-osx-arm64.zip",
-          "size": 49401307
+          "size": 49401307,
+          "min_os": "14.0"
         },
         {
           "name": "RepoSyncTool-0.29.10-osx-arm64.zip.sha256",
@@ -13551,7 +13815,8 @@
         {
           "name": "RepoSyncTool-0.29.10-osx-x64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.10/RepoSyncTool-0.29.10-osx-x64.zip",
-          "size": 55118580
+          "size": 55118580,
+          "min_os": "14.0"
         },
         {
           "name": "RepoSyncTool-0.29.10-osx-x64.zip.sha256",
@@ -13711,7 +13976,8 @@
         {
           "name": "oredit-0.1.63-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.63/oredit-0.1.63-macos-arm64.zip",
-          "size": 4593030
+          "size": 4593030,
+          "min_os": "13.0"
         },
         {
           "name": "oredit-0.1.63-macos-arm64.zip.sha256",
@@ -13952,7 +14218,8 @@
         {
           "name": "Sg-0.11.0-mac-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-v0.11.0/Sg-0.11.0-mac-arm64.zip",
-          "size": 1813786
+          "size": 1813786,
+          "min_os": ""
         },
         {
           "name": "Sg-0.11.0-mac-arm64.zip.sha256",
@@ -14001,7 +14268,8 @@
         {
           "name": "SgrepCacheService-0.10.0-mac-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-cache-v0.10.0/SgrepCacheService-0.10.0-mac-arm64.zip",
-          "size": 1429517
+          "size": 1429517,
+          "min_os": ""
         },
         {
           "name": "SgrepCacheService-0.10.0-mac-arm64.zip.sha256",
@@ -14040,7 +14308,8 @@
         {
           "name": "SGA-0.6.3-mac-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/sga-v0.6.3/SGA-0.6.3-mac-arm64.zip",
-          "size": 886541
+          "size": 886541,
+          "min_os": ""
         },
         {
           "name": "SGA-0.6.3-mac-arm64.zip.sha256",
@@ -14261,7 +14530,8 @@
         {
           "name": "InsightFlow-0.10.51-osx-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.51/InsightFlow-0.10.51-osx-arm64-app.zip",
-          "size": 104153087
+          "size": 104153087,
+          "min_os": ""
         },
         {
           "name": "InsightFlow-0.10.51-osx-arm64-app.zip.sha256",
@@ -14387,7 +14657,8 @@
         {
           "name": "RepoSyncTool-0.29.6-osx-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.6/RepoSyncTool-0.29.6-osx-arm64.zip",
-          "size": 49355303
+          "size": 49355303,
+          "min_os": "14.0"
         },
         {
           "name": "RepoSyncTool-0.29.6-osx-arm64.zip.sha256",
@@ -14397,7 +14668,8 @@
         {
           "name": "RepoSyncTool-0.29.6-osx-x64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.6/RepoSyncTool-0.29.6-osx-x64.zip",
-          "size": 55072686
+          "size": 55072686,
+          "min_os": "14.0"
         },
         {
           "name": "RepoSyncTool-0.29.6-osx-x64.zip.sha256",
@@ -14416,7 +14688,8 @@
         {
           "name": "RepoSyncTool-0.29.5-osx-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.5/RepoSyncTool-0.29.5-osx-arm64.zip",
-          "size": 49351984
+          "size": 49351984,
+          "min_os": "14.0"
         },
         {
           "name": "RepoSyncTool-0.29.5-osx-arm64.zip.sha256",
@@ -14426,7 +14699,8 @@
         {
           "name": "RepoSyncTool-0.29.5-osx-x64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.5/RepoSyncTool-0.29.5-osx-x64.zip",
-          "size": 55069505
+          "size": 55069505,
+          "min_os": "14.0"
         },
         {
           "name": "RepoSyncTool-0.29.5-osx-x64.zip.sha256",
@@ -14484,7 +14758,8 @@
         {
           "name": "orenoIME-0.0.3-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/orenoime-v0.0.3/orenoIME-0.0.3-macos-arm64.zip",
-          "size": 25488488
+          "size": 25488488,
+          "min_os": ""
         },
         {
           "name": "orenoIME-0.0.3-macos-arm64.zip.sha256",
@@ -14542,7 +14817,8 @@
         {
           "name": "oredit-0.1.59-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.59/oredit-0.1.59-macos-arm64.zip",
-          "size": 4512601
+          "size": 4512601,
+          "min_os": "13.0"
         }
       ]
     },
@@ -14900,7 +15176,8 @@
         {
           "name": "RepoSyncTool-0.29.4-osx-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.4/RepoSyncTool-0.29.4-osx-arm64.zip",
-          "size": 49352137
+          "size": 49352137,
+          "min_os": "14.0"
         },
         {
           "name": "RepoSyncTool-0.29.4-osx-arm64.zip.sha256",
@@ -14910,7 +15187,8 @@
         {
           "name": "RepoSyncTool-0.29.4-osx-x64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.4/RepoSyncTool-0.29.4-osx-x64.zip",
-          "size": 55069094
+          "size": 55069094,
+          "min_os": "14.0"
         },
         {
           "name": "RepoSyncTool-0.29.4-osx-x64.zip.sha256",
@@ -14983,7 +15261,8 @@
         {
           "name": "oredit-0.1.56-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.56/oredit-0.1.56-macos-arm64.zip",
-          "size": 4509824
+          "size": 4509824,
+          "min_os": "13.0"
         },
         {
           "name": "oredit-0.1.56-macos-arm64.zip.sha256",
@@ -15268,7 +15547,8 @@
         {
           "name": "RepoSyncTool-0.29.3-osx-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.3/RepoSyncTool-0.29.3-osx-arm64.zip",
-          "size": 49350086
+          "size": 49350086,
+          "min_os": "14.0"
         },
         {
           "name": "RepoSyncTool-0.29.3-osx-arm64.zip.sha256",
@@ -15278,7 +15558,8 @@
         {
           "name": "RepoSyncTool-0.29.3-osx-x64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.3/RepoSyncTool-0.29.3-osx-x64.zip",
-          "size": 55067457
+          "size": 55067457,
+          "min_os": "14.0"
         },
         {
           "name": "RepoSyncTool-0.29.3-osx-x64.zip.sha256",
@@ -16033,7 +16314,8 @@
         {
           "name": "RepoSyncTool-0.28.2-osx-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.28.2/RepoSyncTool-0.28.2-osx-arm64.zip",
-          "size": 49317797
+          "size": 49317797,
+          "min_os": "14.0"
         },
         {
           "name": "RepoSyncTool-0.28.2-osx-arm64.zip.sha256",
@@ -16043,7 +16325,8 @@
         {
           "name": "RepoSyncTool-0.28.2-osx-x64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.28.2/RepoSyncTool-0.28.2-osx-x64.zip",
-          "size": 55035024
+          "size": 55035024,
+          "min_os": "14.0"
         },
         {
           "name": "RepoSyncTool-0.28.2-osx-x64.zip.sha256",
@@ -16203,7 +16486,8 @@
         {
           "name": "oredit-0.1.48-macos-universal.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.48/oredit-0.1.48-macos-universal.zip",
-          "size": 8769008
+          "size": 8769008,
+          "min_os": "13.0"
         },
         {
           "name": "oredit-0.1.48-macos-universal.zip.sha256",
@@ -16581,7 +16865,8 @@
         {
           "name": "oredit-0.1.44-macos-universal.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.44/oredit-0.1.44-macos-universal.zip",
-          "size": 8726828
+          "size": 8726828,
+          "min_os": "13.0"
         },
         {
           "name": "oredit-0.1.44-macos-universal.zip.sha256",
@@ -16663,7 +16948,8 @@
         {
           "name": "acros-0.1.1-osx-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/acros-v0.1.1/acros-0.1.1-osx-arm64-app.zip",
-          "size": 37199651
+          "size": 37199651,
+          "min_os": "26.0"
         },
         {
           "name": "acros-0.1.1-osx-arm64-app.zip.sha256",
@@ -16828,7 +17114,8 @@
         {
           "name": "Sg-0.9.0-mac-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-v0.9.0/Sg-0.9.0-mac-arm64.zip",
-          "size": 1808512
+          "size": 1808512,
+          "min_os": ""
         },
         {
           "name": "Sg-0.9.0-mac-arm64.zip.sha256",
@@ -16887,7 +17174,8 @@
         {
           "name": "Sg-0.8.1-mac-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-v0.8.1/Sg-0.8.1-mac-arm64.zip",
-          "size": 1788933
+          "size": 1788933,
+          "min_os": ""
         },
         {
           "name": "Sg-0.8.1-mac-arm64.zip.sha256",
@@ -17144,7 +17432,8 @@
         {
           "name": "acros-0.1.0-osx-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/acros-v0.1.0/acros-0.1.0-osx-arm64-app.zip",
-          "size": 37199666
+          "size": 37199666,
+          "min_os": "26.0"
         },
         {
           "name": "acros-0.1.0-osx-arm64-app.zip.sha256",
@@ -17187,7 +17476,8 @@
         {
           "name": "RepoSyncTool-0.22.0-osx-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.22.0/RepoSyncTool-0.22.0-osx-arm64.zip",
-          "size": 48098666
+          "size": 48098666,
+          "min_os": "14.0"
         },
         {
           "name": "RepoSyncTool-0.22.0-osx-arm64.zip.sha256",
@@ -17197,7 +17487,8 @@
         {
           "name": "RepoSyncTool-0.22.0-osx-x64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.22.0/RepoSyncTool-0.22.0-osx-x64.zip",
-          "size": 53722101
+          "size": 53722101,
+          "min_os": "14.0"
         },
         {
           "name": "RepoSyncTool-0.22.0-osx-x64.zip.sha256",
@@ -17469,7 +17760,8 @@
         {
           "name": "Sg-0.8.0-mac-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-v0.8.0/Sg-0.8.0-mac-arm64.zip",
-          "size": 1788812
+          "size": 1788812,
+          "min_os": ""
         },
         {
           "name": "Sg-0.8.0-mac-arm64.zip.sha256",
@@ -17547,7 +17839,8 @@
         {
           "name": "SGA-0.6.0-mac-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/sga-v0.6.0/SGA-0.6.0-mac-arm64.zip",
-          "size": 882650
+          "size": 882650,
+          "min_os": ""
         },
         {
           "name": "SGA-0.6.0-mac-arm64.zip.sha256",
@@ -17605,7 +17898,8 @@
         {
           "name": "RepoSyncTool-0.20.0-osx-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.20.0/RepoSyncTool-0.20.0-osx-arm64.zip",
-          "size": 48065256
+          "size": 48065256,
+          "min_os": "14.0"
         },
         {
           "name": "RepoSyncTool-0.20.0-osx-arm64.zip.sha256",
@@ -17615,7 +17909,8 @@
         {
           "name": "RepoSyncTool-0.20.0-osx-x64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.20.0/RepoSyncTool-0.20.0-osx-x64.zip",
-          "size": 53688603
+          "size": 53688603,
+          "min_os": "14.0"
         },
         {
           "name": "RepoSyncTool-0.20.0-osx-x64.zip.sha256",
@@ -17712,7 +18007,8 @@
         {
           "name": "InsightFlow-0.10.44-osx-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.44/InsightFlow-0.10.44-osx-arm64-app.zip",
-          "size": 104112220
+          "size": 104112220,
+          "min_os": ""
         },
         {
           "name": "InsightFlow-0.10.44-osx-arm64-app.zip.sha256",
@@ -17770,7 +18066,8 @@
         {
           "name": "RepoSyncTool-0.19.2-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.19.2/RepoSyncTool-0.19.2-macos-arm64.zip",
-          "size": 47938427
+          "size": 47938427,
+          "min_os": "14.0"
         },
         {
           "name": "RepoSyncTool-0.19.2-macos-arm64.zip.sha256",
@@ -17780,7 +18077,8 @@
         {
           "name": "RepoSyncTool-0.19.2-macos-x64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.19.2/RepoSyncTool-0.19.2-macos-x64.zip",
-          "size": 53563616
+          "size": 53563616,
+          "min_os": "14.0"
         },
         {
           "name": "RepoSyncTool-0.19.2-macos-x64.zip.sha256",
@@ -17799,7 +18097,8 @@
         {
           "name": "RepoSyncTool-0.19.1-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.19.1/RepoSyncTool-0.19.1-macos-arm64.zip",
-          "size": 47847861
+          "size": 47847861,
+          "min_os": "14.0"
         },
         {
           "name": "RepoSyncTool-0.19.1-macos-arm64.zip.sha256",
@@ -17809,7 +18108,8 @@
         {
           "name": "RepoSyncTool-0.19.1-macos-x64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.19.1/RepoSyncTool-0.19.1-macos-x64.zip",
-          "size": 53472986
+          "size": 53472986,
+          "min_os": "14.0"
         },
         {
           "name": "RepoSyncTool-0.19.1-macos-x64.zip.sha256",
@@ -18234,7 +18534,8 @@
         {
           "name": "RepoSyncTool-0.16.6-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.16.6/RepoSyncTool-0.16.6-macos-arm64.zip",
-          "size": 46337314
+          "size": 46337314,
+          "min_os": "14.0"
         },
         {
           "name": "RepoSyncTool-0.16.6-macos-arm64.zip.sha256",
@@ -18244,7 +18545,8 @@
         {
           "name": "RepoSyncTool-0.16.6-macos-x64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.16.6/RepoSyncTool-0.16.6-macos-x64.zip",
-          "size": 51962529
+          "size": 51962529,
+          "min_os": "14.0"
         },
         {
           "name": "RepoSyncTool-0.16.6-macos-x64.zip.sha256",
@@ -18466,7 +18768,8 @@
         {
           "name": "RepoSyncTool-0.16.1-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.16.1/RepoSyncTool-0.16.1-macos-arm64.zip",
-          "size": 46087489
+          "size": 46087489,
+          "min_os": "14.0"
         },
         {
           "name": "RepoSyncTool-0.16.1-macos-arm64.zip.sha256",
@@ -18476,7 +18779,8 @@
         {
           "name": "RepoSyncTool-0.16.1-macos-x64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.16.1/RepoSyncTool-0.16.1-macos-x64.zip",
-          "size": 51710793
+          "size": 51710793,
+          "min_os": "14.0"
         },
         {
           "name": "RepoSyncTool-0.16.1-macos-x64.zip.sha256",
@@ -18495,7 +18799,8 @@
         {
           "name": "RepoSyncTool-0.16.0-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.16.0/RepoSyncTool-0.16.0-macos-arm64.zip",
-          "size": 46076656
+          "size": 46076656,
+          "min_os": "14.0"
         },
         {
           "name": "RepoSyncTool-0.16.0-macos-arm64.zip.sha256",
@@ -18505,7 +18810,8 @@
         {
           "name": "RepoSyncTool-0.16.0-macos-x64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.16.0/RepoSyncTool-0.16.0-macos-x64.zip",
-          "size": 51699985
+          "size": 51699985,
+          "min_os": "14.0"
         },
         {
           "name": "RepoSyncTool-0.16.0-macos-x64.zip.sha256",
@@ -18751,7 +19057,8 @@
         {
           "name": "InsightFlow-0.10.41-osx-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.41/InsightFlow-0.10.41-osx-arm64-app.zip",
-          "size": 104103510
+          "size": 104103510,
+          "min_os": ""
         },
         {
           "name": "InsightFlow-0.10.41-osx-arm64-app.zip.sha256",
@@ -18780,7 +19087,8 @@
         {
           "name": "InsightFlow-0.10.40-osx-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.40/InsightFlow-0.10.40-osx-arm64-app.zip",
-          "size": 104093803
+          "size": 104093803,
+          "min_os": ""
         },
         {
           "name": "InsightFlow-0.10.40-osx-arm64-app.zip.sha256",
@@ -19226,7 +19534,8 @@
         {
           "name": "RepoSyncTool-0.10.1-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.10.1/RepoSyncTool-0.10.1-macos-arm64.zip",
-          "size": 45883920
+          "size": 45883920,
+          "min_os": "14.0"
         },
         {
           "name": "RepoSyncTool-0.10.1-macos-arm64.zip.sha256",
@@ -19236,7 +19545,8 @@
         {
           "name": "RepoSyncTool-0.10.1-macos-x64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.10.1/RepoSyncTool-0.10.1-macos-x64.zip",
-          "size": 51507219
+          "size": 51507219,
+          "min_os": "14.0"
         },
         {
           "name": "RepoSyncTool-0.10.1-macos-x64.zip.sha256",
@@ -19255,7 +19565,8 @@
         {
           "name": "RepoSyncTool-0.10.0-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.10.0/RepoSyncTool-0.10.0-macos-arm64.zip",
-          "size": 45876935
+          "size": 45876935,
+          "min_os": "14.0"
         },
         {
           "name": "RepoSyncTool-0.10.0-macos-arm64.zip.sha256",
@@ -19265,7 +19576,8 @@
         {
           "name": "RepoSyncTool-0.10.0-macos-x64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.10.0/RepoSyncTool-0.10.0-macos-x64.zip",
-          "size": 51500249
+          "size": 51500249,
+          "min_os": "14.0"
         },
         {
           "name": "RepoSyncTool-0.10.0-macos-x64.zip.sha256",
@@ -19585,7 +19897,8 @@
         {
           "name": "InsightFlow-0.10.38-osx-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.38/InsightFlow-0.10.38-osx-arm64-app.zip",
-          "size": 104053824
+          "size": 104053824,
+          "min_os": ""
         },
         {
           "name": "InsightFlow-0.10.38-osx-arm64-app.zip.sha256",
@@ -19900,7 +20213,8 @@
         {
           "name": "InsightFlow-0.10.36-osx-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.36/InsightFlow-0.10.36-osx-arm64-app.zip",
-          "size": 103674949
+          "size": 103674949,
+          "min_os": ""
         },
         {
           "name": "InsightFlow-0.10.36-osx-arm64-app.zip.sha256",
@@ -20073,7 +20387,8 @@
         {
           "name": "InsightFlow-0.10.35-osx-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.35/InsightFlow-0.10.35-osx-arm64-app.zip",
-          "size": 103674684
+          "size": 103674684,
+          "min_os": ""
         },
         {
           "name": "InsightFlow-0.10.35-osx-arm64-app.zip.sha256",
@@ -20102,7 +20417,8 @@
         {
           "name": "InsightFlow-0.10.34-osx-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.34/InsightFlow-0.10.34-osx-arm64-app.zip",
-          "size": 103672726
+          "size": 103672726,
+          "min_os": ""
         },
         {
           "name": "InsightFlow-0.10.34-osx-arm64-app.zip.sha256",
@@ -20131,7 +20447,8 @@
         {
           "name": "InsightFlow-0.10.33-osx-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.33/InsightFlow-0.10.33-osx-arm64-app.zip",
-          "size": 103672318
+          "size": 103672318,
+          "min_os": ""
         },
         {
           "name": "InsightFlow-0.10.33-osx-arm64-app.zip.sha256",
@@ -20204,7 +20521,8 @@
         {
           "name": "oredit-0.1.22-macos-universal.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.22/oredit-0.1.22-macos-universal.zip",
-          "size": 7453242
+          "size": 7453242,
+          "min_os": "13.0"
         },
         {
           "name": "oredit-0.1.22-macos-universal.zip.sha256",
@@ -20238,7 +20556,8 @@
         {
           "name": "oredit-0.1.21-macos-universal.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.21/oredit-0.1.21-macos-universal.zip",
-          "size": 7453372
+          "size": 7453372,
+          "min_os": "13.0"
         },
         {
           "name": "oredit-0.1.21-macos-universal.zip.sha256",
@@ -20334,7 +20653,8 @@
         {
           "name": "InsightFlow-0.10.31-osx-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.31/InsightFlow-0.10.31-osx-arm64-app.zip",
-          "size": 103669636
+          "size": 103669636,
+          "min_os": ""
         },
         {
           "name": "InsightFlow-0.10.31-osx-arm64-app.zip.sha256",
@@ -20363,7 +20683,8 @@
         {
           "name": "InsightFlow-0.10.30-osx-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.30/InsightFlow-0.10.30-osx-arm64-app.zip",
-          "size": 103665307
+          "size": 103665307,
+          "min_os": ""
         },
         {
           "name": "InsightFlow-0.10.30-osx-arm64-app.zip.sha256",
@@ -20504,7 +20825,8 @@
         {
           "name": "oredit-0.1.19-macos-universal.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.19/oredit-0.1.19-macos-universal.zip",
-          "size": 6834651
+          "size": 6834651,
+          "min_os": "13.0"
         },
         {
           "name": "oredit-0.1.19-macos-universal.zip.sha256",
@@ -20538,7 +20860,8 @@
         {
           "name": "oredit-0.1.18-macos-universal.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.18/oredit-0.1.18-macos-universal.zip",
-          "size": 6834650
+          "size": 6834650,
+          "min_os": "13.0"
         },
         {
           "name": "oredit-0.1.18-macos-universal.zip.sha256",
@@ -20805,7 +21128,8 @@
         {
           "name": "InsightFlow-0.10.29-osx-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.29/InsightFlow-0.10.29-osx-arm64-app.zip",
-          "size": 103619287
+          "size": 103619287,
+          "min_os": ""
         },
         {
           "name": "InsightFlow-0.10.29-osx-arm64-app.zip.sha256",
@@ -20854,7 +21178,8 @@
         {
           "name": "InsightFlow-0.10.28-osx-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.28/InsightFlow-0.10.28-osx-arm64-app.zip",
-          "size": 103313183
+          "size": 103313183,
+          "min_os": ""
         },
         {
           "name": "InsightFlow-0.10.28-osx-arm64-app.zip.sha256",
@@ -21048,7 +21373,8 @@
         {
           "name": "InsightFlow-0.10.27-osx-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.27/InsightFlow-0.10.27-osx-arm64-app.zip",
-          "size": 103310205
+          "size": 103310205,
+          "min_os": ""
         },
         {
           "name": "InsightFlow-0.10.27-osx-arm64-app.zip.sha256",
@@ -21246,7 +21572,8 @@
         {
           "name": "InsightFlow-0.10.26-osx-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.26/InsightFlow-0.10.26-osx-arm64-app.zip",
-          "size": 103267665
+          "size": 103267665,
+          "min_os": ""
         },
         {
           "name": "InsightFlow-0.10.26-osx-arm64-app.zip.sha256",
@@ -22657,7 +22984,8 @@
         {
           "name": "InsightFlow-0.10.24-osx-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.24/InsightFlow-0.10.24-osx-arm64-app.zip",
-          "size": 93480473
+          "size": 93480473,
+          "min_os": ""
         },
         {
           "name": "InsightFlow-0.10.24-osx-arm64-app.zip.sha256",
@@ -22686,7 +23014,8 @@
         {
           "name": "InsightFlow-0.10.23-osx-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.23/InsightFlow-0.10.23-osx-arm64-app.zip",
-          "size": 93380201
+          "size": 93380201,
+          "min_os": ""
         },
         {
           "name": "InsightFlow-0.10.23-osx-arm64-app.zip.sha256",
@@ -22754,7 +23083,8 @@
         {
           "name": "BodyReminder-0.6.1-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/bodyreminder-v0.6.1/BodyReminder-0.6.1-macos-arm64-app.zip",
-          "size": 23377728
+          "size": 23377728,
+          "min_os": "26.0"
         },
         {
           "name": "BodyReminder-0.6.1-macos-arm64-app.zip.sha256",
@@ -23318,7 +23648,8 @@
         {
           "name": "InsightFlow-0.10.18-osx-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.18/InsightFlow-0.10.18-osx-arm64-app.zip",
-          "size": 93360585
+          "size": 93360585,
+          "min_os": ""
         },
         {
           "name": "InsightFlow-0.10.18-osx-arm64-app.zip.sha256",
@@ -23367,7 +23698,8 @@
         {
           "name": "InsightFlow-0.10.17-osx-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.17/InsightFlow-0.10.17-osx-arm64-app.zip",
-          "size": 93345287
+          "size": 93345287,
+          "min_os": ""
         },
         {
           "name": "InsightFlow-0.10.17-osx-arm64-app.zip.sha256",
@@ -23639,7 +23971,8 @@
         {
           "name": "InsightFlow-0.10.13-osx-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.13/InsightFlow-0.10.13-osx-arm64-app.zip",
-          "size": 93335350
+          "size": 93335350,
+          "min_os": ""
         },
         {
           "name": "InsightFlow-0.10.13-osx-arm64-app.zip.sha256",
@@ -23668,7 +24001,8 @@
         {
           "name": "InsightFlow-0.10.12-osx-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.12/InsightFlow-0.10.12-osx-arm64-app.zip",
-          "size": 93334484
+          "size": 93334484,
+          "min_os": ""
         },
         {
           "name": "InsightFlow-0.10.12-osx-arm64-app.zip.sha256",
@@ -23735,7 +24069,8 @@
         {
           "name": "InsightFlow-0.10.11-osx-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.11/InsightFlow-0.10.11-osx-arm64-app.zip",
-          "size": 93332348
+          "size": 93332348,
+          "min_os": ""
         },
         {
           "name": "InsightFlow-0.10.11-osx-arm64-app.zip.sha256",
@@ -24185,7 +24520,8 @@
         {
           "name": "InsightFlow-0.10.6-osx-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.6/InsightFlow-0.10.6-osx-arm64-app.zip",
-          "size": 93282997
+          "size": 93282997,
+          "min_os": ""
         },
         {
           "name": "InsightFlow-0.10.6-osx-arm64-app.zip.sha256",
@@ -24277,7 +24613,8 @@
         {
           "name": "Stask-1.36.0-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v1.36.0/Stask-1.36.0-macos-arm64-app.zip",
-          "size": 29633661
+          "size": 29633661,
+          "min_os": "10.15"
         },
         {
           "name": "Stask-1.36.0-macos-arm64-app.zip.sha256",
@@ -24321,7 +24658,8 @@
         {
           "name": "Stask-1.35.0-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v1.35.0/Stask-1.35.0-macos-arm64-app.zip",
-          "size": 29585663
+          "size": 29585663,
+          "min_os": "10.15"
         },
         {
           "name": "Stask-1.35.0-macos-arm64-app.zip.sha256",
@@ -24365,7 +24703,8 @@
         {
           "name": "Stask-1.34.0-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v1.34.0/Stask-1.34.0-macos-arm64-app.zip",
-          "size": 26596117
+          "size": 26596117,
+          "min_os": "10.15"
         },
         {
           "name": "Stask-1.34.0-macos-arm64-app.zip.sha256",
@@ -24409,7 +24748,8 @@
         {
           "name": "BodyReminder-0.4.1-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/bodyreminder-v0.4.1/BodyReminder-0.4.1-macos-arm64-app.zip",
-          "size": 23311058
+          "size": 23311058,
+          "min_os": "26.0"
         },
         {
           "name": "BodyReminder-0.4.1-macos-arm64-app.zip.sha256",
@@ -24453,7 +24793,8 @@
         {
           "name": "Stask-1.33.0-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v1.33.0/Stask-1.33.0-macos-arm64-app.zip",
-          "size": 26546589
+          "size": 26546589,
+          "min_os": "10.15"
         },
         {
           "name": "Stask-1.33.0-macos-arm64-app.zip.sha256",
@@ -24497,7 +24838,8 @@
         {
           "name": "InsightFlow-0.10.5-osx-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.5/InsightFlow-0.10.5-osx-arm64-app.zip",
-          "size": 92769842
+          "size": 92769842,
+          "min_os": ""
         },
         {
           "name": "InsightFlow-0.10.5-osx-arm64-app.zip.sha256",
@@ -24536,7 +24878,8 @@
         {
           "name": "BodyReminder-0.4.0-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/bodyreminder-v0.4.0/BodyReminder-0.4.0-macos-arm64-app.zip",
-          "size": 23260165
+          "size": 23260165,
+          "min_os": "26.0"
         },
         {
           "name": "BodyReminder-0.4.0-macos-arm64-app.zip.sha256",
@@ -24777,7 +25120,8 @@
         {
           "name": "Stask-1.31.0-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v1.31.0/Stask-1.31.0-macos-arm64-app.zip",
-          "size": 26530949
+          "size": 26530949,
+          "min_os": "10.15"
         },
         {
           "name": "Stask-1.31.0-macos-arm64-app.zip.sha256",
@@ -24840,7 +25184,8 @@
         {
           "name": "Stask-1.30.0-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v1.30.0/Stask-1.30.0-macos-arm64-app.zip",
-          "size": 26492340
+          "size": 26492340,
+          "min_os": "10.15"
         },
         {
           "name": "Stask-1.30.0-macos-arm64-app.zip.sha256",
@@ -24913,7 +25258,8 @@
         {
           "name": "Stask-1.29.0-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v1.29.0/Stask-1.29.0-macos-arm64-app.zip",
-          "size": 26436788
+          "size": 26436788,
+          "min_os": "10.15"
         },
         {
           "name": "Stask-1.29.0-macos-arm64-app.zip.sha256",
@@ -24981,7 +25327,8 @@
         {
           "name": "InsightFlow-0.10.3-osx-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.3/InsightFlow-0.10.3-osx-arm64-app.zip",
-          "size": 92708464
+          "size": 92708464,
+          "min_os": ""
         },
         {
           "name": "InsightFlow-0.10.3-osx-arm64-app.zip.sha256",
@@ -25030,7 +25377,8 @@
         {
           "name": "InsightFlow-0.10.2-osx-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.2/InsightFlow-0.10.2-osx-arm64-app.zip",
-          "size": 92707398
+          "size": 92707398,
+          "min_os": ""
         },
         {
           "name": "InsightFlow-0.10.2-osx-arm64-app.zip.sha256",
@@ -25190,7 +25538,8 @@
         {
           "name": "InsightFlow-0.10.0-osx-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.0/InsightFlow-0.10.0-osx-arm64-app.zip",
-          "size": 92703352
+          "size": 92703352,
+          "min_os": ""
         },
         {
           "name": "InsightFlow-0.10.0-osx-arm64-app.zip.sha256",
@@ -25388,7 +25737,8 @@
         {
           "name": "Fukatoi-1.1.0-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v1.1.0/Fukatoi-1.1.0-macos-arm64-app.zip",
-          "size": 23247242
+          "size": 23247242,
+          "min_os": "10.15"
         },
         {
           "name": "Fukatoi-1.1.0-macos-arm64-app.zip.sha256",
@@ -25446,7 +25796,8 @@
         {
           "name": "Svolti-0.1.0-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/svolti-v0.1.0/Svolti-0.1.0-macos-arm64-app.zip",
-          "size": 39879954
+          "size": 39879954,
+          "min_os": "26.0"
         },
         {
           "name": "Svolti-0.1.0-macos-arm64-app.zip.sha256",
@@ -25475,7 +25826,8 @@
         {
           "name": "InsightFlow-0.9.3.48-osx-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.9.3.48/InsightFlow-0.9.3.48-osx-arm64-app.zip",
-          "size": 89051924
+          "size": 89051924,
+          "min_os": ""
         },
         {
           "name": "InsightFlow-0.9.3.48-osx-arm64-app.zip.sha256",
@@ -25552,7 +25904,8 @@
         {
           "name": "BodyReminder-0.1.8-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/bodyreminder-v0.1.8/BodyReminder-0.1.8-macos-arm64-app.zip",
-          "size": 22996132
+          "size": 22996132,
+          "min_os": "26.0"
         },
         {
           "name": "BodyReminder-0.1.8-macos-arm64-app.zip.sha256",
@@ -26121,7 +26474,8 @@
         {
           "name": "Stask-1.19.0-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v1.19.0/Stask-1.19.0-macos-arm64-app.zip",
-          "size": 25073767
+          "size": 25073767,
+          "min_os": "10.15"
         },
         {
           "name": "Stask-1.19.0-macos-arm64-app.zip.sha256",
@@ -26160,7 +26514,8 @@
         {
           "name": "BodyReminder-0.1.7-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/bodyreminder-v0.1.7/BodyReminder-0.1.7-macos-arm64-app.zip",
-          "size": 20858930
+          "size": 20858930,
+          "min_os": "26.0"
         },
         {
           "name": "BodyReminder-0.1.7-macos-arm64-app.zip.sha256",
@@ -26189,7 +26544,8 @@
         {
           "name": "Stask-1.18.0-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v1.18.0/Stask-1.18.0-macos-arm64-app.zip",
-          "size": 24117385
+          "size": 24117385,
+          "min_os": "10.15"
         },
         {
           "name": "Stask-1.18.0-macos-arm64-app.zip.sha256",
@@ -26296,7 +26652,8 @@
         {
           "name": "appcat-0.1.3-darwin-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.1.3/appcat-0.1.3-darwin-amd64.zip",
-          "size": 3376339
+          "size": 3376339,
+          "min_os": ""
         },
         {
           "name": "appcat-0.1.3-darwin-amd64.zip.sha256",
@@ -26306,7 +26663,8 @@
         {
           "name": "appcat-0.1.3-darwin-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.1.3/appcat-0.1.3-darwin-arm64.zip",
-          "size": 3093971
+          "size": 3093971,
+          "min_os": ""
         },
         {
           "name": "appcat-0.1.3-darwin-arm64.zip.sha256",
@@ -26316,7 +26674,8 @@
         {
           "name": "AppCat-0.1.3-macos-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.1.3/AppCat-0.1.3-macos-amd64.zip",
-          "size": 6328885
+          "size": 6328885,
+          "min_os": "12.0"
         },
         {
           "name": "AppCat-0.1.3-macos-amd64.zip.sha256",
@@ -26326,7 +26685,8 @@
         {
           "name": "AppCat-0.1.3-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.1.3/AppCat-0.1.3-macos-arm64.zip",
-          "size": 5864737
+          "size": 5864737,
+          "min_os": "12.0"
         },
         {
           "name": "AppCat-0.1.3-macos-arm64.zip.sha256",
@@ -26365,7 +26725,8 @@
         {
           "name": "appcat-0.1.2-darwin-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.1.2/appcat-0.1.2-darwin-amd64.zip",
-          "size": 3362624
+          "size": 3362624,
+          "min_os": ""
         },
         {
           "name": "appcat-0.1.2-darwin-amd64.zip.sha256",
@@ -26375,7 +26736,8 @@
         {
           "name": "appcat-0.1.2-darwin-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.1.2/appcat-0.1.2-darwin-arm64.zip",
-          "size": 3083454
+          "size": 3083454,
+          "min_os": ""
         },
         {
           "name": "appcat-0.1.2-darwin-arm64.zip.sha256",
@@ -26385,7 +26747,8 @@
         {
           "name": "AppCat-0.1.2-macos-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.1.2/AppCat-0.1.2-macos-amd64.zip",
-          "size": 6315154
+          "size": 6315154,
+          "min_os": "12.0"
         },
         {
           "name": "AppCat-0.1.2-macos-amd64.zip.sha256",
@@ -26395,7 +26758,8 @@
         {
           "name": "AppCat-0.1.2-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.1.2/AppCat-0.1.2-macos-arm64.zip",
-          "size": 5854426
+          "size": 5854426,
+          "min_os": "12.0"
         },
         {
           "name": "AppCat-0.1.2-macos-arm64.zip.sha256",
@@ -26610,7 +26974,8 @@
         {
           "name": "appcat-0.1.1-darwin-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.1.1/appcat-0.1.1-darwin-amd64.zip",
-          "size": 3425074
+          "size": 3425074,
+          "min_os": ""
         },
         {
           "name": "appcat-0.1.1-darwin-amd64.zip.sha256",
@@ -26620,7 +26985,8 @@
         {
           "name": "appcat-0.1.1-darwin-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.1.1/appcat-0.1.1-darwin-arm64.zip",
-          "size": 3159930
+          "size": 3159930,
+          "min_os": ""
         },
         {
           "name": "appcat-0.1.1-darwin-arm64.zip.sha256",
@@ -26659,7 +27025,8 @@
         {
           "name": "appcat-0.1.0-darwin-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.1.0/appcat-0.1.0-darwin-amd64.zip",
-          "size": 3423851
+          "size": 3423851,
+          "min_os": ""
         },
         {
           "name": "appcat-0.1.0-darwin-amd64.zip.sha256",
@@ -26669,7 +27036,8 @@
         {
           "name": "appcat-0.1.0-darwin-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.1.0/appcat-0.1.0-darwin-arm64.zip",
-          "size": 3159885
+          "size": 3159885,
+          "min_os": ""
         },
         {
           "name": "appcat-0.1.0-darwin-arm64.zip.sha256",
@@ -26828,7 +27196,8 @@
         {
           "name": "BodyReminder-0.1.6-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/bodyreminder-v0.1.6/BodyReminder-0.1.6-macos-arm64-app.zip",
-          "size": 20857295
+          "size": 20857295,
+          "min_os": "26.0"
         },
         {
           "name": "BodyReminder-0.1.6-macos-arm64-app.zip.sha256",
@@ -26906,7 +27275,8 @@
         {
           "name": "CardStudio-1.0.0-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/cardstudio-v1.0.0/CardStudio-1.0.0-macos-arm64.zip",
-          "size": 85406177
+          "size": 85406177,
+          "min_os": "10.15"
         },
         {
           "name": "CardStudio-1.0.0-macos-arm64.zip.sha256",
@@ -26959,7 +27329,8 @@
         {
           "name": "InsightFlow-0.9.3.42-osx-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.9.3.42/InsightFlow-0.9.3.42-osx-arm64-app.zip",
-          "size": 88998071
+          "size": 88998071,
+          "min_os": ""
         },
         {
           "name": "InsightFlow-0.9.3.42-osx-arm64-app.zip.sha256",
@@ -27037,7 +27408,8 @@
         {
           "name": "BodyReminder-0.1.5-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/bodyreminder-v0.1.5/BodyReminder-0.1.5-macos-arm64-app.zip",
-          "size": 20857212
+          "size": 20857212,
+          "min_os": "26.0"
         },
         {
           "name": "BodyReminder-0.1.5-macos-arm64-app.zip.sha256",
@@ -27469,7 +27841,8 @@
         {
           "name": "InsightFlow-0.9.3.38-osx-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.9.3.38/InsightFlow-0.9.3.38-osx-arm64-app.zip",
-          "size": 88949730
+          "size": 88949730,
+          "min_os": ""
         },
         {
           "name": "InsightFlow-0.9.3.38-osx-arm64-app.zip.sha256",
@@ -27586,7 +27959,8 @@
         {
           "name": "Stask-1.0.0-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v1.0.0/Stask-1.0.0-macos-arm64-app.zip",
-          "size": 20689693
+          "size": 20689693,
+          "min_os": "10.15"
         },
         {
           "name": "Stask-1.0.0-macos-arm64-app.zip.sha256",
@@ -27779,7 +28153,8 @@
         {
           "name": "InsightFlow-0.9.3.35-osx-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.9.3.35/InsightFlow-0.9.3.35-osx-arm64-app.zip",
-          "size": 57531095
+          "size": 57531095,
+          "min_os": ""
         },
         {
           "name": "InsightFlow-0.9.3.35-osx-arm64-app.zip.sha256",
@@ -27991,7 +28366,8 @@
         {
           "name": "InsightFlow-0.9.3.32-osx-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.9.3.32/InsightFlow-0.9.3.32-osx-arm64-app.zip",
-          "size": 57524783
+          "size": 57524783,
+          "min_os": ""
         },
         {
           "name": "InsightFlow-0.9.3.32-osx-arm64-app.zip.sha256",
@@ -28020,7 +28396,8 @@
         {
           "name": "InsightFlow-0.9.3.34-osx-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.9.3.34/InsightFlow-0.9.3.34-osx-arm64-app.zip",
-          "size": 57524971
+          "size": 57524971,
+          "min_os": ""
         },
         {
           "name": "InsightFlow-0.9.3.34-osx-arm64-app.zip.sha256",
@@ -28059,7 +28436,8 @@
         {
           "name": "InsightFlow-0.9.3.31-osx-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.9.3.31/InsightFlow-0.9.3.31-osx-arm64-app.zip",
-          "size": 57522899
+          "size": 57522899,
+          "min_os": ""
         },
         {
           "name": "InsightFlow-0.9.3.31-osx-arm64-app.zip.sha256",
@@ -28195,7 +28573,8 @@
         {
           "name": "InsightFlow-0.9.3.27-osx-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.9.3.27/InsightFlow-0.9.3.27-osx-arm64-app.zip",
-          "size": 57440518
+          "size": 57440518,
+          "min_os": ""
         },
         {
           "name": "InsightFlow-0.9.3.27-osx-arm64-app.zip.sha256",
@@ -28737,7 +29116,8 @@
         {
           "name": "InsightFlow-0.9.3.22-osx-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.9.3.22/InsightFlow-0.9.3.22-osx-arm64-app.zip",
-          "size": 57419885
+          "size": 57419885,
+          "min_os": ""
         },
         {
           "name": "InsightFlow-0.9.3.22-osx-arm64-app.zip.sha256",
@@ -28766,7 +29146,8 @@
         {
           "name": "InsightFlow-0.9.3.21-osx-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.9.3.21/InsightFlow-0.9.3.21-osx-arm64-app.zip",
-          "size": 57419969
+          "size": 57419969,
+          "min_os": ""
         },
         {
           "name": "InsightFlow-0.9.3.21-osx-arm64-app.zip.sha256",
@@ -29297,7 +29678,8 @@
         {
           "name": "InsightFlow-0.9.3.15-osx-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.9.3.15/InsightFlow-0.9.3.15-osx-arm64-app.zip",
-          "size": 57397002
+          "size": 57397002,
+          "min_os": ""
         },
         {
           "name": "InsightFlow-0.9.3.15-osx-arm64-app.zip.sha256",
@@ -29507,7 +29889,8 @@
         {
           "name": "InsightFlow-0.9.3.12-osx-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.9.3.12/InsightFlow-0.9.3.12-osx-arm64-app.zip",
-          "size": 57381253
+          "size": 57381253,
+          "min_os": ""
         },
         {
           "name": "InsightFlow-0.9.3.12-osx-arm64-app.zip.sha256",
@@ -29737,7 +30120,8 @@
         {
           "name": "InsightFlow-0.9.3.11-osx-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.9.3.11/InsightFlow-0.9.3.11-osx-arm64-app.zip",
-          "size": 57372308
+          "size": 57372308,
+          "min_os": ""
         },
         {
           "name": "InsightFlow-0.9.3.11-osx-arm64-app.zip.sha256",
@@ -29747,7 +30131,8 @@
         {
           "name": "InsightFlow-0.9.3.11-osx-x64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.9.3.11/InsightFlow-0.9.3.11-osx-x64-app.zip",
-          "size": 59399156
+          "size": 59399156,
+          "min_os": ""
         },
         {
           "name": "InsightFlow-0.9.3.11-osx-x64-app.zip.sha256",
@@ -30691,7 +31076,8 @@
         {
           "name": "InsightFlow-0.9.3.5-osx-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.9.3.5/InsightFlow-0.9.3.5-osx-arm64-app.zip",
-          "size": 57282979
+          "size": 57282979,
+          "min_os": ""
         },
         {
           "name": "InsightFlow-0.9.3.5-osx-arm64-app.zip.sha256",
@@ -30701,7 +31087,8 @@
         {
           "name": "InsightFlow-0.9.3.5-osx-x64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.9.3.5/InsightFlow-0.9.3.5-osx-x64-app.zip",
-          "size": 59309625
+          "size": 59309625,
+          "min_os": ""
         },
         {
           "name": "InsightFlow-0.9.3.5-osx-x64-app.zip.sha256",
@@ -30740,7 +31127,8 @@
         {
           "name": "InsightFlow-0.9.3.4-osx-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.9.3.4/InsightFlow-0.9.3.4-osx-arm64-app.zip",
-          "size": 57279724
+          "size": 57279724,
+          "min_os": ""
         },
         {
           "name": "InsightFlow-0.9.3.4-osx-arm64-app.zip.sha256",
@@ -30750,7 +31138,8 @@
         {
           "name": "InsightFlow-0.9.3.4-osx-x64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.9.3.4/InsightFlow-0.9.3.4-osx-x64-app.zip",
-          "size": 59306791
+          "size": 59306791,
+          "min_os": ""
         },
         {
           "name": "InsightFlow-0.9.3.4-osx-x64-app.zip.sha256",
@@ -30885,7 +31274,8 @@
         {
           "name": "InsightFlow-0.9.3.2-osx-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.9.3.2/InsightFlow-0.9.3.2-osx-arm64-app.zip",
-          "size": 55909753
+          "size": 55909753,
+          "min_os": ""
         },
         {
           "name": "InsightFlow-0.9.3.2-osx-arm64-app.zip.sha256",
@@ -30895,7 +31285,8 @@
         {
           "name": "InsightFlow-0.9.3.2-osx-x64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.9.3.2/InsightFlow-0.9.3.2-osx-x64-app.zip",
-          "size": 57865881
+          "size": 57865881,
+          "min_os": ""
         },
         {
           "name": "InsightFlow-0.9.3.2-osx-x64-app.zip.sha256",
@@ -31003,7 +31394,8 @@
         {
           "name": "scopy-bench-kit-0.1.0-osx-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/scopy-v0.1.0/scopy-bench-kit-0.1.0-osx-arm64.zip",
-          "size": 189294
+          "size": 189294,
+          "min_os": ""
         },
         {
           "name": "scopy-bench-kit-0.1.0-osx-arm64.zip.sha256",
@@ -31033,7 +31425,8 @@
         {
           "name": "scopy-gui-0.1.0-osx-arm64-portable.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/scopy-v0.1.0/scopy-gui-0.1.0-osx-arm64-portable.zip",
-          "size": 42900362
+          "size": 42900362,
+          "min_os": ""
         },
         {
           "name": "scopy-gui-0.1.0-osx-arm64-portable.zip.sha256",
@@ -31130,7 +31523,8 @@
         {
           "name": "InsightFlow-0.9.2-osx-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.9.2/InsightFlow-0.9.2-osx-arm64-app.zip",
-          "size": 55902134
+          "size": 55902134,
+          "min_os": ""
         },
         {
           "name": "InsightFlow-0.9.2-osx-arm64-app.zip.sha256",
@@ -31140,7 +31534,8 @@
         {
           "name": "InsightFlow-0.9.2-osx-x64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.9.2/InsightFlow-0.9.2-osx-x64-app.zip",
-          "size": 57858278
+          "size": 57858278,
+          "min_os": ""
         },
         {
           "name": "InsightFlow-0.9.2-osx-x64-app.zip.sha256",
