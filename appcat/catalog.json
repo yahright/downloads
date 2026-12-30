@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-30T20:58:26Z",
+  "generated_at": "2026-12-30T21:25:00Z",
   "packages": [
     {
       "id": "svolti",
@@ -62,7 +62,7 @@
       "id": "kumodana",
       "name": "Kumodana",
       "type": "gui",
-      "description": "Macの本棚やKumodana ManagerからPDF・EPUBを自分のDropbox書庫へコピーし、自動整理。Androidで読みたい本を取得できます。読書データの同期は任意です。Dropbox接続には利用許可または独自のApp keyが必要です。",
+      "description": "PDF・EPUBの本棚とリーダー。WindowsではCBZ・ZIPとDropboxデスクトップで同期済みの書庫にも対応し、読書位置は端末内に保存します。Macで自分のDropbox書庫に本を追加し、Androidで取得できます。Mac・Androidの読書データ同期は任意で、Dropbox接続には利用許可または独自のApp keyが必要です。",
       "category": "education",
       "secondary_category": "ai",
       "tags": [
@@ -72,9 +72,9 @@
         "ノート",
         "Dropbox"
       ],
-      "latest": "1.8.0",
-      "published_at": "2026-12-29T10:15:22Z",
-      "icon_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.0/icon.png",
+      "latest": "1.8.1",
+      "published_at": "2026-12-30T21:24:35Z",
+      "icon_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.1/icon.png",
       "detect": {
         "darwin": {
           "bundle_id": "dev.kumodana.mac"
@@ -87,6 +87,10 @@
         "darwin": [
           "~/Library/Application Support/Kumodana",
           "~/Library/Preferences/dev.kumodana.mac.plist"
+        ],
+        "windows": [
+          "%LOCALAPPDATA%\\Kumodana\\shelf.json",
+          "%LOCALAPPDATA%\\Kumodana\\state"
         ]
       },
       "artifacts": [
@@ -113,6 +117,62 @@
               "data_paths": [
                 "~/Library/Application Support/Kumodana",
                 "~/Library/Preferences/dev.kumodana.mac.plist"
+              ]
+            },
+            "restore": "paths"
+          }
+        },
+        {
+          "os": "windows",
+          "arch": "arm64",
+          "min_os": "10.0.19041",
+          "version": "1.8.1",
+          "kind": "zip",
+          "url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.1/kumodana-1.8.1-windows-arm64.zip",
+          "sha256": "e3d251f06bc247c125baa2b19d023a5ec9ea4b6bd2328fdc1a9bdc2771fde891",
+          "size": 65426859,
+          "strip_components": 0,
+          "entry": "Kumodana.exe",
+          "version_kind": "pe",
+          "version_field": "FileVersion",
+          "operations": {
+            "entry": "Kumodana.exe",
+            "install_location": "user_programs",
+            "install": "place",
+            "uninstall": "owned",
+            "backup": {
+              "method": "paths",
+              "data_paths": [
+                "%LOCALAPPDATA%\\Kumodana\\shelf.json",
+                "%LOCALAPPDATA%\\Kumodana\\state"
+              ]
+            },
+            "restore": "paths"
+          }
+        },
+        {
+          "os": "windows",
+          "arch": "amd64",
+          "min_os": "10.0.19041",
+          "version": "1.8.1",
+          "kind": "zip",
+          "url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.1/kumodana-1.8.1-windows-x64.zip",
+          "sha256": "1cdf89a0e94d7ba5da8c0d2a56d2443826501a4d7bf94f978fb96d5e440c714f",
+          "size": 70645706,
+          "strip_components": 0,
+          "entry": "Kumodana.exe",
+          "version_kind": "pe",
+          "version_field": "FileVersion",
+          "operations": {
+            "entry": "Kumodana.exe",
+            "install_location": "user_programs",
+            "install": "place",
+            "uninstall": "owned",
+            "backup": {
+              "method": "paths",
+              "data_paths": [
+                "%LOCALAPPDATA%\\Kumodana\\shelf.json",
+                "%LOCALAPPDATA%\\Kumodana\\state"
               ]
             },
             "restore": "paths"
