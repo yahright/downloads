@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-30T21:25:08.614Z",
+  "generated_at": "2026-12-30T21:37:45.701Z",
   "releases": [
     {
       "tag_name": "stask-v1.44.0",
@@ -252,6 +252,35 @@
           "name": "DiskSpaceGuard-1.11.0-macos-x64-app.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.11.0/DiskSpaceGuard-1.11.0-macos-x64-app.zip.sha256",
           "size": 106
+        }
+      ]
+    },
+    {
+      "tag_name": "appcat-v0.4.49",
+      "name": "AppCat 0.4.49 (Windows)",
+      "published_at": "2026-12-30T21:37:13Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "appcat-0.4.49-windows-amd64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.49/appcat-0.4.49-windows-amd64.zip",
+          "size": 35621677
+        },
+        {
+          "name": "appcat-0.4.49-windows-amd64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.49/appcat-0.4.49-windows-amd64.zip.sha256",
+          "size": 99
+        },
+        {
+          "name": "appcat-0.4.49-windows-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.49/appcat-0.4.49-windows-arm64.zip",
+          "size": 34325478
+        },
+        {
+          "name": "appcat-0.4.49-windows-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.49/appcat-0.4.49-windows-arm64.zip.sha256",
+          "size": 99
         }
       ]
     },
