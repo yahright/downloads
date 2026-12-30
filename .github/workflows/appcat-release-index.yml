@@ -5,7 +5,9 @@ on:
     types: [published, edited, deleted, unpublished]
   push:
     branches: [main]
-    paths: [".github/workflows/appcat-release-index.yml"]
+    paths:
+      - ".github/workflows/appcat-release-index.yml"
+      - ".github/scripts/appcat_min_os.py"
   workflow_dispatch:
 
 permissions:
@@ -53,6 +55,12 @@ jobs:
             if (Buffer.byteLength(output) > 32 * 1024 * 1024) throw new Error('Index too large');
             fs.mkdirSync('appcat', { recursive: true });
             fs.writeFileSync('appcat/releases.json', output);
+      - name: Add macOS minimum versions
+        # AppCat reads assets[].min_os (LSMinimumSystemVersion of the .app in macOS ZIPs)
+        # so it does not offer a release that needs a newer macOS than the one running.
+        run: |
+          git show HEAD:appcat/releases.json > "$RUNNER_TEMP/previous-releases.json" || true
+          python3 -I .github/scripts/appcat_min_os.py appcat/releases.json "$RUNNER_TEMP/previous-releases.json"
       - name: Publish index
         run: |
           git config user.name 'github-actions[bot]'
