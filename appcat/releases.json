@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-31T07:44:29.292Z",
+  "generated_at": "2026-12-31T08:50:04.060Z",
   "releases": [
     {
       "tag_name": "orememo-v0.0.7",
@@ -157,6 +157,42 @@
           "name": "kumodana-1.8.4-macos-arm64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.4/kumodana-1.8.4-macos-arm64.zip.sha256",
           "size": 97
+        }
+      ]
+    },
+    {
+      "tag_name": "disk-space-guard-v1.15.0",
+      "name": "Disk Space Guard 1.15.0 (Mac)",
+      "published_at": "2026-12-31T08:49:30Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "appcat-operations.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.15.0/appcat-operations.json",
+          "size": 558
+        },
+        {
+          "name": "DiskSpaceGuard-1.15.0-macos-arm64-app.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.15.0/DiskSpaceGuard-1.15.0-macos-arm64-app.zip",
+          "size": 31198971,
+          "min_os": "14.0"
+        },
+        {
+          "name": "DiskSpaceGuard-1.15.0-macos-arm64-app.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.15.0/DiskSpaceGuard-1.15.0-macos-arm64-app.zip.sha256",
+          "size": 108
+        },
+        {
+          "name": "DiskSpaceGuard-1.15.0-macos-x64-app.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.15.0/DiskSpaceGuard-1.15.0-macos-x64-app.zip",
+          "size": 33564007,
+          "min_os": "14.0"
+        },
+        {
+          "name": "DiskSpaceGuard-1.15.0-macos-x64-app.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.15.0/DiskSpaceGuard-1.15.0-macos-x64-app.zip.sha256",
+          "size": 106
         }
       ]
     },
