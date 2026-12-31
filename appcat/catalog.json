@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-31T07:44:05Z",
+  "generated_at": "2026-12-31T08:49:39Z",
   "packages": [
     {
       "id": "svolti",
@@ -1528,7 +1528,7 @@
       "kind": "app",
       "description": "Mac と Windows で複数ドライブの空きを監視。Mac はチェックした項目の用途や削除の影響を表示し、種類ごとに自動整理を許可できます。初期設定は監視のみ。Mac は macOS 14 以降、Windows は .NET 10 Desktop Runtime が必要です。",
       "icon_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.8.0/icon.png",
-      "latest": "1.14.1",
+      "latest": "1.15.0",
       "artifacts": [
         {
           "os": "windows",
@@ -1559,11 +1559,11 @@
         {
           "os": "darwin",
           "arch": "arm64",
-          "version": "1.14.1",
+          "version": "1.15.0",
           "kind": "zip",
-          "url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.14.1/DiskSpaceGuard-1.14.1-macos-arm64-app.zip",
-          "sha256": "dbd6d1ded30319490b09475f66c62c8241b1cc0ea7ce3edbc33119d1fdbaff5c",
-          "size": 31111125,
+          "url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.15.0/DiskSpaceGuard-1.15.0-macos-arm64-app.zip",
+          "sha256": "9599a3255f9ba9426f96831ff68e0cbc13adf82e2001244d381fc188ac840993",
+          "size": 31198971,
           "strip_components": 0,
           "entry": "Disk Space Guard.app",
           "version_kind": "plist",
@@ -1573,11 +1573,11 @@
         {
           "os": "darwin",
           "arch": "amd64",
-          "version": "1.14.1",
+          "version": "1.15.0",
           "kind": "zip",
-          "url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.14.1/DiskSpaceGuard-1.14.1-macos-x64-app.zip",
-          "sha256": "6da924d17df3f1619143ef062378ea97374dd2eadae2096cbcfab38d941914d5",
-          "size": 33474151,
+          "url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.15.0/DiskSpaceGuard-1.15.0-macos-x64-app.zip",
+          "sha256": "ed3e6ce3e01c235cdbd9425fd076ba9e2398a68576f0433a080eb48b0ebe0cda",
+          "size": 33564007,
           "strip_components": 0,
           "entry": "Disk Space Guard.app",
           "version_kind": "plist",
