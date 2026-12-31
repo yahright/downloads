@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-31T00:32:25Z",
+  "generated_at": "2026-12-31T04:21:51Z",
   "packages": [
     {
       "id": "svolti",
@@ -72,9 +72,9 @@
         "ノート",
         "Dropbox"
       ],
-      "latest": "1.8.4",
-      "published_at": "2026-12-31T00:32:22Z",
-      "icon_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.4/icon.png",
+      "latest": "1.8.5",
+      "published_at": "2026-12-31T04:21:12Z",
+      "icon_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.5/icon.png",
       "detect": {
         "darwin": {
           "bundle_id": "dev.kumodana.mac"
@@ -126,11 +126,11 @@
           "os": "windows",
           "arch": "arm64",
           "min_os": "10.0.19041",
-          "version": "1.8.3",
+          "version": "1.8.5",
           "kind": "zip",
-          "url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.3/kumodana-1.8.3-windows-arm64.zip",
-          "sha256": "9ee696ed52fe62be5579ab06b7164524f6610c89a544cfabcb2175652ded7ff4",
-          "size": 66210400,
+          "url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.5/kumodana-1.8.5-windows-arm64.zip",
+          "sha256": "4d5514dfbfafefb44cab17b9ab6582e86e7c8dce9c74eacb05d224a09689abc9",
+          "size": 66212973,
           "strip_components": 0,
           "entry": "Kumodana.exe",
           "version_kind": "pe",
@@ -154,11 +154,11 @@
           "os": "windows",
           "arch": "amd64",
           "min_os": "10.0.19041",
-          "version": "1.8.3",
+          "version": "1.8.5",
           "kind": "zip",
-          "url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.3/kumodana-1.8.3-windows-x64.zip",
-          "sha256": "02aa32f50057113528924c76601d112c2c1d355c7c2886b6749053e09c59faf8",
-          "size": 71456088,
+          "url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.5/kumodana-1.8.5-windows-x64.zip",
+          "sha256": "8de4e33e38721717acc45f9768a22fceb949613b1ae1ccd723c99a66a8f3eaf1",
+          "size": 71458657,
           "strip_components": 0,
           "entry": "Kumodana.exe",
           "version_kind": "pe",
