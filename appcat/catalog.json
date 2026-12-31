@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-30T21:25:00Z",
+  "generated_at": "2026-12-31T00:23:23Z",
   "packages": [
     {
       "id": "svolti",
@@ -62,7 +62,7 @@
       "id": "kumodana",
       "name": "Kumodana",
       "type": "gui",
-      "description": "PDF・EPUBの本棚とリーダー。WindowsではCBZ・ZIPとDropboxデスクトップで同期済みの書庫にも対応し、読書位置は端末内に保存します。Macで自分のDropbox書庫に本を追加し、Androidで取得できます。Mac・Androidの読書データ同期は任意で、Dropbox接続には利用許可または独自のApp keyが必要です。",
+      "description": "PDF・EPUBの本棚とリーダー。WindowsはEPUBの縦書き・ルビ・注釈、PDFとEPUBの音声読み上げ、CBZ・ZIP、Dropboxデスクトップで同期済みの書庫に対応。読書位置は端末内に保存します。Macで自分のDropbox書庫に本を追加し、Androidで取得できます。Mac・Androidの読書データ同期は任意で、Dropbox接続には利用許可または独自のApp keyが必要です。",
       "category": "education",
       "secondary_category": "ai",
       "tags": [
@@ -72,9 +72,9 @@
         "ノート",
         "Dropbox"
       ],
-      "latest": "1.8.1",
-      "published_at": "2026-12-30T21:24:35Z",
-      "icon_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.1/icon.png",
+      "latest": "1.8.3",
+      "published_at": "2026-12-31T00:22:58Z",
+      "icon_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.3/icon.png",
       "detect": {
         "darwin": {
           "bundle_id": "dev.kumodana.mac"
@@ -126,11 +126,11 @@
           "os": "windows",
           "arch": "arm64",
           "min_os": "10.0.19041",
-          "version": "1.8.1",
+          "version": "1.8.3",
           "kind": "zip",
-          "url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.1/kumodana-1.8.1-windows-arm64.zip",
-          "sha256": "e3d251f06bc247c125baa2b19d023a5ec9ea4b6bd2328fdc1a9bdc2771fde891",
-          "size": 65426859,
+          "url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.3/kumodana-1.8.3-windows-arm64.zip",
+          "sha256": "9ee696ed52fe62be5579ab06b7164524f6610c89a544cfabcb2175652ded7ff4",
+          "size": 66210400,
           "strip_components": 0,
           "entry": "Kumodana.exe",
           "version_kind": "pe",
@@ -154,11 +154,11 @@
           "os": "windows",
           "arch": "amd64",
           "min_os": "10.0.19041",
-          "version": "1.8.1",
+          "version": "1.8.3",
           "kind": "zip",
-          "url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.1/kumodana-1.8.1-windows-x64.zip",
-          "sha256": "1cdf89a0e94d7ba5da8c0d2a56d2443826501a4d7bf94f978fb96d5e440c714f",
-          "size": 70645706,
+          "url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.3/kumodana-1.8.3-windows-x64.zip",
+          "sha256": "02aa32f50057113528924c76601d112c2c1d355c7c2886b6749053e09c59faf8",
+          "size": 71456088,
           "strip_components": 0,
           "entry": "Kumodana.exe",
           "version_kind": "pe",
