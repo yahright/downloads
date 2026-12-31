@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-31T20:29:42.618Z",
+  "generated_at": "2026-12-31T20:30:32.121Z",
   "releases": [
     {
       "tag_name": "orememo-v0.0.7",
@@ -45,11 +45,16 @@
     },
     {
       "tag_name": "kumodana-v1.8.9",
-      "name": "Kumodana 1.8.9 (Android)",
+      "name": "Kumodana 1.8.9 (Mac・Windows・Android)",
       "published_at": "2026-12-31T07:13:16Z",
       "draft": false,
       "prerelease": false,
       "assets": [
+        {
+          "name": "appcat-operations.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.9/appcat-operations.json",
+          "size": 1475
+        },
         {
           "name": "icon.png",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.9/icon.png",
@@ -64,6 +69,17 @@
           "name": "kumodana-1.8.9-android-arm64.apk.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.9/kumodana-1.8.9-android-arm64.apk.sha256",
           "size": 99
+        },
+        {
+          "name": "kumodana-1.8.9-macos-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.9/kumodana-1.8.9-macos-arm64.zip",
+          "size": 8665837,
+          "min_os": "15.0"
+        },
+        {
+          "name": "kumodana-1.8.9-macos-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.9/kumodana-1.8.9-macos-arm64.zip.sha256",
+          "size": 97
         },
         {
           "name": "kumodana-1.8.9-windows-arm64.zip",
