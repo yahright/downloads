@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-31T06:30:13.394Z",
+  "generated_at": "2026-12-31T07:13:49.472Z",
   "releases": [
     {
       "tag_name": "orememo-v0.0.7",
@@ -40,6 +40,30 @@
           "name": "Orememo-0.0.7-windows-x64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/orememo-v0.0.7/Orememo-0.0.7-windows-x64.zip.sha256",
           "size": 96
+        }
+      ]
+    },
+    {
+      "tag_name": "kumodana-v1.8.9",
+      "name": "Kumodana 1.8.9 (Android)",
+      "published_at": "2026-12-31T07:13:16Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "icon.png",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.9/icon.png",
+          "size": 69079
+        },
+        {
+          "name": "kumodana-1.8.9-android-arm64.apk",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.9/kumodana-1.8.9-android-arm64.apk",
+          "size": 28747985
+        },
+        {
+          "name": "kumodana-1.8.9-android-arm64.apk.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.9/kumodana-1.8.9-android-arm64.apk.sha256",
+          "size": 99
         }
       ]
     },
