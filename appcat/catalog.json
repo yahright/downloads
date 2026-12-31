@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-31T22:22:08Z",
+  "generated_at": "2026-12-31T22:40:08Z",
   "packages": [
     {
       "id": "svolti",
@@ -1630,7 +1630,7 @@
       "name": "OreCam",
       "type": "gui",
       "description": "画面やウィンドウを録画し、PC 音とマイクの音声を収録",
-      "latest": "0.6.1",
+      "latest": "0.7.0",
       "detect": {
         "darwin": {
           "bundle_id": "io.github.yahright.orecam"
@@ -1644,11 +1644,11 @@
           "os": "darwin",
           "arch": "arm64",
           "min_os": "13.0",
-          "version": "0.6.1",
+          "version": "0.7.0",
           "kind": "zip",
-          "url": "https://github.com/yahright/downloads/releases/download/orecam-v0.6.1/OreCam-0.6.1-macos-arm64.zip",
-          "sha256": "4118a13d10fa9d517d01a1d55029dd2dbf934bb38d97c2d8e728be1cfbeed2f0",
-          "size": 26700158,
+          "url": "https://github.com/yahright/downloads/releases/download/orecam-v0.7.0/OreCam-0.7.0-macos-arm64.zip",
+          "sha256": "e2886ec1c577bd9143dec85d8f0362abe657c691ef0c3809bd6d7b8a29d4fed0",
+          "size": 26721857,
           "strip_components": 0,
           "entry": "OreCam.app",
           "version_kind": "plist",

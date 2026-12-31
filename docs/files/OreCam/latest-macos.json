@@ -1,10 +1,15 @@
 {
-  "version": "0.6.1",
+  "version": "0.7.0",
   "channel": "Stable",
   "minimumMacOS": "13.0",
-  "notesUrl": "https://github.com/yahright/downloads/releases/tag/orecam-v0.6.1",
-  "notes": "録画中の小さなバーに時計ボタンを追加しました。録画を止めずに、停止する時刻や分数、終了後の動作を設定・変更・解除できます。",
+  "notesUrl": "https://github.com/yahright/downloads/releases/tag/orecam-v0.7.0",
+  "notes": "メインパネルを1段の小さなバーにしました。細かい設定は「…」から開きます。エラーなどの文字が重なる問題を直しました。録画中のバーでは、停止する時刻や分数を直接入力できます。",
   "notesHistory": [
+    {
+      "version": "0.7.0",
+      "notes": "メインパネルを1段の小さなバーにしました。細かい設定は「…」から開きます。エラーなどの文字が重なる問題を直しました。録画中のバーでは、停止する時刻や分数を直接入力できます。",
+      "publishedAtUtc": "2026-12-31T22:40:08Z"
+    },
     {
       "version": "0.6.1",
       "notes": "録画中の小さなバーに時計ボタンを追加しました。録画を止めずに、停止する時刻や分数、終了後の動作を設定・変更・解除できます。",
@@ -45,16 +50,16 @@
     {
       "platform": "osx-arm64",
       "kind": "app-zip",
-      "url": "https://github.com/yahright/downloads/releases/download/orecam-v0.6.1/OreCam-0.6.1-macos-arm64.zip",
-      "sha256": "4118a13d10fa9d517d01a1d55029dd2dbf934bb38d97c2d8e728be1cfbeed2f0",
-      "size": 26700158
+      "url": "https://github.com/yahright/downloads/releases/download/orecam-v0.7.0/OreCam-0.7.0-macos-arm64.zip",
+      "sha256": "e2886ec1c577bd9143dec85d8f0362abe657c691ef0c3809bd6d7b8a29d4fed0",
+      "size": 26721857
     },
     {
       "platform": "osx-arm64",
       "kind": "dmg",
-      "url": "https://github.com/yahright/downloads/releases/download/orecam-v0.6.1/OreCam-0.6.1.dmg",
-      "sha256": "ba9eab11b924488deda48858d8e61e109b155101ecf34f55d64a78180af73ce6",
-      "size": 29870717
+      "url": "https://github.com/yahright/downloads/releases/download/orecam-v0.7.0/OreCam-0.7.0.dmg",
+      "sha256": "ce98856ac1922e71ed6e06bb5e58322d5385d1bf3d8ec082d6f31405aa3a8497",
+      "size": 29907525
     }
   ]
 }
