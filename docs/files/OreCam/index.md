@@ -5,17 +5,17 @@ title: OreCam
 
 # OreCam
 
-## macOS 版 0.7.0
+## macOS 版 0.7.1
 
 Apple Silicon 搭載の Mac（macOS 13 以降）向けです。Developer ID 署名済みで、Apple の公証を取得しています。
 
-**[DMG をダウンロード](https://github.com/yahright/downloads/releases/download/orecam-v0.7.0/OreCam-0.7.0.dmg)** · [SHA-256](https://github.com/yahright/downloads/releases/download/orecam-v0.7.0/OreCam-0.7.0.dmg.sha256)
+**[DMG をダウンロード](https://github.com/yahright/downloads/releases/download/orecam-v0.7.1/OreCam-0.7.1.dmg)** · [SHA-256](https://github.com/yahright/downloads/releases/download/orecam-v0.7.1/OreCam-0.7.1.dmg.sha256)
 
 DMG を開き、OreCam を「アプリケーション」にドラッグしてください。AppCat からは「OreCam」を検索してインストールできます。初回は macOS の画面収録と、マイクを使う場合はマイクのアクセスを許可してください。
 
 ### 録画パネルの使い方
 
-録画する対象をアイコンで選び、右端の ● で録画を始めます。選択中の対象をもう一度押すと、画面やウィンドウを選び直せます。マウスの強調、カメラの重ね表示、描画、画質、録画一覧、設定は「…」にあります。ボタンのない所をつかむとパネルを動かせます。
+録画する対象をアイコンで選び、右端の ● で録画を始めます。選択中の対象をもう一度押すと、画面やウィンドウを選び直せます。マウスの強調、カメラの重ね表示、描画、画質、録画一覧、設定は「…」にあります。左端の「⠿」をつかむか、ボタンの上から押したまま動かすと、パネルを移動できます。
 
 ### 会議で自分の声も録るには
 
@@ -43,7 +43,7 @@ DMG を開き、OreCam を「アプリケーション」にドラッグしてく
 
 録画一覧で再生すると音量メーターが動き、録画に音が入っているかを確認できます。「共有…」で AirDrop やメールなどに送り、「フォルダを開く」で保存先を Finder に表示できます。
 
-[アプリの ZIP](https://github.com/yahright/downloads/releases/download/orecam-v0.7.0/OreCam-0.7.0-macos-arm64.zip) · [SHA-256](https://github.com/yahright/downloads/releases/download/orecam-v0.7.0/OreCam-0.7.0-macos-arm64.zip.sha256) · [リリースノート](https://github.com/yahright/downloads/releases/tag/orecam-v0.7.0) · [ダウンロード情報 JSON](latest-macos.json)
+[アプリの ZIP](https://github.com/yahright/downloads/releases/download/orecam-v0.7.1/OreCam-0.7.1-macos-arm64.zip) · [SHA-256](https://github.com/yahright/downloads/releases/download/orecam-v0.7.1/OreCam-0.7.1-macos-arm64.zip.sha256) · [リリースノート](https://github.com/yahright/downloads/releases/tag/orecam-v0.7.1) · [ダウンロード情報 JSON](latest-macos.json)
 
 ## Windows 版 0.2.0 Preview
 

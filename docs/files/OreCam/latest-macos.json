@@ -1,10 +1,15 @@
 {
-  "version": "0.7.0",
+  "version": "0.7.1",
   "channel": "Stable",
   "minimumMacOS": "13.0",
-  "notesUrl": "https://github.com/yahright/downloads/releases/tag/orecam-v0.7.0",
-  "notes": "メインパネルを1段の小さなバーにしました。細かい設定は「…」から開きます。エラーなどの文字が重なる問題を直しました。録画中のバーでは、停止する時刻や分数を直接入力できます。",
+  "notesUrl": "https://github.com/yahright/downloads/releases/tag/orecam-v0.7.1",
+  "notes": "パネルの左端に移動用のハンドルを付け、ボタンの上からのドラッグでも動かせるようにしました。パネルの端をドラッグすると縮んでしまう問題を直しました。",
   "notesHistory": [
+    {
+      "version": "0.7.1",
+      "notes": "パネルの左端に移動用のハンドルを付け、ボタンの上からのドラッグでも動かせるようにしました。パネルの端をドラッグすると縮んでしまう問題を直しました。",
+      "publishedAtUtc": "2026-12-31T23:39:22Z"
+    },
     {
       "version": "0.7.0",
       "notes": "メインパネルを1段の小さなバーにしました。細かい設定は「…」から開きます。エラーなどの文字が重なる問題を直しました。録画中のバーでは、停止する時刻や分数を直接入力できます。",
@@ -50,16 +55,16 @@
     {
       "platform": "osx-arm64",
       "kind": "app-zip",
-      "url": "https://github.com/yahright/downloads/releases/download/orecam-v0.7.0/OreCam-0.7.0-macos-arm64.zip",
-      "sha256": "e2886ec1c577bd9143dec85d8f0362abe657c691ef0c3809bd6d7b8a29d4fed0",
-      "size": 26721857
+      "url": "https://github.com/yahright/downloads/releases/download/orecam-v0.7.1/OreCam-0.7.1-macos-arm64.zip",
+      "sha256": "330527364fecebe8ef8355848d09d874bacc4e0a6248ccebc0bc592cdbe77abf",
+      "size": 26722769
     },
     {
       "platform": "osx-arm64",
       "kind": "dmg",
-      "url": "https://github.com/yahright/downloads/releases/download/orecam-v0.7.0/OreCam-0.7.0.dmg",
-      "sha256": "ce98856ac1922e71ed6e06bb5e58322d5385d1bf3d8ec082d6f31405aa3a8497",
-      "size": 29907525
+      "url": "https://github.com/yahright/downloads/releases/download/orecam-v0.7.1/OreCam-0.7.1.dmg",
+      "sha256": "2347708fe8c3a9f6bedae57406a586476b56fb4b2d55e631ea755df6b19fad19",
+      "size": 29907451
     }
   ]
 }
