@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-31T22:22:36.414Z",
+  "generated_at": "2026-12-31T22:24:22.666Z",
   "releases": [
     {
       "tag_name": "xshare-v0.5.0",
@@ -10,6 +10,16 @@
       "draft": false,
       "prerelease": false,
       "assets": [
+        {
+          "name": "xshare-0.5.0-android-arm64.apk",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/xshare-v0.5.0/xshare-0.5.0-android-arm64.apk",
+          "size": 15846834
+        },
+        {
+          "name": "xshare-0.5.0-android-arm64.apk.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/xshare-v0.5.0/xshare-0.5.0-android-arm64.apk.sha256",
+          "size": 97
+        },
         {
           "name": "xshare-0.5.0-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/xshare-v0.5.0/xshare-0.5.0-macos-arm64.zip",
