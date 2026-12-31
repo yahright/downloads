@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-31T00:23:23Z",
+  "generated_at": "2026-12-31T00:32:25Z",
   "packages": [
     {
       "id": "svolti",
@@ -62,7 +62,7 @@
       "id": "kumodana",
       "name": "Kumodana",
       "type": "gui",
-      "description": "PDF・EPUBの本棚とリーダー。WindowsはEPUBの縦書き・ルビ・注釈、PDFとEPUBの音声読み上げ、CBZ・ZIP、Dropboxデスクトップで同期済みの書庫に対応。読書位置は端末内に保存します。Macで自分のDropbox書庫に本を追加し、Androidで取得できます。Mac・Androidの読書データ同期は任意で、Dropbox接続には利用許可または独自のApp keyが必要です。",
+      "description": "PDF・EPUBの本棚とリーダー。MacとWindowsでEPUBの縦書き・横書きの切り替え、ルビ、PDFとEPUBの音声読み上げに対応。Windowsは注釈、CBZ・ZIP、Dropboxデスクトップで同期済みの書庫にも対応し、読書位置を端末内に保存します。Macで自分のDropbox書庫に本を追加し、Androidで取得できます。Mac・Androidの読書データ同期は任意で、Dropbox接続には利用許可または独自のApp keyが必要です。",
       "category": "education",
       "secondary_category": "ai",
       "tags": [
@@ -72,9 +72,9 @@
         "ノート",
         "Dropbox"
       ],
-      "latest": "1.8.3",
-      "published_at": "2026-12-31T00:22:58Z",
-      "icon_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.3/icon.png",
+      "latest": "1.8.4",
+      "published_at": "2026-12-31T00:32:22Z",
+      "icon_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.4/icon.png",
       "detect": {
         "darwin": {
           "bundle_id": "dev.kumodana.mac"
@@ -98,11 +98,11 @@
           "os": "darwin",
           "arch": "arm64",
           "min_os": "15.0",
-          "version": "1.8.0",
+          "version": "1.8.4",
           "kind": "zip",
-          "url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.0/kumodana-1.8.0-macos-arm64.zip",
-          "sha256": "dbcf27b85fedbab19e98994af6785a6e45e4b548845dd683594b3c118ae73178",
-          "size": 6736941,
+          "url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.4/kumodana-1.8.4-macos-arm64.zip",
+          "sha256": "5525343144ef21ad73f69c9b6e064d90451c9fb135433c72cb6a07bf84589fc8",
+          "size": 6759276,
           "strip_components": 0,
           "entry": "Kumodana.app",
           "version_kind": "plist",
