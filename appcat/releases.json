@@ -1,8 +1,28 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-31T21:32:21.063Z",
+  "generated_at": "2026-12-31T22:22:36.414Z",
   "releases": [
+    {
+      "tag_name": "xshare-v0.5.0",
+      "name": "XShare 0.5.0",
+      "published_at": "2026-12-31T22:21:58Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "xshare-0.5.0-macos-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/xshare-v0.5.0/xshare-0.5.0-macos-arm64.zip",
+          "size": 7515974,
+          "min_os": ""
+        },
+        {
+          "name": "xshare-0.5.0-macos-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/xshare-v0.5.0/xshare-0.5.0-macos-arm64.zip.sha256",
+          "size": 95
+        }
+      ]
+    },
     {
       "tag_name": "orememo-v0.0.7",
       "name": "Orememo 0.0.7",
