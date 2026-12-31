@@ -1,8 +1,38 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-31T00:24:02.219Z",
+  "generated_at": "2026-12-31T00:32:57.516Z",
   "releases": [
+    {
+      "tag_name": "kumodana-v1.8.4",
+      "name": "Kumodana 1.8.4 (Mac)",
+      "published_at": "2026-12-31T00:32:22Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "appcat-operations.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.4/appcat-operations.json",
+          "size": 1475
+        },
+        {
+          "name": "icon.png",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.4/icon.png",
+          "size": 69079
+        },
+        {
+          "name": "kumodana-1.8.4-macos-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.4/kumodana-1.8.4-macos-arm64.zip",
+          "size": 6759276,
+          "min_os": "15.0"
+        },
+        {
+          "name": "kumodana-1.8.4-macos-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.4/kumodana-1.8.4-macos-arm64.zip.sha256",
+          "size": 97
+        }
+      ]
+    },
     {
       "tag_name": "stask-v1.44.0",
       "name": "Stask 1.44.0（Android）",
