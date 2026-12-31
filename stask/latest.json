@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "1.44.0",
-  "build": 50,
-  "releasedAt": "2026-12-30",
-  "notesUrl": "https://github.com/yahright/downloads/releases/tag/stask-v1.44.0",
-  "notes": "ポモドーロを、タスクを選ばず1回のタップで始められるようにしました。ホーム画面用のウィジェット「Stask: ポモドーロ」も追加しました。1.41.0 以前や Windows・Mac 2.0.x と同期している場合は、更新前にバックアップし、全端末を更新してから同期を再開してください。",
+  "version": "1.45.0",
+  "build": 51,
+  "releasedAt": "2027-01-01",
+  "notesUrl": "https://github.com/yahright/downloads/releases/tag/stask-v1.45.0",
+  "notes": "Anytime・Someday・仕分け済みの一覧と、今すぐ・早め・5分以内にできるの分類を追加しました。1.41.0 以前や Windows・Mac 2.0.x と同期している場合は、更新前にバックアップし、全端末を更新してから同期を再開してください。",
   "minSupported": "1.0.0",
   "artifacts": [
     {
       "platform": "android-arm64",
       "kind": "apk",
-      "url": "https://github.com/yahright/downloads/releases/download/stask-v1.44.0/Stask-1.44.0-android-arm64.apk",
-      "sha256": "e4be8c94ac9a0cd20f45cfbe6f098da6e0da30703e0c8f78274d25217c69e741",
-      "size": 31694514,
+      "url": "https://github.com/yahright/downloads/releases/download/stask-v1.45.0/Stask-1.45.0-android-arm64.apk",
+      "sha256": "d4c81d868bb20d5b4e3fcd67fc814579ff82f8867018ce53dc4f5efca88bfce2",
+      "size": 31694726,
       "os": "android",
       "arch": "arm64"
     }
