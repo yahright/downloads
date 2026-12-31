@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2026-12-31T04:36:21.858Z",
+  "generated_at": "2026-12-31T05:15:29.021Z",
   "releases": [
     {
       "tag_name": "orememo-v0.0.7",
@@ -109,6 +109,59 @@
           "name": "kumodana-1.8.4-macos-arm64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.4/kumodana-1.8.4-macos-arm64.zip.sha256",
           "size": 97
+        }
+      ]
+    },
+    {
+      "tag_name": "appcat-v0.4.50",
+      "name": "AppCat 0.4.50 (macOS)",
+      "published_at": "2026-12-31T05:14:46Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "appcat-0.4.50-darwin-amd64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.50/appcat-0.4.50-darwin-amd64.zip",
+          "size": 6162317,
+          "min_os": ""
+        },
+        {
+          "name": "appcat-0.4.50-darwin-amd64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.50/appcat-0.4.50-darwin-amd64.zip.sha256",
+          "size": 97
+        },
+        {
+          "name": "appcat-0.4.50-darwin-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.50/appcat-0.4.50-darwin-arm64.zip",
+          "size": 5462894,
+          "min_os": ""
+        },
+        {
+          "name": "appcat-0.4.50-darwin-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.50/appcat-0.4.50-darwin-arm64.zip.sha256",
+          "size": 97
+        },
+        {
+          "name": "AppCat-0.4.50-macos-amd64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.50/AppCat-0.4.50-macos-amd64.zip",
+          "size": 34024415,
+          "min_os": "13.0"
+        },
+        {
+          "name": "AppCat-0.4.50-macos-amd64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.50/AppCat-0.4.50-macos-amd64.zip.sha256",
+          "size": 96
+        },
+        {
+          "name": "AppCat-0.4.50-macos-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.50/AppCat-0.4.50-macos-arm64.zip",
+          "size": 32720258,
+          "min_os": "13.0"
+        },
+        {
+          "name": "AppCat-0.4.50-macos-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.50/AppCat-0.4.50-macos-arm64.zip.sha256",
+          "size": 96
         }
       ]
     },
