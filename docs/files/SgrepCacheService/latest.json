@@ -17,10 +17,10 @@
       "product": "SgrepCacheService",
       "platform": "mac-arm64",
       "kind": "service-zip",
-      "size": 1429517,
-      "sha256": "63343d32d315190e9833af8b3a4600e2feb71dc225719db123fc13e8fa23e67f",
-      "url": "https://github.com/yahright/downloads/releases/download/sgrep-cache-v0.10.0/SgrepCacheService-0.10.0-mac-arm64.zip",
-      "version": "0.10.0"
+      "size": 1514190,
+      "sha256": "95d6116b9b75aa6e25d6431227ccbfdffee6136de1b25dc681d2bf740f6cb46a",
+      "url": "https://github.com/yahright/downloads/releases/download/sgrep-cache-v0.10.4/SgrepCacheService-0.10.4-mac-arm64.zip",
+      "version": "0.10.4"
     }
   ]
 }

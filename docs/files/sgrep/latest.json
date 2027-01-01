@@ -63,10 +63,10 @@
       "product": "Sg",
       "platform": "mac-arm64",
       "kind": "cli-zip",
-      "size": 1813786,
-      "sha256": "a483d854406b2cbafee4b362699c675f0f36dd07cde416feec802f2b73f403e9",
-      "url": "https://github.com/yahright/downloads/releases/download/sgrep-v0.11.0/Sg-0.11.0-mac-arm64.zip",
-      "version": "0.11.0"
+      "size": 1893500,
+      "sha256": "a20e5e0d3be1de4e17a088c5ef77bfc609d0aad33bddc9a45ef1b5cb219c7493",
+      "url": "https://github.com/yahright/downloads/releases/download/sgrep-v0.11.5/Sg-0.11.5-mac-arm64.zip",
+      "version": "0.11.5"
     }
   ]
 }

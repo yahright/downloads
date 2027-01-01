@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2027-01-01T06:18:09Z",
+  "generated_at": "2027-01-01T06:24:37Z",
   "packages": [
     {
       "id": "svolti",
@@ -329,7 +329,7 @@
       "name": "InsightFlow",
       "type": "gui",
       "description": "Avalonia 製デスクトップアプリ",
-      "latest": "0.10.75",
+      "latest": "0.10.76",
       "detect": {
         "darwin": {
           "bundle_id": "io.github.yahright.insightflow"
@@ -342,11 +342,11 @@
         {
           "os": "darwin",
           "arch": "arm64",
-          "version": "0.10.75",
+          "version": "0.10.76",
           "kind": "zip",
-          "url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.75/InsightFlow-0.10.75-osx-arm64-app.zip",
-          "sha256": "67986ad249eb590134d02788320ea2233d4390dff184fbd6d645848f1096f91a",
-          "size": 105647594,
+          "url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.76/InsightFlow-0.10.76-osx-arm64-app.zip",
+          "sha256": "ae9a391c24d37b5f581a50d2365602b471d615c5064fef2921a8df3cb5e1f40c",
+          "size": 105646760,
           "strip_components": 0,
           "entry": "InsightFlow.app",
           "version_kind": "plist",
@@ -580,12 +580,12 @@
           "os": "darwin",
           "arch": "arm64",
           "kind": "zip",
-          "url": "https://github.com/yahright/downloads/releases/download/sgrep-v0.11.0/Sg-0.11.0-mac-arm64.zip",
-          "sha256": "a483d854406b2cbafee4b362699c675f0f36dd07cde416feec802f2b73f403e9",
-          "size": 1813786,
+          "url": "https://github.com/yahright/downloads/releases/download/sgrep-v0.11.5/Sg-0.11.5-mac-arm64.zip",
+          "sha256": "a20e5e0d3be1de4e17a088c5ef77bfc609d0aad33bddc9a45ef1b5cb219c7493",
+          "size": 1893500,
           "strip_components": 1,
           "entry": "sg",
-          "version": "0.11.0",
+          "version": "0.11.5",
           "version_kind": "cli",
           "version_field": "--version"
         }
@@ -762,12 +762,12 @@
           "os": "darwin",
           "arch": "arm64",
           "kind": "zip",
-          "url": "https://github.com/yahright/downloads/releases/download/sgrep-cache-v0.10.0/SgrepCacheService-0.10.0-mac-arm64.zip",
-          "sha256": "63343d32d315190e9833af8b3a4600e2feb71dc225719db123fc13e8fa23e67f",
-          "size": 1429517,
+          "url": "https://github.com/yahright/downloads/releases/download/sgrep-cache-v0.10.4/SgrepCacheService-0.10.4-mac-arm64.zip",
+          "sha256": "95d6116b9b75aa6e25d6431227ccbfdffee6136de1b25dc681d2bf740f6cb46a",
+          "size": 1514190,
           "strip_components": 1,
           "entry": "sgcached",
-          "version": "0.10.0"
+          "version": "0.10.4"
         }
       ]
     },

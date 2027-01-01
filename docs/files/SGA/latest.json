@@ -25,10 +25,10 @@
       "product": "SGA",
       "platform": "mac-arm64",
       "kind": "cli-zip",
-      "size": 886541,
-      "sha256": "392cf53865402d6a9dc57709cb435f67d05784bd2291fd46f39c00fe7796fa31",
-      "url": "https://github.com/yahright/downloads/releases/download/sga-v0.6.3/SGA-0.6.3-mac-arm64.zip",
-      "version": "0.6.3"
+      "size": 910543,
+      "sha256": "9d00b1813dd31cdf4b60811cdc0fd1d7d8b123f311af8cb02f8461c7f6d7c0f2",
+      "url": "https://github.com/yahright/downloads/releases/download/sga-v0.6.8/SGA-0.6.8-mac-arm64.zip",
+      "version": "0.6.8"
     }
   ]
 }
