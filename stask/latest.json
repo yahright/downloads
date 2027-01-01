@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "version": "1.46.0",
-  "build": 52,
-  "releasedAt": "2027-01-01",
-  "notesUrl": "https://github.com/yahright/downloads/releases/tag/stask-v1.46.0",
-  "notes": "判断基準（迷ったときにどうするかを書いておく一覧）を追加しました。1.41.0 以前や Windows・Mac 2.0.x と同期している場合は、更新前にバックアップし、全端末を更新してから同期を再開してください。",
+  "version": "1.47.0",
+  "build": 53,
+  "releasedAt": "2027-01-02",
+  "notesUrl": "https://github.com/yahright/downloads/releases/tag/stask-v1.47.0",
+  "notes": "Anytime・Someday の名前を「いつでも」「そのうち」に変えました。「5分以内にできる」を付けると Inbox から外れます。1.41.0 以前や Windows・Mac 2.0.x と同期している場合は、更新前にバックアップし、全端末を更新してから同期を再開してください。",
   "minSupported": "1.0.0",
   "artifacts": [
     {
       "platform": "android-arm64",
       "kind": "apk",
-      "url": "https://github.com/yahright/downloads/releases/download/stask-v1.46.0/Stask-1.46.0-android-arm64.apk",
-      "sha256": "bda6960a4753e7a47d0c6a6356a2940cfcee96bd3dad6690232fe0a02aa43b97",
+      "url": "https://github.com/yahright/downloads/releases/download/stask-v1.47.0/Stask-1.47.0-android-arm64.apk",
+      "sha256": "cd1fa00869c12ec0735b412340c2513587d425302b9a43e8b9c9c6d2fae76fa8",
       "size": 31760382,
       "os": "android",
       "arch": "arm64"
