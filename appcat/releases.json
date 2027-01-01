@@ -1,8 +1,37 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2027-01-01T22:16:53Z",
+  "generated_at": "2027-01-01T22:17:46.363Z",
   "releases": [
+    {
+      "tag_name": "stask-v1.47.0",
+      "name": "Stask 1.47.0",
+      "published_at": "2027-01-01T21:37:37Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "Stask-1.47.0-android-arm64.apk",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v1.47.0/Stask-1.47.0-android-arm64.apk",
+          "size": 31760382
+        },
+        {
+          "name": "Stask-1.47.0-android-arm64.apk.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v1.47.0/Stask-1.47.0-android-arm64.apk.sha256",
+          "size": 97
+        },
+        {
+          "name": "Stask-1.47.0-android.aab",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v1.47.0/Stask-1.47.0-android.aab",
+          "size": 77814499
+        },
+        {
+          "name": "Stask-1.47.0-android.aab.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v1.47.0/Stask-1.47.0-android.aab.sha256",
+          "size": 91
+        }
+      ]
+    },
     {
       "tag_name": "kumodana-v1.8.12",
       "name": "Kumodana 1.8.12",
@@ -33,41 +62,13 @@
         {
           "name": "kumodana-1.8.12-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.12/kumodana-1.8.12-macos-arm64.zip",
-          "size": 6906074
+          "size": 6906074,
+          "min_os": "15.0"
         },
         {
           "name": "kumodana-1.8.12-macos-arm64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.12/kumodana-1.8.12-macos-arm64.zip.sha256",
           "size": 98
-        }
-      ]
-    },
-    {
-      "tag_name": "stask-v1.47.0",
-      "name": "Stask 1.47.0",
-      "published_at": "2027-01-01T21:37:37Z",
-      "draft": false,
-      "prerelease": false,
-      "assets": [
-        {
-          "name": "Stask-1.47.0-android-arm64.apk",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v1.47.0/Stask-1.47.0-android-arm64.apk",
-          "size": 31760382
-        },
-        {
-          "name": "Stask-1.47.0-android-arm64.apk.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v1.47.0/Stask-1.47.0-android-arm64.apk.sha256",
-          "size": 97
-        },
-        {
-          "name": "Stask-1.47.0-android.aab",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v1.47.0/Stask-1.47.0-android.aab",
-          "size": 77814499
-        },
-        {
-          "name": "Stask-1.47.0-android.aab.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v1.47.0/Stask-1.47.0-android.aab.sha256",
-          "size": 91
         }
       ]
     },
