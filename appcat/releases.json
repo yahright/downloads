@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2027-01-01T06:18:04.464Z",
+  "generated_at": "2027-01-01T06:24:31.597Z",
   "releases": [
     {
       "tag_name": "kumodana-v1.8.10",
@@ -136,6 +136,36 @@
           "name": "Stask-2.1.7-macos-arm64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.1.7/Stask-2.1.7-macos-arm64.zip.sha256",
           "size": 94
+        }
+      ]
+    },
+    {
+      "tag_name": "insightflow-v0.10.76",
+      "name": "InsightFlow 0.10.76",
+      "published_at": "2027-01-01T06:23:36Z",
+      "draft": false,
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "InsightFlow-0.10.76-osx-arm64-app.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.76/InsightFlow-0.10.76-osx-arm64-app.zip",
+          "size": 105646760,
+          "min_os": ""
+        },
+        {
+          "name": "InsightFlow-0.10.76-osx-arm64-app.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.76/InsightFlow-0.10.76-osx-arm64-app.zip.sha256",
+          "size": 104
+        },
+        {
+          "name": "InsightFlow-0.10.76-osx-arm64.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.76/InsightFlow-0.10.76-osx-arm64.dmg",
+          "size": 114749958
+        },
+        {
+          "name": "InsightFlow-0.10.76-osx-arm64.dmg.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.76/InsightFlow-0.10.76-osx-arm64.dmg.sha256",
+          "size": 100
         }
       ]
     },
