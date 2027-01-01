@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2027-01-01T05:29:55.841Z",
+  "generated_at": "2027-01-01T06:17:26.253Z",
   "releases": [
     {
       "tag_name": "kumodana-v1.8.10",
@@ -11,14 +11,9 @@
       "prerelease": false,
       "assets": [
         {
-          "name": "appcat-operations.json",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.10/appcat-operations.json",
-          "size": 1476
-        },
-        {
-          "name": "icon.png",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.10/icon.png",
-          "size": 69079
+          "name": "kumodana-1.8.10-macos-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.10/kumodana-1.8.10-macos-arm64.zip.sha256",
+          "size": 98
         },
         {
           "name": "kumodana-1.8.10-android-arm64.apk",
@@ -37,9 +32,44 @@
           "min_os": "15.0"
         },
         {
-          "name": "kumodana-1.8.10-macos-arm64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.10/kumodana-1.8.10-macos-arm64.zip.sha256",
-          "size": 98
+          "name": "icon.png",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.10/icon.png",
+          "size": 69079
+        },
+        {
+          "name": "appcat-operations.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.10/appcat-operations.json",
+          "size": 1476
+        }
+      ]
+    },
+    {
+      "tag_name": "fukatoi-v2.4.1",
+      "name": "Fukatoi 2.4.1（macOS）",
+      "published_at": "2027-01-01T06:16:41Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "Fukatoi-2.4.1-macos-arm64.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v2.4.1/Fukatoi-2.4.1-macos-arm64.dmg",
+          "size": 127404943
+        },
+        {
+          "name": "Fukatoi-2.4.1-macos-arm64.dmg.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v2.4.1/Fukatoi-2.4.1-macos-arm64.dmg.sha256",
+          "size": 96
+        },
+        {
+          "name": "Fukatoi-2.4.1-macos-arm64-app.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v2.4.1/Fukatoi-2.4.1-macos-arm64-app.zip.sha256",
+          "size": 100
+        },
+        {
+          "name": "Fukatoi-2.4.1-macos-arm64-app.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v2.4.1/Fukatoi-2.4.1-macos-arm64-app.zip",
+          "size": 117493250,
+          "min_os": "12.0"
         }
       ]
     },
@@ -51,11 +81,6 @@
       "prerelease": true,
       "assets": [
         {
-          "name": "Stask-2.1.7-macos-arm64.dmg",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.1.7/Stask-2.1.7-macos-arm64.dmg",
-          "size": 37406161
-        },
-        {
           "name": "Stask-2.1.7-macos-arm64.dmg.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.1.7/Stask-2.1.7-macos-arm64.dmg.sha256",
           "size": 94
@@ -65,6 +90,11 @@
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.1.7/Stask-2.1.7-macos-arm64.zip",
           "size": 33603798,
           "min_os": "26.0"
+        },
+        {
+          "name": "Stask-2.1.7-macos-arm64.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.1.7/Stask-2.1.7-macos-arm64.dmg",
+          "size": 37406161
         },
         {
           "name": "Stask-2.1.7-macos-arm64.zip.sha256",
@@ -81,14 +111,9 @@
       "prerelease": false,
       "assets": [
         {
-          "name": "xshare-0.5.0-android-arm64.apk",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/xshare-v0.5.0/xshare-0.5.0-android-arm64.apk",
-          "size": 15846834
-        },
-        {
-          "name": "xshare-0.5.0-android-arm64.apk.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/xshare-v0.5.0/xshare-0.5.0-android-arm64.apk.sha256",
-          "size": 97
+          "name": "xshare-0.5.0-macos-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/xshare-v0.5.0/xshare-0.5.0-macos-arm64.zip.sha256",
+          "size": 95
         },
         {
           "name": "xshare-0.5.0-macos-arm64.zip",
@@ -97,9 +122,14 @@
           "min_os": ""
         },
         {
-          "name": "xshare-0.5.0-macos-arm64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/xshare-v0.5.0/xshare-0.5.0-macos-arm64.zip.sha256",
-          "size": 95
+          "name": "xshare-0.5.0-android-arm64.apk",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/xshare-v0.5.0/xshare-0.5.0-android-arm64.apk",
+          "size": 15846834
+        },
+        {
+          "name": "xshare-0.5.0-android-arm64.apk.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/xshare-v0.5.0/xshare-0.5.0-android-arm64.apk.sha256",
+          "size": 97
         }
       ]
     },
@@ -111,9 +141,9 @@
       "prerelease": false,
       "assets": [
         {
-          "name": "Stask-1.46.0-android-arm64.apk",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v1.46.0/Stask-1.46.0-android-arm64.apk",
-          "size": 31760382
+          "name": "Stask-1.46.0-android.aab.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v1.46.0/Stask-1.46.0-android.aab.sha256",
+          "size": 91
         },
         {
           "name": "Stask-1.46.0-android-arm64.apk.sha256",
@@ -126,9 +156,9 @@
           "size": 77815443
         },
         {
-          "name": "Stask-1.46.0-android.aab.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v1.46.0/Stask-1.46.0-android.aab.sha256",
-          "size": 91
+          "name": "Stask-1.46.0-android-arm64.apk",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v1.46.0/Stask-1.46.0-android-arm64.apk",
+          "size": 31760382
         }
       ]
     },
@@ -145,14 +175,14 @@
           "size": 31694726
         },
         {
-          "name": "Stask-1.45.0-android-arm64.apk.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v1.45.0/Stask-1.45.0-android-arm64.apk.sha256",
-          "size": 97
-        },
-        {
           "name": "Stask-1.45.0-android.aab",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v1.45.0/Stask-1.45.0-android.aab",
           "size": 77759681
+        },
+        {
+          "name": "Stask-1.45.0-android-arm64.apk.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v1.45.0/Stask-1.45.0-android-arm64.apk.sha256",
+          "size": 97
         },
         {
           "name": "Stask-1.45.0-android.aab.sha256",
@@ -169,15 +199,15 @@
       "prerelease": false,
       "assets": [
         {
+          "name": "Orememo-0.0.7-windows-x64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/orememo-v0.0.7/Orememo-0.0.7-windows-x64.zip",
+          "size": 35413876
+        },
+        {
           "name": "Orememo-0.0.7-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/orememo-v0.0.7/Orememo-0.0.7-macos-arm64.zip",
           "size": 39731168,
           "min_os": ""
-        },
-        {
-          "name": "Orememo-0.0.7-macos-arm64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/orememo-v0.0.7/Orememo-0.0.7-macos-arm64.zip.sha256",
-          "size": 96
         },
         {
           "name": "Orememo-0.0.7-windows-arm64.zip",
@@ -185,14 +215,14 @@
           "size": 35279035
         },
         {
+          "name": "Orememo-0.0.7-macos-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/orememo-v0.0.7/Orememo-0.0.7-macos-arm64.zip.sha256",
+          "size": 96
+        },
+        {
           "name": "Orememo-0.0.7-windows-arm64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/orememo-v0.0.7/Orememo-0.0.7-windows-arm64.zip.sha256",
           "size": 98
-        },
-        {
-          "name": "Orememo-0.0.7-windows-x64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/orememo-v0.0.7/Orememo-0.0.7-windows-x64.zip",
-          "size": 35413876
         },
         {
           "name": "Orememo-0.0.7-windows-x64.zip.sha256",
@@ -209,25 +239,25 @@
       "prerelease": false,
       "assets": [
         {
+          "name": "OreCam-0.7.1.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/orecam-v0.7.1/OreCam-0.7.1.dmg",
+          "size": 29907451
+        },
+        {
           "name": "OreCam-0.7.1-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/orecam-v0.7.1/OreCam-0.7.1-macos-arm64.zip",
           "size": 26722769,
           "min_os": "13.0"
         },
         {
-          "name": "OreCam-0.7.1-macos-arm64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/orecam-v0.7.1/OreCam-0.7.1-macos-arm64.zip.sha256",
-          "size": 95
-        },
-        {
-          "name": "OreCam-0.7.1.dmg",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/orecam-v0.7.1/OreCam-0.7.1.dmg",
-          "size": 29907451
-        },
-        {
           "name": "OreCam-0.7.1.dmg.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/orecam-v0.7.1/OreCam-0.7.1.dmg.sha256",
           "size": 83
+        },
+        {
+          "name": "OreCam-0.7.1-macos-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/orecam-v0.7.1/OreCam-0.7.1-macos-arm64.zip.sha256",
+          "size": 95
         }
       ]
     },
@@ -239,15 +269,9 @@
       "prerelease": false,
       "assets": [
         {
-          "name": "OreCam-0.7.0-macos-arm64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/orecam-v0.7.0/OreCam-0.7.0-macos-arm64.zip",
-          "size": 26721857,
-          "min_os": "13.0"
-        },
-        {
-          "name": "OreCam-0.7.0-macos-arm64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/orecam-v0.7.0/OreCam-0.7.0-macos-arm64.zip.sha256",
-          "size": 95
+          "name": "OreCam-0.7.0.dmg.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/orecam-v0.7.0/OreCam-0.7.0.dmg.sha256",
+          "size": 83
         },
         {
           "name": "OreCam-0.7.0.dmg",
@@ -255,9 +279,15 @@
           "size": 29907525
         },
         {
-          "name": "OreCam-0.7.0.dmg.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/orecam-v0.7.0/OreCam-0.7.0.dmg.sha256",
-          "size": 83
+          "name": "OreCam-0.7.0-macos-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/orecam-v0.7.0/OreCam-0.7.0-macos-arm64.zip.sha256",
+          "size": 95
+        },
+        {
+          "name": "OreCam-0.7.0-macos-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/orecam-v0.7.0/OreCam-0.7.0-macos-arm64.zip",
+          "size": 26721857,
+          "min_os": "13.0"
         }
       ]
     },
@@ -269,9 +299,9 @@
       "prerelease": false,
       "assets": [
         {
-          "name": "appcat-operations.json",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.9/appcat-operations.json",
-          "size": 1475
+          "name": "kumodana-1.8.9-android-arm64.apk",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.9/kumodana-1.8.9-android-arm64.apk",
+          "size": 28747985
         },
         {
           "name": "icon.png",
@@ -279,14 +309,29 @@
           "size": 69079
         },
         {
-          "name": "kumodana-1.8.9-android-arm64.apk",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.9/kumodana-1.8.9-android-arm64.apk",
-          "size": 28747985
-        },
-        {
           "name": "kumodana-1.8.9-android-arm64.apk.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.9/kumodana-1.8.9-android-arm64.apk.sha256",
           "size": 99
+        },
+        {
+          "name": "kumodana-1.8.9-windows-x64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.9/kumodana-1.8.9-windows-x64.zip.sha256",
+          "size": 97
+        },
+        {
+          "name": "kumodana-1.8.9-windows-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.9/kumodana-1.8.9-windows-arm64.zip.sha256",
+          "size": 99
+        },
+        {
+          "name": "kumodana-1.8.9-windows-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.9/kumodana-1.8.9-windows-arm64.zip",
+          "size": 64441465
+        },
+        {
+          "name": "kumodana-1.8.9-windows-x64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.9/kumodana-1.8.9-windows-x64.zip",
+          "size": 69363783
         },
         {
           "name": "kumodana-1.8.9-macos-arm64.zip",
@@ -300,24 +345,9 @@
           "size": 97
         },
         {
-          "name": "kumodana-1.8.9-windows-arm64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.9/kumodana-1.8.9-windows-arm64.zip",
-          "size": 64441465
-        },
-        {
-          "name": "kumodana-1.8.9-windows-arm64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.9/kumodana-1.8.9-windows-arm64.zip.sha256",
-          "size": 99
-        },
-        {
-          "name": "kumodana-1.8.9-windows-x64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.9/kumodana-1.8.9-windows-x64.zip",
-          "size": 69363783
-        },
-        {
-          "name": "kumodana-1.8.9-windows-x64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.9/kumodana-1.8.9-windows-x64.zip.sha256",
-          "size": 97
+          "name": "appcat-operations.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.9/appcat-operations.json",
+          "size": 1475
         }
       ]
     },
@@ -329,14 +359,14 @@
       "prerelease": false,
       "assets": [
         {
-          "name": "icon.png",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.6/icon.png",
-          "size": 69079
-        },
-        {
           "name": "kumodana-1.8.6-android-arm64.apk",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.6/kumodana-1.8.6-android-arm64.apk",
           "size": 28747933
+        },
+        {
+          "name": "icon.png",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.6/icon.png",
+          "size": 69079
         },
         {
           "name": "kumodana-1.8.6-android-arm64.apk.sha256",
@@ -353,14 +383,14 @@
       "prerelease": false,
       "assets": [
         {
-          "name": "appcat-operations.json",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.5/appcat-operations.json",
-          "size": 1519
+          "name": "kumodana-1.8.5-windows-x64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.5/kumodana-1.8.5-windows-x64.zip.sha256",
+          "size": 97
         },
         {
-          "name": "icon.png",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.5/icon.png",
-          "size": 69079
+          "name": "kumodana-1.8.5-windows-x64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.5/kumodana-1.8.5-windows-x64.zip",
+          "size": 71458657
         },
         {
           "name": "kumodana-1.8.5-windows-arm64.zip",
@@ -373,14 +403,14 @@
           "size": 99
         },
         {
-          "name": "kumodana-1.8.5-windows-x64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.5/kumodana-1.8.5-windows-x64.zip",
-          "size": 71458657
+          "name": "icon.png",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.5/icon.png",
+          "size": 69079
         },
         {
-          "name": "kumodana-1.8.5-windows-x64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.5/kumodana-1.8.5-windows-x64.zip.sha256",
-          "size": 97
+          "name": "appcat-operations.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.5/appcat-operations.json",
+          "size": 1519
         }
       ]
     },
@@ -391,6 +421,11 @@
       "draft": false,
       "prerelease": false,
       "assets": [
+        {
+          "name": "kumodana-1.8.4-macos-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.4/kumodana-1.8.4-macos-arm64.zip.sha256",
+          "size": 97
+        },
         {
           "name": "appcat-operations.json",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.4/appcat-operations.json",
@@ -406,11 +441,6 @@
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.4/kumodana-1.8.4-macos-arm64.zip",
           "size": 6759276,
           "min_os": "15.0"
-        },
-        {
-          "name": "kumodana-1.8.4-macos-arm64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.4/kumodana-1.8.4-macos-arm64.zip.sha256",
-          "size": 97
         }
       ]
     },
@@ -422,24 +452,24 @@
       "prerelease": false,
       "assets": [
         {
-          "name": "appcat-backup-v1.json",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v1.10.3/appcat-backup-v1.json",
-          "size": 78
-        },
-        {
           "name": "Fukatoi-1.10.3-android-universal.apk",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v1.10.3/Fukatoi-1.10.3-android-universal.apk",
           "size": 72148182
         },
         {
-          "name": "Fukatoi-1.10.3-android-universal.apk.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v1.10.3/Fukatoi-1.10.3-android-universal.apk.sha256",
-          "size": 103
-        },
-        {
           "name": "icon.png",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v1.10.3/icon.png",
           "size": 14496
+        },
+        {
+          "name": "appcat-backup-v1.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v1.10.3/appcat-backup-v1.json",
+          "size": 78
+        },
+        {
+          "name": "Fukatoi-1.10.3-android-universal.apk.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v1.10.3/Fukatoi-1.10.3-android-universal.apk.sha256",
+          "size": 103
         }
       ]
     },
@@ -451,9 +481,14 @@
       "prerelease": false,
       "assets": [
         {
-          "name": "appcat-operations.json",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.15.0/appcat-operations.json",
-          "size": 558
+          "name": "DiskSpaceGuard-1.15.0-macos-arm64-app.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.15.0/DiskSpaceGuard-1.15.0-macos-arm64-app.zip.sha256",
+          "size": 108
+        },
+        {
+          "name": "DiskSpaceGuard-1.15.0-macos-x64-app.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.15.0/DiskSpaceGuard-1.15.0-macos-x64-app.zip.sha256",
+          "size": 106
         },
         {
           "name": "DiskSpaceGuard-1.15.0-macos-arm64-app.zip",
@@ -462,20 +497,15 @@
           "min_os": "14.0"
         },
         {
-          "name": "DiskSpaceGuard-1.15.0-macos-arm64-app.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.15.0/DiskSpaceGuard-1.15.0-macos-arm64-app.zip.sha256",
-          "size": 108
-        },
-        {
           "name": "DiskSpaceGuard-1.15.0-macos-x64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.15.0/DiskSpaceGuard-1.15.0-macos-x64-app.zip",
           "size": 33564007,
           "min_os": "14.0"
         },
         {
-          "name": "DiskSpaceGuard-1.15.0-macos-x64-app.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.15.0/DiskSpaceGuard-1.15.0-macos-x64-app.zip.sha256",
-          "size": 106
+          "name": "appcat-operations.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.15.0/appcat-operations.json",
+          "size": 558
         }
       ]
     },
@@ -487,20 +517,9 @@
       "prerelease": false,
       "assets": [
         {
-          "name": "appcat-operations.json",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.14.1/appcat-operations.json",
-          "size": 558
-        },
-        {
-          "name": "DiskSpaceGuard-1.14.1-macos-arm64-app.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.14.1/DiskSpaceGuard-1.14.1-macos-arm64-app.zip",
-          "size": 31111125,
-          "min_os": "14.0"
-        },
-        {
-          "name": "DiskSpaceGuard-1.14.1-macos-arm64-app.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.14.1/DiskSpaceGuard-1.14.1-macos-arm64-app.zip.sha256",
-          "size": 108
+          "name": "DiskSpaceGuard-1.14.1-macos-x64-app.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.14.1/DiskSpaceGuard-1.14.1-macos-x64-app.zip.sha256",
+          "size": 106
         },
         {
           "name": "DiskSpaceGuard-1.14.1-macos-x64-app.zip",
@@ -509,9 +528,20 @@
           "min_os": "14.0"
         },
         {
-          "name": "DiskSpaceGuard-1.14.1-macos-x64-app.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.14.1/DiskSpaceGuard-1.14.1-macos-x64-app.zip.sha256",
-          "size": 106
+          "name": "DiskSpaceGuard-1.14.1-macos-arm64-app.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.14.1/DiskSpaceGuard-1.14.1-macos-arm64-app.zip",
+          "size": 31111125,
+          "min_os": "14.0"
+        },
+        {
+          "name": "appcat-operations.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.14.1/appcat-operations.json",
+          "size": 558
+        },
+        {
+          "name": "DiskSpaceGuard-1.14.1-macos-arm64-app.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.14.1/DiskSpaceGuard-1.14.1-macos-arm64-app.zip.sha256",
+          "size": 108
         }
       ]
     },
@@ -523,14 +553,9 @@
       "prerelease": false,
       "assets": [
         {
-          "name": "appcat-operations.json",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.14.0/appcat-operations.json",
-          "size": 558
-        },
-        {
-          "name": "DiskSpaceGuard-1.14.0-macos-arm64-app.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.14.0/DiskSpaceGuard-1.14.0-macos-arm64-app.zip",
-          "size": 31110740,
+          "name": "DiskSpaceGuard-1.14.0-macos-x64-app.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.14.0/DiskSpaceGuard-1.14.0-macos-x64-app.zip",
+          "size": 33473806,
           "min_os": "14.0"
         },
         {
@@ -539,10 +564,15 @@
           "size": 108
         },
         {
-          "name": "DiskSpaceGuard-1.14.0-macos-x64-app.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.14.0/DiskSpaceGuard-1.14.0-macos-x64-app.zip",
-          "size": 33473806,
+          "name": "DiskSpaceGuard-1.14.0-macos-arm64-app.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.14.0/DiskSpaceGuard-1.14.0-macos-arm64-app.zip",
+          "size": 31110740,
           "min_os": "14.0"
+        },
+        {
+          "name": "appcat-operations.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.14.0/appcat-operations.json",
+          "size": 558
         },
         {
           "name": "DiskSpaceGuard-1.14.0-macos-x64-app.zip.sha256",
@@ -559,15 +589,26 @@
       "prerelease": false,
       "assets": [
         {
+          "name": "appcat-0.4.50-darwin-amd64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.50/appcat-0.4.50-darwin-amd64.zip.sha256",
+          "size": 97
+        },
+        {
           "name": "appcat-0.4.50-darwin-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.50/appcat-0.4.50-darwin-amd64.zip",
           "size": 6162317,
           "min_os": ""
         },
         {
-          "name": "appcat-0.4.50-darwin-amd64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.50/appcat-0.4.50-darwin-amd64.zip.sha256",
+          "name": "appcat-0.4.50-darwin-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.50/appcat-0.4.50-darwin-arm64.zip.sha256",
           "size": 97
+        },
+        {
+          "name": "AppCat-0.4.50-macos-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.50/AppCat-0.4.50-macos-arm64.zip",
+          "size": 32720258,
+          "min_os": "13.0"
         },
         {
           "name": "appcat-0.4.50-darwin-arm64.zip",
@@ -576,9 +617,9 @@
           "min_os": ""
         },
         {
-          "name": "appcat-0.4.50-darwin-arm64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.50/appcat-0.4.50-darwin-arm64.zip.sha256",
-          "size": 97
+          "name": "AppCat-0.4.50-macos-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.50/AppCat-0.4.50-macos-arm64.zip.sha256",
+          "size": 96
         },
         {
           "name": "AppCat-0.4.50-macos-amd64.zip",
@@ -589,17 +630,6 @@
         {
           "name": "AppCat-0.4.50-macos-amd64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.50/AppCat-0.4.50-macos-amd64.zip.sha256",
-          "size": 96
-        },
-        {
-          "name": "AppCat-0.4.50-macos-arm64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.50/AppCat-0.4.50-macos-arm64.zip",
-          "size": 32720258,
-          "min_os": "13.0"
-        },
-        {
-          "name": "AppCat-0.4.50-macos-arm64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.50/AppCat-0.4.50-macos-arm64.zip.sha256",
           "size": 96
         }
       ]
@@ -612,16 +642,6 @@
       "prerelease": true,
       "assets": [
         {
-          "name": "Stask-2.1.6-macos-arm64.dmg",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.1.6/Stask-2.1.6-macos-arm64.dmg",
-          "size": 37412249
-        },
-        {
-          "name": "Stask-2.1.6-macos-arm64.dmg.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.1.6/Stask-2.1.6-macos-arm64.dmg.sha256",
-          "size": 94
-        },
-        {
           "name": "Stask-2.1.6-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.1.6/Stask-2.1.6-macos-arm64.zip",
           "size": 33603319,
@@ -630,6 +650,16 @@
         {
           "name": "Stask-2.1.6-macos-arm64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.1.6/Stask-2.1.6-macos-arm64.zip.sha256",
+          "size": 94
+        },
+        {
+          "name": "Stask-2.1.6-macos-arm64.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.1.6/Stask-2.1.6-macos-arm64.dmg",
+          "size": 37412249
+        },
+        {
+          "name": "Stask-2.1.6-macos-arm64.dmg.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.1.6/Stask-2.1.6-macos-arm64.dmg.sha256",
           "size": 94
         }
       ]
@@ -642,13 +672,8 @@
       "prerelease": true,
       "assets": [
         {
-          "name": "Stask-2.1.5-macos-arm64.dmg",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.1.5/Stask-2.1.5-macos-arm64.dmg",
-          "size": 37364948
-        },
-        {
-          "name": "Stask-2.1.5-macos-arm64.dmg.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.1.5/Stask-2.1.5-macos-arm64.dmg.sha256",
+          "name": "Stask-2.1.5-macos-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.1.5/Stask-2.1.5-macos-arm64.zip.sha256",
           "size": 94
         },
         {
@@ -658,8 +683,13 @@
           "min_os": "26.0"
         },
         {
-          "name": "Stask-2.1.5-macos-arm64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.1.5/Stask-2.1.5-macos-arm64.zip.sha256",
+          "name": "Stask-2.1.5-macos-arm64.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.1.5/Stask-2.1.5-macos-arm64.dmg",
+          "size": 37364948
+        },
+        {
+          "name": "Stask-2.1.5-macos-arm64.dmg.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.1.5/Stask-2.1.5-macos-arm64.dmg.sha256",
           "size": 94
         }
       ]
@@ -672,24 +702,24 @@
       "prerelease": false,
       "assets": [
         {
-          "name": "Stask-1.44.0-android-arm64.apk",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v1.44.0/Stask-1.44.0-android-arm64.apk",
-          "size": 31694514
-        },
-        {
-          "name": "Stask-1.44.0-android-arm64.apk.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v1.44.0/Stask-1.44.0-android-arm64.apk.sha256",
-          "size": 97
-        },
-        {
           "name": "Stask-1.44.0-android.aab",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v1.44.0/Stask-1.44.0-android.aab",
           "size": 77695175
         },
         {
+          "name": "Stask-1.44.0-android-arm64.apk",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v1.44.0/Stask-1.44.0-android-arm64.apk",
+          "size": 31694514
+        },
+        {
           "name": "Stask-1.44.0-android.aab.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v1.44.0/Stask-1.44.0-android.aab.sha256",
           "size": 91
+        },
+        {
+          "name": "Stask-1.44.0-android-arm64.apk.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v1.44.0/Stask-1.44.0-android-arm64.apk.sha256",
+          "size": 97
         }
       ]
     },
@@ -701,15 +731,20 @@
       "prerelease": false,
       "assets": [
         {
+          "name": "Orememo-0.0.6-macos-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/orememo-v0.0.6/Orememo-0.0.6-macos-arm64.zip.sha256",
+          "size": 96
+        },
+        {
           "name": "Orememo-0.0.6-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/orememo-v0.0.6/Orememo-0.0.6-macos-arm64.zip",
           "size": 39727569,
           "min_os": ""
         },
         {
-          "name": "Orememo-0.0.6-macos-arm64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/orememo-v0.0.6/Orememo-0.0.6-macos-arm64.zip.sha256",
-          "size": 96
+          "name": "Orememo-0.0.6-windows-x64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/orememo-v0.0.6/Orememo-0.0.6-windows-x64.zip",
+          "size": 35405535
         },
         {
           "name": "Orememo-0.0.6-windows-arm64.zip",
@@ -720,11 +755,6 @@
           "name": "Orememo-0.0.6-windows-arm64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/orememo-v0.0.6/Orememo-0.0.6-windows-arm64.zip.sha256",
           "size": 98
-        },
-        {
-          "name": "Orememo-0.0.6-windows-x64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/orememo-v0.0.6/Orememo-0.0.6-windows-x64.zip",
-          "size": 35405535
         },
         {
           "name": "Orememo-0.0.6-windows-x64.zip.sha256",
@@ -741,19 +771,9 @@
       "prerelease": false,
       "assets": [
         {
-          "name": "appcat-operations.json",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.3/appcat-operations.json",
-          "size": 1461
-        },
-        {
-          "name": "icon.png",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.3/icon.png",
-          "size": 69079
-        },
-        {
-          "name": "kumodana-1.8.3-windows-arm64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.3/kumodana-1.8.3-windows-arm64.zip",
-          "size": 66210400
+          "name": "kumodana-1.8.3-windows-x64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.3/kumodana-1.8.3-windows-x64.zip.sha256",
+          "size": 97
         },
         {
           "name": "kumodana-1.8.3-windows-arm64.zip.sha256",
@@ -766,9 +786,19 @@
           "size": 71456088
         },
         {
-          "name": "kumodana-1.8.3-windows-x64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.3/kumodana-1.8.3-windows-x64.zip.sha256",
-          "size": 97
+          "name": "kumodana-1.8.3-windows-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.3/kumodana-1.8.3-windows-arm64.zip",
+          "size": 66210400
+        },
+        {
+          "name": "appcat-operations.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.3/appcat-operations.json",
+          "size": 1461
+        },
+        {
+          "name": "icon.png",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.3/icon.png",
+          "size": 69079
         }
       ]
     },
@@ -780,24 +810,24 @@
       "prerelease": false,
       "assets": [
         {
-          "name": "appcat-operations.json",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.1/appcat-operations.json",
-          "size": 1399
-        },
-        {
           "name": "icon.png",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.1/icon.png",
           "size": 69079
         },
         {
-          "name": "kumodana-1.8.1-windows-arm64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.1/kumodana-1.8.1-windows-arm64.zip",
-          "size": 65426859
+          "name": "appcat-operations.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.1/appcat-operations.json",
+          "size": 1399
         },
         {
           "name": "kumodana-1.8.1-windows-arm64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.1/kumodana-1.8.1-windows-arm64.zip.sha256",
           "size": 99
+        },
+        {
+          "name": "kumodana-1.8.1-windows-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.1/kumodana-1.8.1-windows-arm64.zip",
+          "size": 65426859
         },
         {
           "name": "kumodana-1.8.1-windows-x64.zip",
@@ -819,9 +849,9 @@
       "prerelease": false,
       "assets": [
         {
-          "name": "appcat-operations.json",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.13.0/appcat-operations.json",
-          "size": 558
+          "name": "DiskSpaceGuard-1.13.0-macos-x64-app.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.13.0/DiskSpaceGuard-1.13.0-macos-x64-app.zip.sha256",
+          "size": 106
         },
         {
           "name": "DiskSpaceGuard-1.13.0-macos-arm64-app.zip",
@@ -830,20 +860,20 @@
           "min_os": "14.0"
         },
         {
-          "name": "DiskSpaceGuard-1.13.0-macos-arm64-app.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.13.0/DiskSpaceGuard-1.13.0-macos-arm64-app.zip.sha256",
-          "size": 108
-        },
-        {
           "name": "DiskSpaceGuard-1.13.0-macos-x64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.13.0/DiskSpaceGuard-1.13.0-macos-x64-app.zip",
           "size": 33416572,
           "min_os": "14.0"
         },
         {
-          "name": "DiskSpaceGuard-1.13.0-macos-x64-app.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.13.0/DiskSpaceGuard-1.13.0-macos-x64-app.zip.sha256",
-          "size": 106
+          "name": "appcat-operations.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.13.0/appcat-operations.json",
+          "size": 558
+        },
+        {
+          "name": "DiskSpaceGuard-1.13.0-macos-arm64-app.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.13.0/DiskSpaceGuard-1.13.0-macos-arm64-app.zip.sha256",
+          "size": 108
         }
       ]
     },
@@ -855,20 +885,20 @@
       "prerelease": false,
       "assets": [
         {
-          "name": "appcat-operations.json",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.12.0/appcat-operations.json",
-          "size": 558
-        },
-        {
           "name": "DiskSpaceGuard-1.12.0-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.12.0/DiskSpaceGuard-1.12.0-macos-arm64-app.zip",
           "size": 30942538,
           "min_os": "14.0"
         },
         {
-          "name": "DiskSpaceGuard-1.12.0-macos-arm64-app.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.12.0/DiskSpaceGuard-1.12.0-macos-arm64-app.zip.sha256",
-          "size": 108
+          "name": "appcat-operations.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.12.0/appcat-operations.json",
+          "size": 558
+        },
+        {
+          "name": "DiskSpaceGuard-1.12.0-macos-x64-app.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.12.0/DiskSpaceGuard-1.12.0-macos-x64-app.zip.sha256",
+          "size": 106
         },
         {
           "name": "DiskSpaceGuard-1.12.0-macos-x64-app.zip",
@@ -877,9 +907,9 @@
           "min_os": "14.0"
         },
         {
-          "name": "DiskSpaceGuard-1.12.0-macos-x64-app.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.12.0/DiskSpaceGuard-1.12.0-macos-x64-app.zip.sha256",
-          "size": 106
+          "name": "DiskSpaceGuard-1.12.0-macos-arm64-app.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.12.0/DiskSpaceGuard-1.12.0-macos-arm64-app.zip.sha256",
+          "size": 108
         }
       ]
     },
@@ -896,12 +926,6 @@
           "size": 558
         },
         {
-          "name": "DiskSpaceGuard-1.11.1-macos-arm64-app.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.11.1/DiskSpaceGuard-1.11.1-macos-arm64-app.zip",
-          "size": 30846558,
-          "min_os": "14.0"
-        },
-        {
           "name": "DiskSpaceGuard-1.11.1-macos-arm64-app.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.11.1/DiskSpaceGuard-1.11.1-macos-arm64-app.zip.sha256",
           "size": 108
@@ -916,6 +940,12 @@
           "name": "DiskSpaceGuard-1.11.1-macos-x64-app.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.11.1/DiskSpaceGuard-1.11.1-macos-x64-app.zip.sha256",
           "size": 106
+        },
+        {
+          "name": "DiskSpaceGuard-1.11.1-macos-arm64-app.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.11.1/DiskSpaceGuard-1.11.1-macos-arm64-app.zip",
+          "size": 30846558,
+          "min_os": "14.0"
         }
       ]
     },
@@ -932,15 +962,9 @@
           "size": 558
         },
         {
-          "name": "DiskSpaceGuard-1.11.0-macos-arm64-app.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.11.0/DiskSpaceGuard-1.11.0-macos-arm64-app.zip",
-          "size": 30845605,
-          "min_os": "14.0"
-        },
-        {
-          "name": "DiskSpaceGuard-1.11.0-macos-arm64-app.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.11.0/DiskSpaceGuard-1.11.0-macos-arm64-app.zip.sha256",
-          "size": 108
+          "name": "DiskSpaceGuard-1.11.0-macos-x64-app.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.11.0/DiskSpaceGuard-1.11.0-macos-x64-app.zip.sha256",
+          "size": 106
         },
         {
           "name": "DiskSpaceGuard-1.11.0-macos-x64-app.zip",
@@ -949,9 +973,15 @@
           "min_os": "14.0"
         },
         {
-          "name": "DiskSpaceGuard-1.11.0-macos-x64-app.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.11.0/DiskSpaceGuard-1.11.0-macos-x64-app.zip.sha256",
-          "size": 106
+          "name": "DiskSpaceGuard-1.11.0-macos-arm64-app.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.11.0/DiskSpaceGuard-1.11.0-macos-arm64-app.zip.sha256",
+          "size": 108
+        },
+        {
+          "name": "DiskSpaceGuard-1.11.0-macos-arm64-app.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.11.0/DiskSpaceGuard-1.11.0-macos-arm64-app.zip",
+          "size": 30845605,
+          "min_os": "14.0"
         }
       ]
     },
@@ -992,9 +1022,9 @@
       "prerelease": true,
       "assets": [
         {
-          "name": "Stask-2.1.4-macos-arm64.dmg",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.1.4/Stask-2.1.4-macos-arm64.dmg",
-          "size": 37180162
+          "name": "Stask-2.1.4-macos-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.1.4/Stask-2.1.4-macos-arm64.zip.sha256",
+          "size": 94
         },
         {
           "name": "Stask-2.1.4-macos-arm64.dmg.sha256",
@@ -1002,15 +1032,15 @@
           "size": 94
         },
         {
+          "name": "Stask-2.1.4-macos-arm64.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.1.4/Stask-2.1.4-macos-arm64.dmg",
+          "size": 37180162
+        },
+        {
           "name": "Stask-2.1.4-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.1.4/Stask-2.1.4-macos-arm64.zip",
           "size": 33403969,
           "min_os": "26.0"
-        },
-        {
-          "name": "Stask-2.1.4-macos-arm64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.1.4/Stask-2.1.4-macos-arm64.zip.sha256",
-          "size": 94
         },
         {
           "name": "Stask-2.1.4-windows-x64-setup.exe",
@@ -1023,14 +1053,14 @@
           "size": 101
         },
         {
-          "name": "Stask-2.1.4-windows-x64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.1.4/Stask-2.1.4-windows-x64.zip",
-          "size": 44595565
-        },
-        {
           "name": "Stask-2.1.4-windows-x64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.1.4/Stask-2.1.4-windows-x64.zip.sha256",
           "size": 95
+        },
+        {
+          "name": "Stask-2.1.4-windows-x64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.1.4/Stask-2.1.4-windows-x64.zip",
+          "size": 44595565
         }
       ]
     },
@@ -1042,14 +1072,14 @@
       "prerelease": false,
       "assets": [
         {
-          "name": "Stask-1.43.0-android-arm64.apk",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v1.43.0/Stask-1.43.0-android-arm64.apk",
-          "size": 31689828
-        },
-        {
           "name": "Stask-1.43.0-android-arm64.apk.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v1.43.0/Stask-1.43.0-android-arm64.apk.sha256",
           "size": 97
+        },
+        {
+          "name": "Stask-1.43.0-android-arm64.apk",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v1.43.0/Stask-1.43.0-android-arm64.apk",
+          "size": 31689828
         },
         {
           "name": "Stask-1.43.0-android.aab",
@@ -1076,11 +1106,6 @@
           "size": 31689828
         },
         {
-          "name": "Stask-1.42.0-android-arm64.apk.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v1.42.0/Stask-1.42.0-android-arm64.apk.sha256",
-          "size": 97
-        },
-        {
           "name": "Stask-1.42.0-android.aab",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v1.42.0/Stask-1.42.0-android.aab",
           "size": 77634368
@@ -1089,6 +1114,11 @@
           "name": "Stask-1.42.0-android.aab.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v1.42.0/Stask-1.42.0-android.aab.sha256",
           "size": 91
+        },
+        {
+          "name": "Stask-1.42.0-android-arm64.apk.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v1.42.0/Stask-1.42.0-android-arm64.apk.sha256",
+          "size": 97
         }
       ]
     },
@@ -1100,10 +1130,9 @@
       "prerelease": false,
       "assets": [
         {
-          "name": "Orememo-0.0.5-macos-arm64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/orememo-v0.0.5/Orememo-0.0.5-macos-arm64.zip",
-          "size": 39688748,
-          "min_os": ""
+          "name": "Orememo-0.0.5-windows-x64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/orememo-v0.0.5/Orememo-0.0.5-windows-x64.zip",
+          "size": 35377118
         },
         {
           "name": "Orememo-0.0.5-macos-arm64.zip.sha256",
@@ -1111,19 +1140,20 @@
           "size": 96
         },
         {
-          "name": "Orememo-0.0.5-windows-arm64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/orememo-v0.0.5/Orememo-0.0.5-windows-arm64.zip",
-          "size": 35237920
-        },
-        {
           "name": "Orememo-0.0.5-windows-arm64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/orememo-v0.0.5/Orememo-0.0.5-windows-arm64.zip.sha256",
           "size": 98
         },
         {
-          "name": "Orememo-0.0.5-windows-x64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/orememo-v0.0.5/Orememo-0.0.5-windows-x64.zip",
-          "size": 35377118
+          "name": "Orememo-0.0.5-macos-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/orememo-v0.0.5/Orememo-0.0.5-macos-arm64.zip",
+          "size": 39688748,
+          "min_os": ""
+        },
+        {
+          "name": "Orememo-0.0.5-windows-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/orememo-v0.0.5/Orememo-0.0.5-windows-arm64.zip",
+          "size": 35237920
         },
         {
           "name": "Orememo-0.0.5-windows-x64.zip.sha256",
@@ -1140,22 +1170,6 @@
       "prerelease": false,
       "assets": [
         {
-          "name": "Orememo-0.0.4-macos-arm64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/orememo-v0.0.4/Orememo-0.0.4-macos-arm64.zip",
-          "size": 38005309,
-          "min_os": ""
-        },
-        {
-          "name": "Orememo-0.0.4-macos-arm64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/orememo-v0.0.4/Orememo-0.0.4-macos-arm64.zip.sha256",
-          "size": 96
-        },
-        {
-          "name": "Orememo-0.0.4-windows-arm64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/orememo-v0.0.4/Orememo-0.0.4-windows-arm64.zip",
-          "size": 33563019
-        },
-        {
           "name": "Orememo-0.0.4-windows-arm64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/orememo-v0.0.4/Orememo-0.0.4-windows-arm64.zip.sha256",
           "size": 98
@@ -1164,6 +1178,22 @@
           "name": "Orememo-0.0.4-windows-x64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/orememo-v0.0.4/Orememo-0.0.4-windows-x64.zip",
           "size": 33698738
+        },
+        {
+          "name": "Orememo-0.0.4-windows-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/orememo-v0.0.4/Orememo-0.0.4-windows-arm64.zip",
+          "size": 33563019
+        },
+        {
+          "name": "Orememo-0.0.4-macos-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/orememo-v0.0.4/Orememo-0.0.4-macos-arm64.zip.sha256",
+          "size": 96
+        },
+        {
+          "name": "Orememo-0.0.4-macos-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/orememo-v0.0.4/Orememo-0.0.4-macos-arm64.zip",
+          "size": 38005309,
+          "min_os": ""
         },
         {
           "name": "Orememo-0.0.4-windows-x64.zip.sha256",
@@ -1186,9 +1216,9 @@
           "min_os": ""
         },
         {
-          "name": "Orememo-0.0.3-macos-arm64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/orememo-v0.0.3/Orememo-0.0.3-macos-arm64.zip.sha256",
-          "size": 96
+          "name": "Orememo-0.0.3-windows-x64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/orememo-v0.0.3/Orememo-0.0.3-windows-x64.zip",
+          "size": 33573954
         },
         {
           "name": "Orememo-0.0.3-windows-arm64.zip",
@@ -1196,14 +1226,14 @@
           "size": 33447468
         },
         {
+          "name": "Orememo-0.0.3-macos-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/orememo-v0.0.3/Orememo-0.0.3-macos-arm64.zip.sha256",
+          "size": 96
+        },
+        {
           "name": "Orememo-0.0.3-windows-arm64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/orememo-v0.0.3/Orememo-0.0.3-windows-arm64.zip.sha256",
           "size": 98
-        },
-        {
-          "name": "Orememo-0.0.3-windows-x64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/orememo-v0.0.3/Orememo-0.0.3-windows-x64.zip",
-          "size": 33573954
         },
         {
           "name": "Orememo-0.0.3-windows-x64.zip.sha256",
@@ -1220,6 +1250,16 @@
       "prerelease": false,
       "assets": [
         {
+          "name": "Orememo-0.0.2-windows-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/orememo-v0.0.2/Orememo-0.0.2-windows-arm64.zip",
+          "size": 33429394
+        },
+        {
+          "name": "Orememo-0.0.2-windows-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/orememo-v0.0.2/Orememo-0.0.2-windows-arm64.zip.sha256",
+          "size": 98
+        },
+        {
           "name": "Orememo-0.0.2-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/orememo-v0.0.2/Orememo-0.0.2-macos-arm64.zip",
           "size": 37799550,
@@ -1229,16 +1269,6 @@
           "name": "Orememo-0.0.2-macos-arm64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/orememo-v0.0.2/Orememo-0.0.2-macos-arm64.zip.sha256",
           "size": 96
-        },
-        {
-          "name": "Orememo-0.0.2-windows-arm64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/orememo-v0.0.2/Orememo-0.0.2-windows-arm64.zip",
-          "size": 33429394
-        },
-        {
-          "name": "Orememo-0.0.2-windows-arm64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/orememo-v0.0.2/Orememo-0.0.2-windows-arm64.zip.sha256",
-          "size": 98
         },
         {
           "name": "Orememo-0.0.2-windows-x64.zip",
@@ -1260,16 +1290,6 @@
       "prerelease": false,
       "assets": [
         {
-          "name": "appcat-operations.json",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.0/appcat-operations.json",
-          "size": 886
-        },
-        {
-          "name": "icon.png",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.0/icon.png",
-          "size": 69079
-        },
-        {
           "name": "kumodana-1.8.0-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.0/kumodana-1.8.0-macos-arm64.zip",
           "size": 6736941,
@@ -1279,6 +1299,16 @@
           "name": "kumodana-1.8.0-macos-arm64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.0/kumodana-1.8.0-macos-arm64.zip.sha256",
           "size": 97
+        },
+        {
+          "name": "appcat-operations.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.0/appcat-operations.json",
+          "size": 886
+        },
+        {
+          "name": "icon.png",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.0/icon.png",
+          "size": 69079
         }
       ]
     },
@@ -1290,24 +1320,24 @@
       "prerelease": false,
       "assets": [
         {
-          "name": "appcat-backup-v1.json",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v1.10.2/appcat-backup-v1.json",
-          "size": 78
-        },
-        {
           "name": "Fukatoi-1.10.2-android-universal.apk",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v1.10.2/Fukatoi-1.10.2-android-universal.apk",
           "size": 72131798
         },
         {
-          "name": "Fukatoi-1.10.2-android-universal.apk.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v1.10.2/Fukatoi-1.10.2-android-universal.apk.sha256",
-          "size": 103
-        },
-        {
           "name": "icon.png",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v1.10.2/icon.png",
           "size": 14496
+        },
+        {
+          "name": "appcat-backup-v1.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v1.10.2/appcat-backup-v1.json",
+          "size": 78
+        },
+        {
+          "name": "Fukatoi-1.10.2-android-universal.apk.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v1.10.2/Fukatoi-1.10.2-android-universal.apk.sha256",
+          "size": 103
         }
       ]
     },
@@ -1318,6 +1348,11 @@
       "draft": false,
       "prerelease": false,
       "assets": [
+        {
+          "name": "icon.png",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/coffeelog-v1.1.0/icon.png",
+          "size": 5276
+        },
         {
           "name": "appcat-backup-v1.json",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/coffeelog-v1.1.0/appcat-backup-v1.json",
@@ -1332,11 +1367,6 @@
           "name": "CoffeeLog-1.1.0-android-universal.apk.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/coffeelog-v1.1.0/CoffeeLog-1.1.0-android-universal.apk.sha256",
           "size": 104
-        },
-        {
-          "name": "icon.png",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/coffeelog-v1.1.0/icon.png",
-          "size": 5276
         }
       ]
     },
@@ -1353,6 +1383,11 @@
           "size": 37195187
         },
         {
+          "name": "Stask-2.1.3-macos-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.1.3/Stask-2.1.3-macos-arm64.zip.sha256",
+          "size": 94
+        },
+        {
           "name": "Stask-2.1.3-macos-arm64.dmg.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.1.3/Stask-2.1.3-macos-arm64.dmg.sha256",
           "size": 94
@@ -1364,9 +1399,9 @@
           "min_os": "26.0"
         },
         {
-          "name": "Stask-2.1.3-macos-arm64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.1.3/Stask-2.1.3-macos-arm64.zip.sha256",
-          "size": 94
+          "name": "Stask-2.1.3-windows-x64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.1.3/Stask-2.1.3-windows-x64.zip",
+          "size": 44592765
         },
         {
           "name": "Stask-2.1.3-windows-x64-setup.exe",
@@ -1377,11 +1412,6 @@
           "name": "Stask-2.1.3-windows-x64-setup.exe.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.1.3/Stask-2.1.3-windows-x64-setup.exe.sha256",
           "size": 101
-        },
-        {
-          "name": "Stask-2.1.3-windows-x64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.1.3/Stask-2.1.3-windows-x64.zip",
-          "size": 44592765
         },
         {
           "name": "Stask-2.1.3-windows-x64.zip.sha256",
@@ -1398,14 +1428,14 @@
       "prerelease": true,
       "assets": [
         {
+          "name": "Stask-2.1.2-windows-x64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.1.2/Stask-2.1.2-windows-x64.zip",
+          "size": 44588980
+        },
+        {
           "name": "BUILD-INFO.json",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.1.2/BUILD-INFO.json",
           "size": 740
-        },
-        {
-          "name": "Stask-2.1.2-windows-x64-setup.exe",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.1.2/Stask-2.1.2-windows-x64-setup.exe",
-          "size": 31729390
         },
         {
           "name": "Stask-2.1.2-windows-x64-setup.exe.sha256",
@@ -1413,9 +1443,9 @@
           "size": 101
         },
         {
-          "name": "Stask-2.1.2-windows-x64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.1.2/Stask-2.1.2-windows-x64.zip",
-          "size": 44588980
+          "name": "Stask-2.1.2-windows-x64-setup.exe",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.1.2/Stask-2.1.2-windows-x64-setup.exe",
+          "size": 31729390
         },
         {
           "name": "Stask-2.1.2-windows-x64.zip.sha256",
@@ -1451,6 +1481,11 @@
       "prerelease": true,
       "assets": [
         {
+          "name": "oredit-0.1.85-macos-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.85/oredit-0.1.85-macos-arm64.zip.sha256",
+          "size": 96
+        },
+        {
           "name": "oredit-0.1.85-macos-arm64.dmg",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.85/oredit-0.1.85-macos-arm64.dmg",
           "size": 5063141
@@ -1465,11 +1500,6 @@
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.85/oredit-0.1.85-macos-arm64.zip",
           "size": 4746579,
           "min_os": "13.0"
-        },
-        {
-          "name": "oredit-0.1.85-macos-arm64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oredit-v0.1.85/oredit-0.1.85-macos-arm64.zip.sha256",
-          "size": 96
         }
       ]
     },
@@ -1481,10 +1511,9 @@
       "prerelease": true,
       "assets": [
         {
-          "name": "DeckStudio-0.19.0-macos-arm64-app.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.19.0/DeckStudio-0.19.0-macos-arm64-app.zip",
-          "size": 28812351,
-          "min_os": "26.0"
+          "name": "DeckStudio-0.19.0-macos-arm64.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.19.0/DeckStudio-0.19.0-macos-arm64.dmg",
+          "size": 32013770
         },
         {
           "name": "DeckStudio-0.19.0-macos-arm64-app.zip.sha256",
@@ -1492,14 +1521,15 @@
           "size": 104
         },
         {
-          "name": "DeckStudio-0.19.0-macos-arm64.dmg",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.19.0/DeckStudio-0.19.0-macos-arm64.dmg",
-          "size": 32013770
-        },
-        {
           "name": "DeckStudio-0.19.0-macos-arm64.dmg.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.19.0/DeckStudio-0.19.0-macos-arm64.dmg.sha256",
           "size": 100
+        },
+        {
+          "name": "DeckStudio-0.19.0-macos-arm64-app.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.19.0/DeckStudio-0.19.0-macos-arm64-app.zip",
+          "size": 28812351,
+          "min_os": "26.0"
         },
         {
           "name": "DeckStudio-0.19.0-win-arm64-portable.zip",
@@ -1537,11 +1567,6 @@
           "min_os": "26.0"
         },
         {
-          "name": "DeckStudio-0.18.9-macos-arm64-app.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.9/DeckStudio-0.18.9-macos-arm64-app.zip.sha256",
-          "size": 104
-        },
-        {
           "name": "DeckStudio-0.18.9-macos-arm64.dmg",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.9/DeckStudio-0.18.9-macos-arm64.dmg",
           "size": 31993374
@@ -1552,14 +1577,9 @@
           "size": 100
         },
         {
-          "name": "DeckStudio-0.18.9-win-arm64-portable.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.9/DeckStudio-0.18.9-win-arm64-portable.zip",
-          "size": 23865678
-        },
-        {
-          "name": "DeckStudio-0.18.9-win-arm64-portable.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.9/DeckStudio-0.18.9-win-arm64-portable.zip.sha256",
-          "size": 107
+          "name": "DeckStudio-0.18.9-macos-arm64-app.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.9/DeckStudio-0.18.9-macos-arm64-app.zip.sha256",
+          "size": 104
         },
         {
           "name": "DeckStudio-0.18.9-win-x64-portable.zip",
@@ -1567,9 +1587,19 @@
           "size": 23831496
         },
         {
+          "name": "DeckStudio-0.18.9-win-arm64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.9/DeckStudio-0.18.9-win-arm64-portable.zip",
+          "size": 23865678
+        },
+        {
           "name": "DeckStudio-0.18.9-win-x64-portable.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.9/DeckStudio-0.18.9-win-x64-portable.zip.sha256",
           "size": 105
+        },
+        {
+          "name": "DeckStudio-0.18.9-win-arm64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.9/DeckStudio-0.18.9-win-arm64-portable.zip.sha256",
+          "size": 107
         }
       ]
     },
@@ -1620,16 +1650,6 @@
       "prerelease": false,
       "assets": [
         {
-          "name": "xshare-0.3.0-android-arm64.apk",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/xshare-v0.3.0/xshare-0.3.0-android-arm64.apk",
-          "size": 15215994
-        },
-        {
-          "name": "xshare-0.3.0-android-arm64.apk.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/xshare-v0.3.0/xshare-0.3.0-android-arm64.apk.sha256",
-          "size": 97
-        },
-        {
           "name": "xshare-0.3.0-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/xshare-v0.3.0/xshare-0.3.0-macos-arm64.zip",
           "size": 7408595,
@@ -1639,6 +1659,16 @@
           "name": "xshare-0.3.0-macos-arm64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/xshare-v0.3.0/xshare-0.3.0-macos-arm64.zip.sha256",
           "size": 95
+        },
+        {
+          "name": "xshare-0.3.0-android-arm64.apk",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/xshare-v0.3.0/xshare-0.3.0-android-arm64.apk",
+          "size": 15215994
+        },
+        {
+          "name": "xshare-0.3.0-android-arm64.apk.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/xshare-v0.3.0/xshare-0.3.0-android-arm64.apk.sha256",
+          "size": 97
         }
       ]
     },
@@ -1650,9 +1680,10 @@
       "prerelease": false,
       "assets": [
         {
-          "name": "xshare-0.2.0-android-arm64.apk",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/xshare-v0.2.0/xshare-0.2.0-android-arm64.apk",
-          "size": 15183170
+          "name": "xshare-0.2.0-macos-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/xshare-v0.2.0/xshare-0.2.0-macos-arm64.zip",
+          "size": 7349454,
+          "min_os": ""
         },
         {
           "name": "xshare-0.2.0-android-arm64.apk.sha256",
@@ -1660,15 +1691,14 @@
           "size": 97
         },
         {
-          "name": "xshare-0.2.0-macos-arm64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/xshare-v0.2.0/xshare-0.2.0-macos-arm64.zip",
-          "size": 7349454,
-          "min_os": ""
-        },
-        {
           "name": "xshare-0.2.0-macos-arm64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/xshare-v0.2.0/xshare-0.2.0-macos-arm64.zip.sha256",
           "size": 95
+        },
+        {
+          "name": "xshare-0.2.0-android-arm64.apk",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/xshare-v0.2.0/xshare-0.2.0-android-arm64.apk",
+          "size": 15183170
         }
       ]
     },
@@ -1686,6 +1716,11 @@
           "min_os": ""
         },
         {
+          "name": "Orememo-0.0.1-windows-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/orememo-v0.0.1/Orememo-0.0.1-windows-arm64.zip.sha256",
+          "size": 98
+        },
+        {
           "name": "Orememo-0.0.1-macos-arm64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/orememo-v0.0.1/Orememo-0.0.1-macos-arm64.zip.sha256",
           "size": 96
@@ -1694,11 +1729,6 @@
           "name": "Orememo-0.0.1-windows-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/orememo-v0.0.1/Orememo-0.0.1-windows-arm64.zip",
           "size": 24069276
-        },
-        {
-          "name": "Orememo-0.0.1-windows-arm64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/orememo-v0.0.1/Orememo-0.0.1-windows-arm64.zip.sha256",
-          "size": 98
         },
         {
           "name": "Orememo-0.0.1-windows-x64.zip",
@@ -1720,10 +1750,9 @@
       "prerelease": false,
       "assets": [
         {
-          "name": "Fukatoi-2.4.0-macos-arm64-app.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v2.4.0/Fukatoi-2.4.0-macos-arm64-app.zip",
-          "size": 117493159,
-          "min_os": "12.0"
+          "name": "Fukatoi-2.4.0-macos-arm64.dmg.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v2.4.0/Fukatoi-2.4.0-macos-arm64.dmg.sha256",
+          "size": 96
         },
         {
           "name": "Fukatoi-2.4.0-macos-arm64-app.zip.sha256",
@@ -1731,14 +1760,15 @@
           "size": 100
         },
         {
+          "name": "Fukatoi-2.4.0-macos-arm64-app.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v2.4.0/Fukatoi-2.4.0-macos-arm64-app.zip",
+          "size": 117493159,
+          "min_os": "12.0"
+        },
+        {
           "name": "Fukatoi-2.4.0-macos-arm64.dmg",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v2.4.0/Fukatoi-2.4.0-macos-arm64.dmg",
           "size": 127414559
-        },
-        {
-          "name": "Fukatoi-2.4.0-macos-arm64.dmg.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v2.4.0/Fukatoi-2.4.0-macos-arm64.dmg.sha256",
-          "size": 96
         }
       ]
     },
@@ -1755,6 +1785,11 @@
           "size": 78
         },
         {
+          "name": "icon.png",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v1.10.1/icon.png",
+          "size": 14496
+        },
+        {
           "name": "Fukatoi-1.10.1-android-universal.apk",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v1.10.1/Fukatoi-1.10.1-android-universal.apk",
           "size": 72045166
@@ -1763,11 +1798,6 @@
           "name": "Fukatoi-1.10.1-android-universal.apk.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v1.10.1/Fukatoi-1.10.1-android-universal.apk.sha256",
           "size": 103
-        },
-        {
-          "name": "icon.png",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v1.10.1/icon.png",
-          "size": 14496
         }
       ]
     },
@@ -1779,10 +1809,30 @@
       "prerelease": false,
       "assets": [
         {
+          "name": "appcat-0.4.48-windows-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.48/appcat-0.4.48-windows-arm64.zip",
+          "size": 34776829
+        },
+        {
           "name": "appcat-0.4.48-darwin-amd64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.48/appcat-0.4.48-darwin-amd64.zip",
           "size": 6149141,
           "min_os": ""
+        },
+        {
+          "name": "appcat-0.4.48-windows-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.48/appcat-0.4.48-windows-arm64.zip.sha256",
+          "size": 98
+        },
+        {
+          "name": "appcat-0.4.48-windows-amd64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.48/appcat-0.4.48-windows-amd64.zip.sha256",
+          "size": 98
+        },
+        {
+          "name": "appcat-0.4.48-windows-amd64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.48/appcat-0.4.48-windows-amd64.zip",
+          "size": 36130483
         },
         {
           "name": "appcat-0.4.48-darwin-amd64.zip.sha256",
@@ -1801,17 +1851,6 @@
           "size": 97
         },
         {
-          "name": "AppCat-0.4.48-macos-amd64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.48/AppCat-0.4.48-macos-amd64.zip",
-          "size": 34002477,
-          "min_os": "13.0"
-        },
-        {
-          "name": "AppCat-0.4.48-macos-amd64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.48/AppCat-0.4.48-macos-amd64.zip.sha256",
-          "size": 96
-        },
-        {
           "name": "AppCat-0.4.48-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.48/AppCat-0.4.48-macos-arm64.zip",
           "size": 32702710,
@@ -1823,24 +1862,15 @@
           "size": 96
         },
         {
-          "name": "appcat-0.4.48-windows-amd64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.48/appcat-0.4.48-windows-amd64.zip",
-          "size": 36130483
+          "name": "AppCat-0.4.48-macos-amd64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.48/AppCat-0.4.48-macos-amd64.zip",
+          "size": 34002477,
+          "min_os": "13.0"
         },
         {
-          "name": "appcat-0.4.48-windows-amd64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.48/appcat-0.4.48-windows-amd64.zip.sha256",
-          "size": 98
-        },
-        {
-          "name": "appcat-0.4.48-windows-arm64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.48/appcat-0.4.48-windows-arm64.zip",
-          "size": 34776829
-        },
-        {
-          "name": "appcat-0.4.48-windows-arm64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.48/appcat-0.4.48-windows-arm64.zip.sha256",
-          "size": 98
+          "name": "AppCat-0.4.48-macos-amd64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/appcat-v0.4.48/AppCat-0.4.48-macos-amd64.zip.sha256",
+          "size": 96
         }
       ]
     },
@@ -1871,9 +1901,19 @@
       "prerelease": true,
       "assets": [
         {
+          "name": "acros-0.1.4-osx-arm64.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/acros-v0.1.4/acros-0.1.4-osx-arm64.dmg",
+          "size": 36954711
+        },
+        {
           "name": "acros-0.1.4-macos.json",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/acros-v0.1.4/acros-0.1.4-macos.json",
           "size": 2642
+        },
+        {
+          "name": "acros-0.1.4-osx-arm64.dmg.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/acros-v0.1.4/acros-0.1.4-osx-arm64.dmg.sha256",
+          "size": 92
         },
         {
           "name": "acros-0.1.4-osx-arm64-app.zip",
@@ -1885,16 +1925,6 @@
           "name": "acros-0.1.4-osx-arm64-app.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/acros-v0.1.4/acros-0.1.4-osx-arm64-app.zip.sha256",
           "size": 96
-        },
-        {
-          "name": "acros-0.1.4-osx-arm64.dmg",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/acros-v0.1.4/acros-0.1.4-osx-arm64.dmg",
-          "size": 36954711
-        },
-        {
-          "name": "acros-0.1.4-osx-arm64.dmg.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/acros-v0.1.4/acros-0.1.4-osx-arm64.dmg.sha256",
-          "size": 92
         }
       ]
     },
@@ -1906,9 +1936,9 @@
       "prerelease": false,
       "assets": [
         {
-          "name": "icon.png",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/mytimerreceiver-v1.1.0/icon.png",
-          "size": 52568
+          "name": "MyTimerReceiver-1.1.0.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/mytimerreceiver-v1.1.0/MyTimerReceiver-1.1.0.dmg",
+          "size": 1342329
         },
         {
           "name": "MyTimerReceiver-1.1.0-macos-arm64.zip",
@@ -1917,9 +1947,9 @@
           "min_os": "13.0"
         },
         {
-          "name": "MyTimerReceiver-1.1.0-macos-arm64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/mytimerreceiver-v1.1.0/MyTimerReceiver-1.1.0-macos-arm64.zip.sha256",
-          "size": 104
+          "name": "MyTimerReceiver-1.1.0-macos-x64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/mytimerreceiver-v1.1.0/MyTimerReceiver-1.1.0-macos-x64.zip.sha256",
+          "size": 102
         },
         {
           "name": "MyTimerReceiver-1.1.0-macos-x64.zip",
@@ -1928,19 +1958,19 @@
           "min_os": "13.0"
         },
         {
-          "name": "MyTimerReceiver-1.1.0-macos-x64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/mytimerreceiver-v1.1.0/MyTimerReceiver-1.1.0-macos-x64.zip.sha256",
-          "size": 102
-        },
-        {
-          "name": "MyTimerReceiver-1.1.0.dmg",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/mytimerreceiver-v1.1.0/MyTimerReceiver-1.1.0.dmg",
-          "size": 1342329
+          "name": "MyTimerReceiver-1.1.0-macos-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/mytimerreceiver-v1.1.0/MyTimerReceiver-1.1.0-macos-arm64.zip.sha256",
+          "size": 104
         },
         {
           "name": "MyTimerReceiver-1.1.0.dmg.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/mytimerreceiver-v1.1.0/MyTimerReceiver-1.1.0.dmg.sha256",
           "size": 92
+        },
+        {
+          "name": "icon.png",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/mytimerreceiver-v1.1.0/icon.png",
+          "size": 52568
         }
       ]
     },
@@ -1952,14 +1982,14 @@
       "prerelease": false,
       "assets": [
         {
-          "name": "appcat-backup-v1.json",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v1.10.0/appcat-backup-v1.json",
-          "size": 78
-        },
-        {
           "name": "Fukatoi-1.10.0-android-universal.apk",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v1.10.0/Fukatoi-1.10.0-android-universal.apk",
           "size": 72032878
+        },
+        {
+          "name": "appcat-backup-v1.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v1.10.0/appcat-backup-v1.json",
+          "size": 78
         },
         {
           "name": "Fukatoi-1.10.0-android-universal.apk.sha256",
@@ -1981,14 +2011,14 @@
       "prerelease": true,
       "assets": [
         {
-          "name": "Stask-2.0.22-macos-arm64.dmg",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.0.22/Stask-2.0.22-macos-arm64.dmg",
-          "size": 36685735
-        },
-        {
           "name": "Stask-2.0.22-macos-arm64.dmg.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.0.22/Stask-2.0.22-macos-arm64.dmg.sha256",
           "size": 95
+        },
+        {
+          "name": "Stask-2.0.22-macos-arm64.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.0.22/Stask-2.0.22-macos-arm64.dmg",
+          "size": 36685735
         }
       ]
     },
@@ -2000,6 +2030,16 @@
       "prerelease": true,
       "assets": [
         {
+          "name": "DeckStudio-0.18.8-macos-arm64.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.8/DeckStudio-0.18.8-macos-arm64.dmg",
+          "size": 31993753
+        },
+        {
+          "name": "DeckStudio-0.18.8-macos-arm64.dmg.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.8/DeckStudio-0.18.8-macos-arm64.dmg.sha256",
+          "size": 100
+        },
+        {
           "name": "DeckStudio-0.18.8-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.8/DeckStudio-0.18.8-macos-arm64-app.zip",
           "size": 28802003,
@@ -2009,16 +2049,6 @@
           "name": "DeckStudio-0.18.8-macos-arm64-app.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.8/DeckStudio-0.18.8-macos-arm64-app.zip.sha256",
           "size": 104
-        },
-        {
-          "name": "DeckStudio-0.18.8-macos-arm64.dmg",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.8/DeckStudio-0.18.8-macos-arm64.dmg",
-          "size": 31993753
-        },
-        {
-          "name": "DeckStudio-0.18.8-macos-arm64.dmg.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.8/DeckStudio-0.18.8-macos-arm64.dmg.sha256",
-          "size": 100
         },
         {
           "name": "DeckStudio-0.18.8-win-arm64-portable.zip",
@@ -2056,9 +2086,9 @@
           "min_os": "13.0"
         },
         {
-          "name": "OreCam-0.6.1-macos-arm64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/orecam-v0.6.1/OreCam-0.6.1-macos-arm64.zip.sha256",
-          "size": 95
+          "name": "OreCam-0.6.1.dmg.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/orecam-v0.6.1/OreCam-0.6.1.dmg.sha256",
+          "size": 83
         },
         {
           "name": "OreCam-0.6.1.dmg",
@@ -2066,9 +2096,9 @@
           "size": 29870717
         },
         {
-          "name": "OreCam-0.6.1.dmg.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/orecam-v0.6.1/OreCam-0.6.1.dmg.sha256",
-          "size": 83
+          "name": "OreCam-0.6.1-macos-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/orecam-v0.6.1/OreCam-0.6.1-macos-arm64.zip.sha256",
+          "size": 95
         }
       ]
     },
@@ -2080,12 +2110,6 @@
       "prerelease": false,
       "assets": [
         {
-          "name": "OreCam-0.6.0-macos-arm64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/orecam-v0.6.0/OreCam-0.6.0-macos-arm64.zip",
-          "size": 26688195,
-          "min_os": "13.0"
-        },
-        {
           "name": "OreCam-0.6.0-macos-arm64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/orecam-v0.6.0/OreCam-0.6.0-macos-arm64.zip.sha256",
           "size": 95
@@ -2094,6 +2118,12 @@
           "name": "OreCam-0.6.0.dmg",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/orecam-v0.6.0/OreCam-0.6.0.dmg",
           "size": 29867786
+        },
+        {
+          "name": "OreCam-0.6.0-macos-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/orecam-v0.6.0/OreCam-0.6.0-macos-arm64.zip",
+          "size": 26688195,
+          "min_os": "13.0"
         },
         {
           "name": "OreCam-0.6.0.dmg.sha256",
@@ -2110,6 +2140,11 @@
       "prerelease": false,
       "assets": [
         {
+          "name": "OreCam-0.5.0.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/orecam-v0.5.0/OreCam-0.5.0.dmg",
+          "size": 29853178
+        },
+        {
           "name": "OreCam-0.5.0-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/orecam-v0.5.0/OreCam-0.5.0-macos-arm64.zip",
           "size": 26681676,
@@ -2119,11 +2154,6 @@
           "name": "OreCam-0.5.0-macos-arm64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/orecam-v0.5.0/OreCam-0.5.0-macos-arm64.zip.sha256",
           "size": 95
-        },
-        {
-          "name": "OreCam-0.5.0.dmg",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/orecam-v0.5.0/OreCam-0.5.0.dmg",
-          "size": 29853178
         },
         {
           "name": "OreCam-0.5.0.dmg.sha256",
@@ -2140,17 +2170,6 @@
       "prerelease": false,
       "assets": [
         {
-          "name": "OreCam-0.4.0-macos-arm64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/orecam-v0.4.0/OreCam-0.4.0-macos-arm64.zip",
-          "size": 26671607,
-          "min_os": "13.0"
-        },
-        {
-          "name": "OreCam-0.4.0-macos-arm64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/orecam-v0.4.0/OreCam-0.4.0-macos-arm64.zip.sha256",
-          "size": 95
-        },
-        {
           "name": "OreCam-0.4.0.dmg",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/orecam-v0.4.0/OreCam-0.4.0.dmg",
           "size": 29845008
@@ -2159,6 +2178,17 @@
           "name": "OreCam-0.4.0.dmg.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/orecam-v0.4.0/OreCam-0.4.0.dmg.sha256",
           "size": 83
+        },
+        {
+          "name": "OreCam-0.4.0-macos-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/orecam-v0.4.0/OreCam-0.4.0-macos-arm64.zip.sha256",
+          "size": 95
+        },
+        {
+          "name": "OreCam-0.4.0-macos-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/orecam-v0.4.0/OreCam-0.4.0-macos-arm64.zip",
+          "size": 26671607,
+          "min_os": "13.0"
         }
       ]
     },
@@ -2170,9 +2200,9 @@
       "prerelease": false,
       "assets": [
         {
-          "name": "icon.png",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.7.0/icon.png",
-          "size": 69079
+          "name": "kumodana-1.7.0-android-arm64.apk.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.7.0/kumodana-1.7.0-android-arm64.apk.sha256",
+          "size": 99
         },
         {
           "name": "kumodana-1.7.0-android-arm64.apk",
@@ -2180,9 +2210,9 @@
           "size": 28681641
         },
         {
-          "name": "kumodana-1.7.0-android-arm64.apk.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.7.0/kumodana-1.7.0-android-arm64.apk.sha256",
-          "size": 99
+          "name": "icon.png",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.7.0/icon.png",
+          "size": 69079
         }
       ]
     },
@@ -2193,6 +2223,17 @@
       "draft": false,
       "prerelease": false,
       "assets": [
+        {
+          "name": "kumodana-1.5.0-macos-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.5.0/kumodana-1.5.0-macos-arm64.zip.sha256",
+          "size": 97
+        },
+        {
+          "name": "kumodana-1.5.0-macos-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.5.0/kumodana-1.5.0-macos-arm64.zip",
+          "size": 6597955,
+          "min_os": "15.0"
+        },
         {
           "name": "appcat-operations.json",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.5.0/appcat-operations.json",
@@ -2212,17 +2253,6 @@
           "name": "kumodana-1.5.0-android-arm64.apk.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.5.0/kumodana-1.5.0-android-arm64.apk.sha256",
           "size": 99
-        },
-        {
-          "name": "kumodana-1.5.0-macos-arm64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.5.0/kumodana-1.5.0-macos-arm64.zip",
-          "size": 6597955,
-          "min_os": "15.0"
-        },
-        {
-          "name": "kumodana-1.5.0-macos-arm64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.5.0/kumodana-1.5.0-macos-arm64.zip.sha256",
-          "size": 97
         }
       ]
     },
@@ -2233,16 +2263,6 @@
       "draft": false,
       "prerelease": false,
       "assets": [
-        {
-          "name": "appcat-operations.json",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.4.0/appcat-operations.json",
-          "size": 886
-        },
-        {
-          "name": "icon.png",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.4.0/icon.png",
-          "size": 69079
-        },
         {
           "name": "kumodana-1.4.0-android-arm64.apk",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.4.0/kumodana-1.4.0-android-arm64.apk",
@@ -2263,6 +2283,16 @@
           "name": "kumodana-1.4.0-macos-arm64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.4.0/kumodana-1.4.0-macos-arm64.zip.sha256",
           "size": 97
+        },
+        {
+          "name": "icon.png",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.4.0/icon.png",
+          "size": 69079
+        },
+        {
+          "name": "appcat-operations.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.4.0/appcat-operations.json",
+          "size": 886
         }
       ]
     },
@@ -2274,24 +2304,9 @@
       "prerelease": false,
       "assets": [
         {
-          "name": "appcat-operations.json",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.3.0/appcat-operations.json",
-          "size": 886
-        },
-        {
-          "name": "icon.png",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.3.0/icon.png",
-          "size": 69079
-        },
-        {
           "name": "kumodana-1.3.0-android-arm64.apk",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.3.0/kumodana-1.3.0-android-arm64.apk",
           "size": 28293073
-        },
-        {
-          "name": "kumodana-1.3.0-android-arm64.apk.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.3.0/kumodana-1.3.0-android-arm64.apk.sha256",
-          "size": 99
         },
         {
           "name": "kumodana-1.3.0-macos-arm64.zip",
@@ -2300,9 +2315,24 @@
           "min_os": "15.0"
         },
         {
+          "name": "kumodana-1.3.0-android-arm64.apk.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.3.0/kumodana-1.3.0-android-arm64.apk.sha256",
+          "size": 99
+        },
+        {
           "name": "kumodana-1.3.0-macos-arm64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.3.0/kumodana-1.3.0-macos-arm64.zip.sha256",
           "size": 97
+        },
+        {
+          "name": "appcat-operations.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.3.0/appcat-operations.json",
+          "size": 886
+        },
+        {
+          "name": "icon.png",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.3.0/icon.png",
+          "size": 69079
         }
       ]
     },
@@ -2314,16 +2344,6 @@
       "prerelease": false,
       "assets": [
         {
-          "name": "appcat-operations.json",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.2.1/appcat-operations.json",
-          "size": 880
-        },
-        {
-          "name": "icon.png",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.2.1/icon.png",
-          "size": 69079
-        },
-        {
           "name": "kumodana-1.2.1-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.2.1/kumodana-1.2.1-macos-arm64.zip",
           "size": 6413715,
@@ -2333,6 +2353,16 @@
           "name": "kumodana-1.2.1-macos-arm64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.2.1/kumodana-1.2.1-macos-arm64.zip.sha256",
           "size": 97
+        },
+        {
+          "name": "icon.png",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.2.1/icon.png",
+          "size": 69079
+        },
+        {
+          "name": "appcat-operations.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.2.1/appcat-operations.json",
+          "size": 880
         }
       ]
     },
@@ -2344,24 +2374,9 @@
       "prerelease": false,
       "assets": [
         {
-          "name": "appcat-operations.json",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.2.0/appcat-operations.json",
-          "size": 880
-        },
-        {
-          "name": "icon.png",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.2.0/icon.png",
-          "size": 69079
-        },
-        {
           "name": "kumodana-1.2.0-android-arm64.apk",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.2.0/kumodana-1.2.0-android-arm64.apk",
           "size": 28293073
-        },
-        {
-          "name": "kumodana-1.2.0-android-arm64.apk.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.2.0/kumodana-1.2.0-android-arm64.apk.sha256",
-          "size": 99
         },
         {
           "name": "kumodana-1.2.0-macos-arm64.zip",
@@ -2373,6 +2388,21 @@
           "name": "kumodana-1.2.0-macos-arm64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.2.0/kumodana-1.2.0-macos-arm64.zip.sha256",
           "size": 97
+        },
+        {
+          "name": "kumodana-1.2.0-android-arm64.apk.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.2.0/kumodana-1.2.0-android-arm64.apk.sha256",
+          "size": 99
+        },
+        {
+          "name": "appcat-operations.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.2.0/appcat-operations.json",
+          "size": 880
+        },
+        {
+          "name": "icon.png",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.2.0/icon.png",
+          "size": 69079
         }
       ]
     },
@@ -2384,20 +2414,15 @@
       "prerelease": true,
       "assets": [
         {
-          "name": "appcat-operations.json",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/svolti-v0.2.3/appcat-operations.json",
-          "size": 633
-        },
-        {
-          "name": "icon.png",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/svolti-v0.2.3/icon.png",
-          "size": 66618
-        },
-        {
           "name": "Svolti-0.2.3-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/svolti-v0.2.3/Svolti-0.2.3-macos-arm64-app.zip",
           "size": 40815214,
           "min_os": "27.2"
+        },
+        {
+          "name": "Svolti-0.2.3-macos-arm64.dmg.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/svolti-v0.2.3/Svolti-0.2.3-macos-arm64.dmg.sha256",
+          "size": 95
         },
         {
           "name": "Svolti-0.2.3-macos-arm64-app.zip.sha256",
@@ -2410,9 +2435,14 @@
           "size": 44828072
         },
         {
-          "name": "Svolti-0.2.3-macos-arm64.dmg.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/svolti-v0.2.3/Svolti-0.2.3-macos-arm64.dmg.sha256",
-          "size": 95
+          "name": "appcat-operations.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/svolti-v0.2.3/appcat-operations.json",
+          "size": 633
+        },
+        {
+          "name": "icon.png",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/svolti-v0.2.3/icon.png",
+          "size": 66618
         }
       ]
     },
@@ -2424,25 +2454,10 @@
       "prerelease": true,
       "assets": [
         {
-          "name": "appcat-operations.json",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/svolti-v0.2.2/appcat-operations.json",
-          "size": 633
-        },
-        {
-          "name": "icon.png",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/svolti-v0.2.2/icon.png",
-          "size": 66618
-        },
-        {
           "name": "Svolti-0.2.2-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/svolti-v0.2.2/Svolti-0.2.2-macos-arm64-app.zip",
           "size": 40810872,
           "min_os": "27.2"
-        },
-        {
-          "name": "Svolti-0.2.2-macos-arm64-app.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/svolti-v0.2.2/Svolti-0.2.2-macos-arm64-app.zip.sha256",
-          "size": 99
         },
         {
           "name": "Svolti-0.2.2-macos-arm64.dmg",
@@ -2450,9 +2465,24 @@
           "size": 44810246
         },
         {
+          "name": "appcat-operations.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/svolti-v0.2.2/appcat-operations.json",
+          "size": 633
+        },
+        {
+          "name": "Svolti-0.2.2-macos-arm64-app.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/svolti-v0.2.2/Svolti-0.2.2-macos-arm64-app.zip.sha256",
+          "size": 99
+        },
+        {
           "name": "Svolti-0.2.2-macos-arm64.dmg.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/svolti-v0.2.2/Svolti-0.2.2-macos-arm64.dmg.sha256",
           "size": 95
+        },
+        {
+          "name": "icon.png",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/svolti-v0.2.2/icon.png",
+          "size": 66618
         }
       ]
     },
@@ -2464,14 +2494,14 @@
       "prerelease": true,
       "assets": [
         {
-          "name": "BUILD-INFO.json",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.0.20/BUILD-INFO.json",
-          "size": 251
-        },
-        {
           "name": "Stask-2.0.20-macos-arm64.dmg",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.0.20/Stask-2.0.20-macos-arm64.dmg",
           "size": 36680507
+        },
+        {
+          "name": "BUILD-INFO.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.0.20/BUILD-INFO.json",
+          "size": 251
         },
         {
           "name": "Stask-2.0.20-macos-arm64.dmg.sha256",
@@ -2488,9 +2518,9 @@
       "prerelease": true,
       "assets": [
         {
-          "name": "BUILD-INFO.json",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.0.19/BUILD-INFO.json",
-          "size": 251
+          "name": "Stask-2.0.19-macos-arm64.dmg.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.0.19/Stask-2.0.19-macos-arm64.dmg.sha256",
+          "size": 95
         },
         {
           "name": "Stask-2.0.19-macos-arm64.dmg",
@@ -2498,9 +2528,9 @@
           "size": 36678807
         },
         {
-          "name": "Stask-2.0.19-macos-arm64.dmg.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.0.19/Stask-2.0.19-macos-arm64.dmg.sha256",
-          "size": 95
+          "name": "BUILD-INFO.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.0.19/BUILD-INFO.json",
+          "size": 251
         }
       ]
     },
@@ -2542,14 +2572,14 @@
           "min_os": "26.0"
         },
         {
-          "name": "DeckStudio-0.18.7-macos-arm64-app.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.7/DeckStudio-0.18.7-macos-arm64-app.zip.sha256",
-          "size": 104
-        },
-        {
           "name": "DeckStudio-0.18.7-macos-arm64.dmg",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.7/DeckStudio-0.18.7-macos-arm64.dmg",
           "size": 31994408
+        },
+        {
+          "name": "DeckStudio-0.18.7-macos-arm64-app.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.7/DeckStudio-0.18.7-macos-arm64-app.zip.sha256",
+          "size": 104
         },
         {
           "name": "DeckStudio-0.18.7-macos-arm64.dmg.sha256",
@@ -2586,6 +2616,11 @@
       "prerelease": true,
       "assets": [
         {
+          "name": "DeckStudio-0.18.6-macos-arm64.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.6/DeckStudio-0.18.6-macos-arm64.dmg",
+          "size": 31993555
+        },
+        {
           "name": "DeckStudio-0.18.6-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.6/DeckStudio-0.18.6-macos-arm64-app.zip",
           "size": 28802348,
@@ -2595,11 +2630,6 @@
           "name": "DeckStudio-0.18.6-macos-arm64-app.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.6/DeckStudio-0.18.6-macos-arm64-app.zip.sha256",
           "size": 104
-        },
-        {
-          "name": "DeckStudio-0.18.6-macos-arm64.dmg",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.6/DeckStudio-0.18.6-macos-arm64.dmg",
-          "size": 31993555
         },
         {
           "name": "DeckStudio-0.18.6-macos-arm64.dmg.sha256",
@@ -2636,20 +2666,15 @@
       "prerelease": true,
       "assets": [
         {
-          "name": "DeckStudio-0.18.5-macos-arm64-app.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.5/DeckStudio-0.18.5-macos-arm64-app.zip",
-          "size": 28795063,
-          "min_os": "26.0"
-        },
-        {
           "name": "DeckStudio-0.18.5-macos-arm64-app.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.5/DeckStudio-0.18.5-macos-arm64-app.zip.sha256",
           "size": 104
         },
         {
-          "name": "DeckStudio-0.18.5-macos-arm64.dmg",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.5/DeckStudio-0.18.5-macos-arm64.dmg",
-          "size": 31997270
+          "name": "DeckStudio-0.18.5-macos-arm64-app.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.5/DeckStudio-0.18.5-macos-arm64-app.zip",
+          "size": 28795063,
+          "min_os": "26.0"
         },
         {
           "name": "DeckStudio-0.18.5-macos-arm64.dmg.sha256",
@@ -2657,14 +2682,9 @@
           "size": 100
         },
         {
-          "name": "DeckStudio-0.18.5-win-arm64-portable.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.5/DeckStudio-0.18.5-win-arm64-portable.zip",
-          "size": 23856070
-        },
-        {
-          "name": "DeckStudio-0.18.5-win-arm64-portable.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.5/DeckStudio-0.18.5-win-arm64-portable.zip.sha256",
-          "size": 107
+          "name": "DeckStudio-0.18.5-macos-arm64.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.5/DeckStudio-0.18.5-macos-arm64.dmg",
+          "size": 31997270
         },
         {
           "name": "DeckStudio-0.18.5-win-x64-portable.zip",
@@ -2672,9 +2692,19 @@
           "size": 23822888
         },
         {
+          "name": "DeckStudio-0.18.5-win-arm64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.5/DeckStudio-0.18.5-win-arm64-portable.zip",
+          "size": 23856070
+        },
+        {
           "name": "DeckStudio-0.18.5-win-x64-portable.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.5/DeckStudio-0.18.5-win-x64-portable.zip.sha256",
           "size": 105
+        },
+        {
+          "name": "DeckStudio-0.18.5-win-arm64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.5/DeckStudio-0.18.5-win-arm64-portable.zip.sha256",
+          "size": 107
         }
       ]
     },
@@ -2697,14 +2727,14 @@
           "size": 104
         },
         {
-          "name": "DeckStudio-0.18.4-macos-arm64.dmg",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.4/DeckStudio-0.18.4-macos-arm64.dmg",
-          "size": 31997244
-        },
-        {
           "name": "DeckStudio-0.18.4-macos-arm64.dmg.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.4/DeckStudio-0.18.4-macos-arm64.dmg.sha256",
           "size": 100
+        },
+        {
+          "name": "DeckStudio-0.18.4-macos-arm64.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.4/DeckStudio-0.18.4-macos-arm64.dmg",
+          "size": 31997244
         },
         {
           "name": "DeckStudio-0.18.4-win-arm64-portable.zip",
@@ -2736,12 +2766,6 @@
       "prerelease": true,
       "assets": [
         {
-          "name": "DeckStudio-0.18.3-macos-arm64-app.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.3/DeckStudio-0.18.3-macos-arm64-app.zip",
-          "size": 28718744,
-          "min_os": "26.0"
-        },
-        {
           "name": "DeckStudio-0.18.3-macos-arm64-app.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.3/DeckStudio-0.18.3-macos-arm64-app.zip.sha256",
           "size": 104
@@ -2752,19 +2776,15 @@
           "size": 31912239
         },
         {
+          "name": "DeckStudio-0.18.3-macos-arm64-app.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.3/DeckStudio-0.18.3-macos-arm64-app.zip",
+          "size": 28718744,
+          "min_os": "26.0"
+        },
+        {
           "name": "DeckStudio-0.18.3-macos-arm64.dmg.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.3/DeckStudio-0.18.3-macos-arm64.dmg.sha256",
           "size": 100
-        },
-        {
-          "name": "DeckStudio-0.18.3-win-arm64-portable.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.3/DeckStudio-0.18.3-win-arm64-portable.zip",
-          "size": 23853261
-        },
-        {
-          "name": "DeckStudio-0.18.3-win-arm64-portable.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.3/DeckStudio-0.18.3-win-arm64-portable.zip.sha256",
-          "size": 107
         },
         {
           "name": "DeckStudio-0.18.3-win-x64-portable.zip",
@@ -2772,9 +2792,19 @@
           "size": 23819696
         },
         {
+          "name": "DeckStudio-0.18.3-win-arm64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.3/DeckStudio-0.18.3-win-arm64-portable.zip.sha256",
+          "size": 107
+        },
+        {
           "name": "DeckStudio-0.18.3-win-x64-portable.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.3/DeckStudio-0.18.3-win-x64-portable.zip.sha256",
           "size": 105
+        },
+        {
+          "name": "DeckStudio-0.18.3-win-arm64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.3/DeckStudio-0.18.3-win-arm64-portable.zip",
+          "size": 23853261
         }
       ]
     },
@@ -2786,26 +2816,6 @@
       "prerelease": true,
       "assets": [
         {
-          "name": "AIWorkView-0.1.10-windows-x64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.10/AIWorkView-0.1.10-windows-x64.zip",
-          "size": 24149506
-        },
-        {
-          "name": "AIWorkView-0.1.10-windows-x64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.10/AIWorkView-0.1.10-windows-x64.zip.sha256",
-          "size": 101
-        },
-        {
-          "name": "AIWorkView-mac-arm64-0.1.10.dmg",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.10/AIWorkView-mac-arm64-0.1.10.dmg",
-          "size": 33462443
-        },
-        {
-          "name": "AIWorkView-mac-arm64-0.1.10.dmg.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.10/AIWorkView-mac-arm64-0.1.10.dmg.sha256",
-          "size": 98
-        },
-        {
           "name": "AIWorkView-mac-arm64-0.1.10.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.10/AIWorkView-mac-arm64-0.1.10.zip",
           "size": 29344194,
@@ -2815,6 +2825,26 @@
           "name": "AIWorkView-mac-arm64-0.1.10.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.10/AIWorkView-mac-arm64-0.1.10.zip.sha256",
           "size": 98
+        },
+        {
+          "name": "AIWorkView-mac-arm64-0.1.10.dmg.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.10/AIWorkView-mac-arm64-0.1.10.dmg.sha256",
+          "size": 98
+        },
+        {
+          "name": "AIWorkView-mac-arm64-0.1.10.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.10/AIWorkView-mac-arm64-0.1.10.dmg",
+          "size": 33462443
+        },
+        {
+          "name": "AIWorkView-0.1.10-windows-x64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.10/AIWorkView-0.1.10-windows-x64.zip.sha256",
+          "size": 101
+        },
+        {
+          "name": "AIWorkView-0.1.10-windows-x64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/aiworkview-v0.1.10/AIWorkView-0.1.10-windows-x64.zip",
+          "size": 24149506
         }
       ]
     },
@@ -2826,16 +2856,6 @@
       "prerelease": false,
       "assets": [
         {
-          "name": "appcat-operations.json",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v0.1.0/appcat-operations.json",
-          "size": 807
-        },
-        {
-          "name": "icon.png",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v0.1.0/icon.png",
-          "size": 69079
-        },
-        {
           "name": "kumodana-0.1.0-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v0.1.0/kumodana-0.1.0-macos-arm64.zip",
           "size": 6269902,
@@ -2845,6 +2865,16 @@
           "name": "kumodana-0.1.0-macos-arm64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v0.1.0/kumodana-0.1.0-macos-arm64.zip.sha256",
           "size": 97
+        },
+        {
+          "name": "appcat-operations.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v0.1.0/appcat-operations.json",
+          "size": 807
+        },
+        {
+          "name": "icon.png",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v0.1.0/icon.png",
+          "size": 69079
         }
       ]
     },
@@ -2856,9 +2886,9 @@
       "prerelease": true,
       "assets": [
         {
-          "name": "SGA-0.6.8-ARM64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sga-v0.6.8/SGA-0.6.8-ARM64.zip",
-          "size": 5176734
+          "name": "SGA-0.6.8-x64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sga-v0.6.8/SGA-0.6.8-x64.zip.sha256",
+          "size": 85
         },
         {
           "name": "SGA-0.6.8-ARM64.zip.sha256",
@@ -2866,14 +2896,14 @@
           "size": 87
         },
         {
+          "name": "SGA-0.6.8-ARM64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sga-v0.6.8/SGA-0.6.8-ARM64.zip",
+          "size": 5176734
+        },
+        {
           "name": "SGA-0.6.8-x64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/sga-v0.6.8/SGA-0.6.8-x64.zip",
           "size": 5216712
-        },
-        {
-          "name": "SGA-0.6.8-x64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sga-v0.6.8/SGA-0.6.8-x64.zip.sha256",
-          "size": 85
         }
       ]
     },
@@ -2884,31 +2914,6 @@
       "draft": false,
       "prerelease": false,
       "assets": [
-        {
-          "name": "appcat.json",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vscode-v0.0.49/appcat.json",
-          "size": 665
-        },
-        {
-          "name": "sgrep-vscode-0.0.49-win32-arm64.vsix",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vscode-v0.0.49/sgrep-vscode-0.0.49-win32-arm64.vsix",
-          "size": 12973685
-        },
-        {
-          "name": "sgrep-vscode-0.0.49-win32-arm64.vsix.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vscode-v0.0.49/sgrep-vscode-0.0.49-win32-arm64.vsix.sha256",
-          "size": 104
-        },
-        {
-          "name": "sgrep-vscode-0.0.49-win32-arm64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vscode-v0.0.49/sgrep-vscode-0.0.49-win32-arm64.zip",
-          "size": 12959011
-        },
-        {
-          "name": "sgrep-vscode-0.0.49-win32-arm64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vscode-v0.0.49/sgrep-vscode-0.0.49-win32-arm64.zip.sha256",
-          "size": 103
-        },
         {
           "name": "sgrep-vscode-0.0.49-win32-x64.vsix",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vscode-v0.0.49/sgrep-vscode-0.0.49-win32-x64.vsix",
@@ -2928,6 +2933,31 @@
           "name": "sgrep-vscode-0.0.49-win32-x64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vscode-v0.0.49/sgrep-vscode-0.0.49-win32-x64.zip.sha256",
           "size": 101
+        },
+        {
+          "name": "sgrep-vscode-0.0.49-win32-arm64.vsix",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vscode-v0.0.49/sgrep-vscode-0.0.49-win32-arm64.vsix",
+          "size": 12973685
+        },
+        {
+          "name": "sgrep-vscode-0.0.49-win32-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vscode-v0.0.49/sgrep-vscode-0.0.49-win32-arm64.zip",
+          "size": 12959011
+        },
+        {
+          "name": "sgrep-vscode-0.0.49-win32-arm64.vsix.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vscode-v0.0.49/sgrep-vscode-0.0.49-win32-arm64.vsix.sha256",
+          "size": 104
+        },
+        {
+          "name": "sgrep-vscode-0.0.49-win32-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vscode-v0.0.49/sgrep-vscode-0.0.49-win32-arm64.zip.sha256",
+          "size": 103
+        },
+        {
+          "name": "appcat.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vscode-v0.0.49/appcat.json",
+          "size": 665
         }
       ]
     },
@@ -2939,15 +2969,24 @@
       "prerelease": false,
       "assets": [
         {
-          "name": "Fukatoi-2.3.0-macos-arm64-app.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v2.3.0/Fukatoi-2.3.0-macos-arm64-app.zip",
-          "size": 118104540,
-          "min_os": "12.0"
+          "name": "Fukatoi-2.3.0-windows-x64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v2.3.0/Fukatoi-2.3.0-windows-x64.zip",
+          "size": 150184836
         },
         {
-          "name": "Fukatoi-2.3.0-macos-arm64-app.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v2.3.0/Fukatoi-2.3.0-macos-arm64-app.zip.sha256",
-          "size": 100
+          "name": "Fukatoi-2.3.0-windows-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v2.3.0/Fukatoi-2.3.0-windows-arm64.zip",
+          "size": 148712038
+        },
+        {
+          "name": "Fukatoi-2.3.0-windows-x64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v2.3.0/Fukatoi-2.3.0-windows-x64.zip.sha256",
+          "size": 97
+        },
+        {
+          "name": "Fukatoi-2.3.0-windows-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v2.3.0/Fukatoi-2.3.0-windows-arm64.zip.sha256",
+          "size": 99
         },
         {
           "name": "Fukatoi-2.3.0-macos-arm64.dmg",
@@ -2960,24 +2999,15 @@
           "size": 96
         },
         {
-          "name": "Fukatoi-2.3.0-windows-arm64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v2.3.0/Fukatoi-2.3.0-windows-arm64.zip",
-          "size": 148712038
+          "name": "Fukatoi-2.3.0-macos-arm64-app.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v2.3.0/Fukatoi-2.3.0-macos-arm64-app.zip",
+          "size": 118104540,
+          "min_os": "12.0"
         },
         {
-          "name": "Fukatoi-2.3.0-windows-arm64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v2.3.0/Fukatoi-2.3.0-windows-arm64.zip.sha256",
-          "size": 99
-        },
-        {
-          "name": "Fukatoi-2.3.0-windows-x64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v2.3.0/Fukatoi-2.3.0-windows-x64.zip",
-          "size": 150184836
-        },
-        {
-          "name": "Fukatoi-2.3.0-windows-x64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v2.3.0/Fukatoi-2.3.0-windows-x64.zip.sha256",
-          "size": 97
+          "name": "Fukatoi-2.3.0-macos-arm64-app.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v2.3.0/Fukatoi-2.3.0-macos-arm64-app.zip.sha256",
+          "size": 100
         }
       ]
     },
@@ -2994,9 +3024,9 @@
           "size": 558
         },
         {
-          "name": "DiskSpaceGuard-1.10.0-macos-arm64-app.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.10.0/DiskSpaceGuard-1.10.0-macos-arm64-app.zip",
-          "size": 30796416,
+          "name": "DiskSpaceGuard-1.10.0-macos-x64-app.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.10.0/DiskSpaceGuard-1.10.0-macos-x64-app.zip",
+          "size": 33134947,
           "min_os": "14.0"
         },
         {
@@ -3005,15 +3035,15 @@
           "size": 108
         },
         {
-          "name": "DiskSpaceGuard-1.10.0-macos-x64-app.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.10.0/DiskSpaceGuard-1.10.0-macos-x64-app.zip",
-          "size": 33134947,
-          "min_os": "14.0"
-        },
-        {
           "name": "DiskSpaceGuard-1.10.0-macos-x64-app.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.10.0/DiskSpaceGuard-1.10.0-macos-x64-app.zip.sha256",
           "size": 106
+        },
+        {
+          "name": "DiskSpaceGuard-1.10.0-macos-arm64-app.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.10.0/DiskSpaceGuard-1.10.0-macos-arm64-app.zip",
+          "size": 30796416,
+          "min_os": "14.0"
         }
       ]
     },
@@ -3025,9 +3055,9 @@
       "prerelease": true,
       "assets": [
         {
-          "name": "BUILD-INFO.json",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.0.11/BUILD-INFO.json",
-          "size": 235
+          "name": "Stask-2.0.11-macos-arm64.dmg.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.0.11/Stask-2.0.11-macos-arm64.dmg.sha256",
+          "size": 95
         },
         {
           "name": "Stask-2.0.11-macos-arm64.dmg",
@@ -3035,9 +3065,9 @@
           "size": 36774262
         },
         {
-          "name": "Stask-2.0.11-macos-arm64.dmg.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.0.11/Stask-2.0.11-macos-arm64.dmg.sha256",
-          "size": 95
+          "name": "BUILD-INFO.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.0.11/BUILD-INFO.json",
+          "size": 235
         }
       ]
     },
@@ -3068,9 +3098,29 @@
       "prerelease": true,
       "assets": [
         {
+          "name": "SgrepVSIX-1.0.20261225.1-x64.vsix",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vsix-v1.0.20261225.1/SgrepVSIX-1.0.20261225.1-x64.vsix",
+          "size": 4045022
+        },
+        {
+          "name": "SgrepVSIX-1.0.20261225.1-x64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vsix-v1.0.20261225.1/SgrepVSIX-1.0.20261225.1-x64.zip.sha256",
+          "size": 100
+        },
+        {
           "name": "SgrepVSIX-1.0.20261225.1-ARM64.vsix",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vsix-v1.0.20261225.1/SgrepVSIX-1.0.20261225.1-ARM64.vsix",
           "size": 4045045
+        },
+        {
+          "name": "SgrepVSIX-1.0.20261225.1-x64.vsix.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vsix-v1.0.20261225.1/SgrepVSIX-1.0.20261225.1-x64.vsix.sha256",
+          "size": 101
+        },
+        {
+          "name": "SgrepVSIX-1.0.20261225.1-x64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vsix-v1.0.20261225.1/SgrepVSIX-1.0.20261225.1-x64.zip",
+          "size": 4037771
         },
         {
           "name": "SgrepVSIX-1.0.20261225.1-ARM64.vsix.sha256",
@@ -3086,26 +3136,6 @@
           "name": "SgrepVSIX-1.0.20261225.1-ARM64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vsix-v1.0.20261225.1/SgrepVSIX-1.0.20261225.1-ARM64.zip.sha256",
           "size": 102
-        },
-        {
-          "name": "SgrepVSIX-1.0.20261225.1-x64.vsix",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vsix-v1.0.20261225.1/SgrepVSIX-1.0.20261225.1-x64.vsix",
-          "size": 4045022
-        },
-        {
-          "name": "SgrepVSIX-1.0.20261225.1-x64.vsix.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vsix-v1.0.20261225.1/SgrepVSIX-1.0.20261225.1-x64.vsix.sha256",
-          "size": 101
-        },
-        {
-          "name": "SgrepVSIX-1.0.20261225.1-x64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vsix-v1.0.20261225.1/SgrepVSIX-1.0.20261225.1-x64.zip",
-          "size": 4037771
-        },
-        {
-          "name": "SgrepVSIX-1.0.20261225.1-x64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vsix-v1.0.20261225.1/SgrepVSIX-1.0.20261225.1-x64.zip.sha256",
-          "size": 100
         }
       ]
     },
@@ -3117,19 +3147,9 @@
       "prerelease": true,
       "assets": [
         {
-          "name": "SgrepVSIX-1.0.20261224.4-ARM64.vsix",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vsix-v1.0.20261224.4/SgrepVSIX-1.0.20261224.4-ARM64.vsix",
-          "size": 4022023
-        },
-        {
           "name": "SgrepVSIX-1.0.20261224.4-ARM64.vsix.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vsix-v1.0.20261224.4/SgrepVSIX-1.0.20261224.4-ARM64.vsix.sha256",
           "size": 102
-        },
-        {
-          "name": "SgrepVSIX-1.0.20261224.4-ARM64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vsix-v1.0.20261224.4/SgrepVSIX-1.0.20261224.4-ARM64.zip",
-          "size": 4014645
         },
         {
           "name": "SgrepVSIX-1.0.20261224.4-ARM64.zip.sha256",
@@ -3137,9 +3157,19 @@
           "size": 101
         },
         {
+          "name": "SgrepVSIX-1.0.20261224.4-ARM64.vsix",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vsix-v1.0.20261224.4/SgrepVSIX-1.0.20261224.4-ARM64.vsix",
+          "size": 4022023
+        },
+        {
           "name": "SgrepVSIX-1.0.20261224.4-x64.vsix",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vsix-v1.0.20261224.4/SgrepVSIX-1.0.20261224.4-x64.vsix",
           "size": 4022018
+        },
+        {
+          "name": "SgrepVSIX-1.0.20261224.4-ARM64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-vsix-v1.0.20261224.4/SgrepVSIX-1.0.20261224.4-ARM64.zip",
+          "size": 4014645
         },
         {
           "name": "SgrepVSIX-1.0.20261224.4-x64.vsix.sha256",
@@ -3166,6 +3196,26 @@
       "prerelease": true,
       "assets": [
         {
+          "name": "SgrepGUI-0.11.5-x64-portable.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-v0.11.5/SgrepGUI-0.11.5-x64-portable.zip.sha256",
+          "size": 100
+        },
+        {
+          "name": "SgrepGUI-0.11.5-x64-portable.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-v0.11.5/SgrepGUI-0.11.5-x64-portable.zip",
+          "size": 3383676
+        },
+        {
+          "name": "Sg-0.11.5-x64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-v0.11.5/Sg-0.11.5-x64.zip.sha256",
+          "size": 85
+        },
+        {
+          "name": "Sg-0.11.5-x64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-v0.11.5/Sg-0.11.5-x64.zip",
+          "size": 1664519
+        },
+        {
           "name": "Sg-0.11.5-ARM64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-v0.11.5/Sg-0.11.5-ARM64.zip",
           "size": 1585178
@@ -3176,16 +3226,6 @@
           "size": 87
         },
         {
-          "name": "Sg-0.11.5-x64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-v0.11.5/Sg-0.11.5-x64.zip",
-          "size": 1664519
-        },
-        {
-          "name": "Sg-0.11.5-x64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-v0.11.5/Sg-0.11.5-x64.zip.sha256",
-          "size": 85
-        },
-        {
           "name": "SgrepGUI-0.11.5-ARM64-portable.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-v0.11.5/SgrepGUI-0.11.5-ARM64-portable.zip",
           "size": 3745633
@@ -3194,16 +3234,6 @@
           "name": "SgrepGUI-0.11.5-ARM64-portable.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-v0.11.5/SgrepGUI-0.11.5-ARM64-portable.zip.sha256",
           "size": 102
-        },
-        {
-          "name": "SgrepGUI-0.11.5-x64-portable.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-v0.11.5/SgrepGUI-0.11.5-x64-portable.zip",
-          "size": 3383676
-        },
-        {
-          "name": "SgrepGUI-0.11.5-x64-portable.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sgrep-v0.11.5/SgrepGUI-0.11.5-x64-portable.zip.sha256",
-          "size": 100
         }
       ]
     },
@@ -3234,14 +3264,9 @@
       "prerelease": true,
       "assets": [
         {
-          "name": "SGA-0.6.7-ARM64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sga-v0.6.7/SGA-0.6.7-ARM64.zip",
-          "size": 5176735
-        },
-        {
-          "name": "SGA-0.6.7-ARM64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sga-v0.6.7/SGA-0.6.7-ARM64.zip.sha256",
-          "size": 87
+          "name": "SGA-0.6.7-x64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sga-v0.6.7/SGA-0.6.7-x64.zip.sha256",
+          "size": 85
         },
         {
           "name": "SGA-0.6.7-x64.zip",
@@ -3249,9 +3274,14 @@
           "size": 5216617
         },
         {
-          "name": "SGA-0.6.7-x64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sga-v0.6.7/SGA-0.6.7-x64.zip.sha256",
-          "size": 85
+          "name": "SGA-0.6.7-ARM64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sga-v0.6.7/SGA-0.6.7-ARM64.zip.sha256",
+          "size": 87
+        },
+        {
+          "name": "SGA-0.6.7-ARM64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/sga-v0.6.7/SGA-0.6.7-ARM64.zip",
+          "size": 5176735
         }
       ]
     },
@@ -3263,6 +3293,12 @@
       "prerelease": true,
       "assets": [
         {
+          "name": "RepoSyncTool-0.29.48-osx-x64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.48/RepoSyncTool-0.29.48-osx-x64.zip",
+          "size": 55429988,
+          "min_os": "14.0"
+        },
+        {
           "name": "RepoSyncTool-0.29.48-osx-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.48/RepoSyncTool-0.29.48-osx-arm64.zip",
           "size": 49712752,
@@ -3272,12 +3308,6 @@
           "name": "RepoSyncTool-0.29.48-osx-arm64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.48/RepoSyncTool-0.29.48-osx-arm64.zip.sha256",
           "size": 101
-        },
-        {
-          "name": "RepoSyncTool-0.29.48-osx-x64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/reposynctool-v0.29.48/RepoSyncTool-0.29.48-osx-x64.zip",
-          "size": 55429988,
-          "min_os": "14.0"
         },
         {
           "name": "RepoSyncTool-0.29.48-osx-x64.zip.sha256",
@@ -3294,15 +3324,15 @@
       "prerelease": true,
       "assets": [
         {
+          "name": "oremerge-0.2.1-macos-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oremerge-v0.2.1/oremerge-0.2.1-macos-arm64.zip.sha256",
+          "size": 97
+        },
+        {
           "name": "oremerge-0.2.1-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/oremerge-v0.2.1/oremerge-0.2.1-macos-arm64.zip",
           "size": 22584247,
           "min_os": "26.0"
-        },
-        {
-          "name": "oremerge-0.2.1-macos-arm64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/oremerge-v0.2.1/oremerge-0.2.1-macos-arm64.zip.sha256",
-          "size": 97
         }
       ]
     },
@@ -3314,14 +3344,9 @@
       "prerelease": true,
       "assets": [
         {
-          "name": "LogExplorer-0.1.20-x64.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/logexplorer-v0.1.20/LogExplorer-0.1.20-x64.zip",
-          "size": 1486012
-        },
-        {
-          "name": "LogExplorer-0.1.20-x64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/logexplorer-v0.1.20/LogExplorer-0.1.20-x64.zip.sha256",
-          "size": 94
+          "name": "LogExplorer-GUI-0.1.20-x64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/logexplorer-v0.1.20/LogExplorer-GUI-0.1.20-x64.zip.sha256",
+          "size": 98
         },
         {
           "name": "LogExplorer-GUI-0.1.20-x64.zip",
@@ -3329,9 +3354,14 @@
           "size": 25070581
         },
         {
-          "name": "LogExplorer-GUI-0.1.20-x64.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/logexplorer-v0.1.20/LogExplorer-GUI-0.1.20-x64.zip.sha256",
-          "size": 98
+          "name": "LogExplorer-0.1.20-x64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/logexplorer-v0.1.20/LogExplorer-0.1.20-x64.zip.sha256",
+          "size": 94
+        },
+        {
+          "name": "LogExplorer-0.1.20-x64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/logexplorer-v0.1.20/LogExplorer-0.1.20-x64.zip",
+          "size": 1486012
         }
       ]
     },
@@ -3354,14 +3384,14 @@
           "size": 104
         },
         {
-          "name": "InsightFlow-0.10.75-osx-arm64.dmg",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.75/InsightFlow-0.10.75-osx-arm64.dmg",
-          "size": 114760179
-        },
-        {
           "name": "InsightFlow-0.10.75-osx-arm64.dmg.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.75/InsightFlow-0.10.75-osx-arm64.dmg.sha256",
           "size": 100
+        },
+        {
+          "name": "InsightFlow-0.10.75-osx-arm64.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/insightflow-v0.10.75/InsightFlow-0.10.75-osx-arm64.dmg",
+          "size": 114760179
         }
       ]
     },
@@ -3373,25 +3403,25 @@
       "prerelease": true,
       "assets": [
         {
+          "name": "DeckStudio-0.18.2-macos-arm64-app.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.2/DeckStudio-0.18.2-macos-arm64-app.zip.sha256",
+          "size": 104
+        },
+        {
           "name": "DeckStudio-0.18.2-macos-arm64-app.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.2/DeckStudio-0.18.2-macos-arm64-app.zip",
           "size": 28713356,
           "min_os": "26.0"
         },
         {
-          "name": "DeckStudio-0.18.2-macos-arm64-app.zip.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.2/DeckStudio-0.18.2-macos-arm64-app.zip.sha256",
-          "size": 104
+          "name": "DeckStudio-0.18.2-macos-arm64.dmg.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.2/DeckStudio-0.18.2-macos-arm64.dmg.sha256",
+          "size": 100
         },
         {
           "name": "DeckStudio-0.18.2-macos-arm64.dmg",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.2/DeckStudio-0.18.2-macos-arm64.dmg",
           "size": 32641525
-        },
-        {
-          "name": "DeckStudio-0.18.2-macos-arm64.dmg.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.2/DeckStudio-0.18.2-macos-arm64.dmg.sha256",
-          "size": 100
         }
       ]
     },
@@ -3409,6 +3439,11 @@
           "min_os": "26.0"
         },
         {
+          "name": "DeckStudio-0.18.1-macos-arm64.dmg.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.1/DeckStudio-0.18.1-macos-arm64.dmg.sha256",
+          "size": 100
+        },
+        {
           "name": "DeckStudio-0.18.1-macos-arm64-app.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.1/DeckStudio-0.18.1-macos-arm64-app.zip.sha256",
           "size": 104
@@ -3417,11 +3452,6 @@
           "name": "DeckStudio-0.18.1-macos-arm64.dmg",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.1/DeckStudio-0.18.1-macos-arm64.dmg",
           "size": 31936629
-        },
-        {
-          "name": "DeckStudio-0.18.1-macos-arm64.dmg.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.18.1/DeckStudio-0.18.1-macos-arm64.dmg.sha256",
-          "size": 100
         }
       ]
     },
@@ -3433,15 +3463,14 @@
       "prerelease": false,
       "assets": [
         {
-          "name": "Fukatoi-2.2.0-macos-arm64-app.zip",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v2.2.0/Fukatoi-2.2.0-macos-arm64-app.zip",
-          "size": 118104611,
-          "min_os": "12.0"
-        },
-        {
           "name": "Fukatoi-2.2.0-macos-arm64-app.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v2.2.0/Fukatoi-2.2.0-macos-arm64-app.zip.sha256",
           "size": 100
+        },
+        {
+          "name": "Fukatoi-2.2.0-macos-arm64.dmg.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v2.2.0/Fukatoi-2.2.0-macos-arm64.dmg.sha256",
+          "size": 96
         },
         {
           "name": "Fukatoi-2.2.0-macos-arm64.dmg",
@@ -3449,9 +3478,10 @@
           "size": 127968566
         },
         {
-          "name": "Fukatoi-2.2.0-macos-arm64.dmg.sha256",
-          "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v2.2.0/Fukatoi-2.2.0-macos-arm64.dmg.sha256",
-          "size": 96
+          "name": "Fukatoi-2.2.0-macos-arm64-app.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/fukatoi-v2.2.0/Fukatoi-2.2.0-macos-arm64-app.zip",
+          "size": 118104611,
+          "min_os": "12.0"
         }
       ]
     },
