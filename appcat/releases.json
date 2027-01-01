@@ -1,8 +1,47 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2027-01-01T21:49:27.500Z",
+  "generated_at": "2027-01-01T22:16:53Z",
   "releases": [
+    {
+      "tag_name": "kumodana-v1.8.12",
+      "name": "Kumodana 1.8.12",
+      "published_at": "2027-01-01T22:16:44Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "appcat-operations.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.12/appcat-operations.json",
+          "size": 1476
+        },
+        {
+          "name": "icon.png",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.12/icon.png",
+          "size": 69514
+        },
+        {
+          "name": "kumodana-1.8.12-android-arm64.apk",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.12/kumodana-1.8.12-android-arm64.apk",
+          "size": 28784625
+        },
+        {
+          "name": "kumodana-1.8.12-android-arm64.apk.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.12/kumodana-1.8.12-android-arm64.apk.sha256",
+          "size": 100
+        },
+        {
+          "name": "kumodana-1.8.12-macos-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.12/kumodana-1.8.12-macos-arm64.zip",
+          "size": 6906074
+        },
+        {
+          "name": "kumodana-1.8.12-macos-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.12/kumodana-1.8.12-macos-arm64.zip.sha256",
+          "size": 98
+        }
+      ]
+    },
     {
       "tag_name": "stask-v1.47.0",
       "name": "Stask 1.47.0",
