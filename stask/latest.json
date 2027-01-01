@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "1.45.0",
-  "build": 51,
+  "version": "1.46.0",
+  "build": 52,
   "releasedAt": "2027-01-01",
-  "notesUrl": "https://github.com/yahright/downloads/releases/tag/stask-v1.45.0",
-  "notes": "Anytime・Someday・仕分け済みの一覧と、今すぐ・早め・5分以内にできるの分類を追加しました。1.41.0 以前や Windows・Mac 2.0.x と同期している場合は、更新前にバックアップし、全端末を更新してから同期を再開してください。",
+  "notesUrl": "https://github.com/yahright/downloads/releases/tag/stask-v1.46.0",
+  "notes": "判断基準（迷ったときにどうするかを書いておく一覧）を追加しました。1.41.0 以前や Windows・Mac 2.0.x と同期している場合は、更新前にバックアップし、全端末を更新してから同期を再開してください。",
   "minSupported": "1.0.0",
   "artifacts": [
     {
       "platform": "android-arm64",
       "kind": "apk",
-      "url": "https://github.com/yahright/downloads/releases/download/stask-v1.45.0/Stask-1.45.0-android-arm64.apk",
-      "sha256": "d4c81d868bb20d5b4e3fcd67fc814579ff82f8867018ce53dc4f5efca88bfce2",
-      "size": 31694726,
+      "url": "https://github.com/yahright/downloads/releases/download/stask-v1.46.0/Stask-1.46.0-android-arm64.apk",
+      "sha256": "bda6960a4753e7a47d0c6a6356a2940cfcee96bd3dad6690232fe0a02aa43b97",
+      "size": 31760382,
       "os": "android",
       "arch": "arm64"
     }
