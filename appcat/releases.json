@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2027-01-02T01:08:44Z",
+  "generated_at": "2027-01-02T01:09:58.409Z",
   "releases": [
     {
       "tag_name": "kumodana-v1.8.14",
@@ -23,7 +23,8 @@
         {
           "name": "kumodana-1.8.14-macos-arm64.zip",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.14/kumodana-1.8.14-macos-arm64.zip",
-          "size": 7054991
+          "size": 7054991,
+          "min_os": "15.0"
         },
         {
           "name": "kumodana-1.8.14-macos-arm64.zip.sha256",
