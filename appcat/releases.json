@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2027-01-02T03:46:42.288Z",
+  "generated_at": "2027-01-02T04:00:15.427Z",
   "releases": [
     {
       "tag_name": "stask-v1.50.0",
@@ -62,6 +62,36 @@
       ]
     },
     {
+      "tag_name": "kumodana-v1.8.15",
+      "name": "Kumodana 1.8.15",
+      "published_at": "2027-01-02T03:59:04Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "appcat-operations.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.15/appcat-operations.json",
+          "size": 1476
+        },
+        {
+          "name": "icon.png",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.15/icon.png",
+          "size": 69514
+        },
+        {
+          "name": "kumodana-1.8.15-macos-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.15/kumodana-1.8.15-macos-arm64.zip",
+          "size": 7134580,
+          "min_os": "15.0"
+        },
+        {
+          "name": "kumodana-1.8.15-macos-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.15/kumodana-1.8.15-macos-arm64.zip.sha256",
+          "size": 98
+        }
+      ]
+    },
+    {
       "tag_name": "kumodana-v1.8.14",
       "name": "Kumodana 1.8.14",
       "published_at": "2027-01-02T01:08:39Z",
@@ -88,6 +118,42 @@
           "name": "kumodana-1.8.14-macos-arm64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.14/kumodana-1.8.14-macos-arm64.zip.sha256",
           "size": 98
+        }
+      ]
+    },
+    {
+      "tag_name": "disk-space-guard-v1.16.1",
+      "name": "Disk Space Guard 1.16.1 (Mac)",
+      "published_at": "2027-01-02T03:58:49Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "appcat-operations.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.16.1/appcat-operations.json",
+          "size": 558
+        },
+        {
+          "name": "DiskSpaceGuard-1.16.1-macos-arm64-app.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.16.1/DiskSpaceGuard-1.16.1-macos-arm64-app.zip",
+          "size": 31222953,
+          "min_os": "14.0"
+        },
+        {
+          "name": "DiskSpaceGuard-1.16.1-macos-arm64-app.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.16.1/DiskSpaceGuard-1.16.1-macos-arm64-app.zip.sha256",
+          "size": 108
+        },
+        {
+          "name": "DiskSpaceGuard-1.16.1-macos-x64-app.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.16.1/DiskSpaceGuard-1.16.1-macos-x64-app.zip",
+          "size": 33585877,
+          "min_os": "14.0"
+        },
+        {
+          "name": "DiskSpaceGuard-1.16.1-macos-x64-app.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.16.1/DiskSpaceGuard-1.16.1-macos-x64-app.zip.sha256",
+          "size": 106
         }
       ]
     },
