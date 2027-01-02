@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "version": "1.49.0",
-  "build": 55,
+  "version": "1.50.0",
+  "build": 56,
   "releasedAt": "2027-01-02",
-  "notesUrl": "https://github.com/yahright/downloads/releases/tag/stask-v1.49.0",
-  "notes": "プロジェクトの無いタスクの見出しを「プロジェクトなし」に変えました。1.41.0 以前や Windows・Mac 2.0.x と同期している場合は、更新前にバックアップし、全端末を更新してから同期を再開してください。",
+  "notesUrl": "https://github.com/yahright/downloads/releases/tag/stask-v1.50.0",
+  "notes": "「判断基準」を「心がけ」に変え、「どんなときに」の欄を無くしました。同期している端末はすべて更新してください。1.41.0 以前や Windows・Mac 2.0.x と同期している場合は、更新前にバックアップし、全端末を更新してから同期を再開してください。",
   "minSupported": "1.0.0",
   "artifacts": [
     {
       "platform": "android-arm64",
       "kind": "apk",
-      "url": "https://github.com/yahright/downloads/releases/download/stask-v1.49.0/Stask-1.49.0-android-arm64.apk",
-      "sha256": "bfc2609f7c1c7cde9e512ddb9ee7a274e609da67e1604808bbe7bdfda23f5dbb",
+      "url": "https://github.com/yahright/downloads/releases/download/stask-v1.50.0/Stask-1.50.0-android-arm64.apk",
+      "sha256": "88be1477417414bdca57f7891a4c3d9fb6ef4055ccb4501c1323dcb67547fe8f",
       "size": 31760382,
       "os": "android",
       "arch": "arm64"
