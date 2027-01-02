@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2027-01-02T04:01:00.539Z",
+  "generated_at": "2027-01-02T04:43:22.338Z",
   "releases": [
     {
       "tag_name": "stask-v1.50.0",
@@ -58,6 +58,46 @@
           "name": "Stask-1.49.0-android.aab.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v1.49.0/Stask-1.49.0-android.aab.sha256",
           "size": 91
+        }
+      ]
+    },
+    {
+      "tag_name": "kumodana-v1.8.16",
+      "name": "Kumodana 1.8.16",
+      "published_at": "2027-01-02T04:42:50Z",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "appcat-operations.json",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.16/appcat-operations.json",
+          "size": 1476
+        },
+        {
+          "name": "icon.png",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.16/icon.png",
+          "size": 69514
+        },
+        {
+          "name": "kumodana-1.8.16-android-arm64.apk",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.16/kumodana-1.8.16-android-arm64.apk",
+          "size": 28731248
+        },
+        {
+          "name": "kumodana-1.8.16-android-arm64.apk.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.16/kumodana-1.8.16-android-arm64.apk.sha256",
+          "size": 100
+        },
+        {
+          "name": "kumodana-1.8.16-macos-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.16/kumodana-1.8.16-macos-arm64.zip",
+          "size": 7170013,
+          "min_os": "15.0"
+        },
+        {
+          "name": "kumodana-1.8.16-macos-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.16/kumodana-1.8.16-macos-arm64.zip.sha256",
+          "size": 98
         }
       ]
     },
