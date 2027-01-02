@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2027-01-02T05:19:35.110Z",
+  "generated_at": "2027-01-02T12:13:46.135Z",
   "releases": [
     {
       "tag_name": "stask-v1.50.0",
@@ -234,6 +234,36 @@
           "name": "DiskSpaceGuard-1.16.1-macos-x64-app.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/disk-space-guard-v1.16.1/DiskSpaceGuard-1.16.1-macos-x64-app.zip.sha256",
           "size": 106
+        }
+      ]
+    },
+    {
+      "tag_name": "stask-v2.1.13",
+      "name": "Stask 2.1.13 Beta",
+      "published_at": "2027-01-02T12:13:19Z",
+      "draft": false,
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "Stask-2.1.13-macos-arm64.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.1.13/Stask-2.1.13-macos-arm64.dmg",
+          "size": 37398269
+        },
+        {
+          "name": "Stask-2.1.13-macos-arm64.dmg.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.1.13/Stask-2.1.13-macos-arm64.dmg.sha256",
+          "size": 95
+        },
+        {
+          "name": "Stask-2.1.13-macos-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.1.13/Stask-2.1.13-macos-arm64.zip",
+          "size": 33617268,
+          "min_os": "26.0"
+        },
+        {
+          "name": "Stask-2.1.13-macos-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.1.13/Stask-2.1.13-macos-arm64.zip.sha256",
+          "size": 95
         }
       ]
     },
