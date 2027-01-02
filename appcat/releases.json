@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "yahright/downloads",
-  "generated_at": "2027-01-02T02:47:16.730Z",
+  "generated_at": "2027-01-02T03:46:42.288Z",
   "releases": [
     {
       "tag_name": "stask-v1.50.0",
@@ -88,6 +88,36 @@
           "name": "kumodana-1.8.14-macos-arm64.zip.sha256",
           "browser_download_url": "https://github.com/yahright/downloads/releases/download/kumodana-v1.8.14/kumodana-1.8.14-macos-arm64.zip.sha256",
           "size": 98
+        }
+      ]
+    },
+    {
+      "tag_name": "stask-v2.1.12",
+      "name": "Stask 2.1.12 Beta",
+      "published_at": "2027-01-02T03:46:14Z",
+      "draft": false,
+      "prerelease": true,
+      "assets": [
+        {
+          "name": "Stask-2.1.12-macos-arm64.dmg",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.1.12/Stask-2.1.12-macos-arm64.dmg",
+          "size": 37390839
+        },
+        {
+          "name": "Stask-2.1.12-macos-arm64.dmg.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.1.12/Stask-2.1.12-macos-arm64.dmg.sha256",
+          "size": 95
+        },
+        {
+          "name": "Stask-2.1.12-macos-arm64.zip",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.1.12/Stask-2.1.12-macos-arm64.zip",
+          "size": 33614572,
+          "min_os": "26.0"
+        },
+        {
+          "name": "Stask-2.1.12-macos-arm64.zip.sha256",
+          "browser_download_url": "https://github.com/yahright/downloads/releases/download/stask-v2.1.12/Stask-2.1.12-macos-arm64.zip.sha256",
+          "size": 95
         }
       ]
     },
