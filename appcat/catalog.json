@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2027-01-02T05:19:07Z",
+  "generated_at": "2027-01-02T12:48:11Z",
   "packages": [
     {
       "id": "svolti",
@@ -185,7 +185,7 @@
       "name": "Deck Studio",
       "type": "gui",
       "description": "Elgato Stream Deck MK.2 のキー編集・操作",
-      "latest": "0.20.0",
+      "latest": "0.20.1",
       "detect": {
         "darwin": {
           "bundle_id": "local.yahright.deckstudio"
@@ -199,36 +199,36 @@
           "os": "windows",
           "arch": "amd64",
           "kind": "zip",
-          "url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.20.0/DeckStudio-0.20.0-win-x64-portable.zip",
-          "sha256": "0dc26d9151b9492bb347e3de8635f9bc42b62c1cdd1e237aa20047963ab2e19a",
-          "size": 23846017,
+          "url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.20.1/DeckStudio-0.20.1-win-x64-portable.zip",
+          "sha256": "a60ea58b387004cf35ae26cd9e3f601ea0573dda20156bf7389acb00597e8d3d",
+          "size": 23846000,
           "strip_components": 0,
           "entry": "Deck Studio.exe",
           "version_kind": "pe",
           "version_field": "FileVersion",
-          "version": "0.20.0"
+          "version": "0.20.1"
         },
         {
           "os": "windows",
           "arch": "arm64",
           "kind": "zip",
-          "url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.20.0/DeckStudio-0.20.0-win-arm64-portable.zip",
-          "sha256": "f200452946f6b166f104c1d3d35952fd322b629b649785e47c271accac641662",
-          "size": 23876364,
+          "url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.20.1/DeckStudio-0.20.1-win-arm64-portable.zip",
+          "sha256": "ef6264ae518ff30e7791cf745c04a2be6ac2ced1d5c60e63b4ae742465443b4f",
+          "size": 23876416,
           "strip_components": 0,
           "entry": "Deck Studio.exe",
           "version_kind": "pe",
           "version_field": "FileVersion",
-          "version": "0.20.0"
+          "version": "0.20.1"
         },
         {
           "os": "darwin",
           "arch": "arm64",
-          "version": "0.20.0",
+          "version": "0.20.1",
           "kind": "zip",
-          "url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.20.0/DeckStudio-0.20.0-macos-arm64-app.zip",
-          "sha256": "bca590616e4d66d3d2e675b78dcd9fc01295064021b290c7b8fd5c17bfd97437",
-          "size": 28272630,
+          "url": "https://github.com/yahright/downloads/releases/download/deckstudio-v0.20.1/DeckStudio-0.20.1-macos-arm64-app.zip",
+          "sha256": "3fccc1be2b000ee37b71b344f63bd4afc0740ccc31dfe26a19ec60246406f700",
+          "size": 28278271,
           "strip_components": 0,
           "entry": "Deck Studio.app",
           "version_kind": "plist",
